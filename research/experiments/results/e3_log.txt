@@ -1,0 +1,17 @@
+Sim D default (true angle + 0.3 deg white noise)     err   nan deg rms  trig  89.4 +/- 0.32%  missed 0  doubles 0  exo 0.191 N*m/kg @ 19%  cable 154 N
+Xsens MTi-3 (paper-class module), tau 0.5 s          err  1.09 deg rms  trig  89.7 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 0.5 s                           err  1.09 deg rms  trig  89.7 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+ST LSM6DSV16X, tau 0.5 s                             err  1.09 deg rms  trig  89.7 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+Bosch BMI270, tau 0.5 s                              err  1.09 deg rms  trig  89.8 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK MPU-6050 (legacy hobby part), tau 0.5 s          err  1.09 deg rms  trig  89.8 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 0.1 s                           err  2.83 deg rms  trig  90.0 +/- 0.30%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 153 N
+TDK ICM-42688-P, tau 0.25 s                          err  1.77 deg rms  trig  89.9 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 1.0 s                           err  0.64 deg rms  trig  89.5 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 2.0 s                           err  0.41 deg rms  trig  89.3 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK MPU-6050 (legacy hobby part), tau 0.1 s          err  2.83 deg rms  trig  90.0 +/- 0.30%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 153 N
+TDK MPU-6050 (legacy hobby part), tau 0.25 s         err  1.77 deg rms  trig  89.9 +/- 0.27%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK MPU-6050 (legacy hobby part), tau 1.0 s          err  0.64 deg rms  trig  89.5 +/- 0.27%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK MPU-6050 (legacy hobby part), tau 2.0 s          err  0.41 deg rms  trig  89.3 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 0.5 s, +0.085 deg/s cold bias   err  1.09 deg rms  trig  89.7 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 2.0 s, +0.085 deg/s cold bias   err  0.41 deg rms  trig  89.3 +/- 0.28%  missed 0  doubles 0  exo 0.190 N*m/kg @ 19%  cable 154 N
+TDK ICM-42688-P, tau 0.5 s, + 3.5 deg/segment soft-tissue/mounting error err  5.03 deg rms  trig  90.3 +/- 2.75%  missed 0  doubles 0  exo 0.172 N*m/kg @ 20%  cable 139 N

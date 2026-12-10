@@ -1,0 +1,22 @@
+knee assist pulse: {'rise_10_90_s': 0.38, 'cycle_s': 2.347, 'true_peak_raw_N': 155.709}
+(a) ADC lag under Eq. 4: predicted vs closed-loop true peak
+   Ideal                        r 0.996  predicted  154.2 N  closed loop 154.2 N  error +0.0 %
+   HX711 @ 10 SPS               r 0.643  predicted  238.9 N  closed loop 259.4 N  error -7.9 %
+   HX711 @ 80 SPS               r 0.979  predicted  156.9 N  closed loop 157.7 N  error -0.5 %
+   NAU7802 @ 320 SPS            r 0.995  predicted  154.4 N  closed loop 154.6 N  error -0.1 %
+   ADS1220 @ 1000 SPS           r 0.997  predicted  154.0 N  closed loop 154.0 N  error +0.0 %
+   ADS1220 @ 2000 SPS (turbo)   r 0.996  predicted  154.2 N  closed loop 154.0 N  error +0.1 %
+   ADS131M04 @ 4000 SPS         r 0.996  predicted  154.2 N  closed loop 154.0 N  error +0.1 %
+(c) delay and max crossover (20 / 45 deg phase loss)
+   HX711 @ 10 SPS                 250.0 ms     0.22 /    0.50 Hz
+   HX711 @ 80 SPS                  31.2 ms     1.78 /    4.00 Hz
+   NAU7802 @ 320 SPS                7.8 ms     7.11 /   16.00 Hz
+   ADS1220 @ 1000 SPS               1.0 ms    55.56 /  125.00 Hz
+   ADS1220 @ 2000 SPS (turbo)       0.5 ms   111.11 /  250.00 Hz
+   ADS131M04 @ 4000 SPS             0.5 ms   111.11 /  250.00 Hz
+(d) encoder: predicted vs E4 added chatter
+   18 bit  predicted 0.002  E4 0.01  ratio 6.58
+   14 bit  predicted 0.024  E4 0.03  ratio 1.23
+   12 bit  predicted 0.097  E4 0.15  ratio 1.54
+   10 bit  predicted 0.389  E4 0.58  ratio 1.49
+    8 bit  predicted 1.556  E4 1.67  ratio 1.07

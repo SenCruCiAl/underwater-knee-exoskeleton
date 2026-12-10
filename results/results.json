@@ -1,0 +1,378 @@
+{
+  "assumptions": {
+    "ACT": {
+      "k_cable": 10000.0,
+      "F_pre": 10.0,
+      "bowden_eff": 0.8,
+      "zeta": 0.8,
+      "noise_deg": 0.3,
+      "cycle_cv": 0.06,
+      "amp_cv": 0.04
+    },
+    "LEG": {
+      "L_shank": 0.44034,
+      "d_shank": 0.1,
+      "Cd_shank": 1.0,
+      "m_shank": 3.7199999999999998,
+      "m_foot": 1.1600000000000001,
+      "m_fin": 0.9,
+      "fin_start": 0.1,
+      "fin_len": 0.5,
+      "fin_width": 0.19,
+      "Cd_fin": 1.1,
+      "exo_leg_mass": 1.4,
+      "exo_leg_area": 0.012
+    },
+    "QUAD_FMAX": 5699,
+    "latency_s": 0.06,
+    "U_floor": 0.06
+  },
+  "cycle_time_s": {
+    "no_exo": 2.131142206313049,
+    "assist_off": 2.092781646599414,
+    "assist_on": 2.3250761470875365
+  },
+  "validation": {
+    "eta_transfer_ratio": 0.888545814064292,
+    "implied_quad_peak_MVC_pct": 38.54405220984597,
+    "hydro": {
+      "peak_extension_demand_Nm": 122.73107948049355,
+      "I_rigid": 1.0420990110365402,
+      "I_added": 9.511584103529339,
+      "C_drag": 29.328448980364477
+    },
+    "assist_on": {
+      "peak_change_pred": -20.89999999999999,
+      "peak_change_paper": [
+        -20.9,
+        7.5
+      ],
+      "avg_change_pred": -16.169632552985004,
+      "avg_change_paper": [
+        -7.5,
+        13.1
+      ],
+      "peak_phase_pred": 18.6,
+      "peak_phase_paper": 23.0,
+      "rmse_vs_paper_curve": 0.03654618205796649,
+      "exo_peak_Nm_per_kg_sim": 0.20000597950322635,
+      "exo_peak_Nm_per_kg_paper": 0.205,
+      "exo_peak_phase_sim": 16.5,
+      "exo_peak_phase_paper": 18.0,
+      "torque_rmse_Nm_per_kg": 0.029007995885681283,
+      "over_assist_pct_of_cycle": 0.0
+    },
+    "assist_off": {
+      "peak_change_pred": 0.8557776562829048,
+      "peak_change_paper": [
+        37.9,
+        23.2
+      ],
+      "demand_scale": 1.0057639738987172
+    }
+  },
+  "design_loads": {
+    "cable_force_peak_N": 221.0508740724541,
+    "cable_force_p99_N": 203.14753882229962,
+    "knee_torque_peak_Nm": 21.88624704191368,
+    "motor_output_torque_peak_Nm": 12.01964127768969,
+    "motor_rated_margin_pct": -50.24551597112112,
+    "pulley_speed_peak_rad_s": 21.80307810228778,
+    "cable_excursion_mm": 116.45281756734079,
+    "mech_power_peak_W": 25.94540397720977,
+    "iterations_to_within_5pct": 7
+  },
+  "dose_response": [
+    {
+      "F_pk": 0,
+      "torque_Nm_per_kg": 0.012376249999999995,
+      "peak_change": -5.795814691810829,
+      "avg_change": -8.099434050922063,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 27.572427572427575,
+      "motor_Nm": 0.54375
+    },
+    {
+      "F_pk": 40,
+      "torque_Nm_per_kg": 0.050392667678263406,
+      "peak_change": -8.709576506894718,
+      "avg_change": -8.996122793287288,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 20.000893047722972,
+      "motor_Nm": 4.4104120559390845
+    },
+    {
+      "F_pk": 80,
+      "torque_Nm_per_kg": 0.1029345012315519,
+      "peak_change": -13.024049177249209,
+      "avg_change": -10.862664362906633,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 12.751064514568954,
+      "motor_Nm": 6.932667862285838
+    },
+    {
+      "F_pk": 120,
+      "torque_Nm_per_kg": 0.15337229534090507,
+      "peak_change": -17.24607824288133,
+      "avg_change": -13.227259521835128,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 8.751498513939454,
+      "motor_Nm": 9.131024341587812
+    },
+    {
+      "F_pk": 160,
+      "torque_Nm_per_kg": 0.20192361983922646,
+      "peak_change": -21.322899065496678,
+      "avg_change": -15.854369013325295,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 6.602227990060861,
+      "motor_Nm": 11.310434523860616
+    },
+    {
+      "F_pk": 200,
+      "torque_Nm_per_kg": 0.24966148053271783,
+      "peak_change": -25.363032061405754,
+      "avg_change": -18.45524434035787,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 5.44128604551227,
+      "motor_Nm": 13.495369098124057
+    },
+    {
+      "F_pk": 240,
+      "torque_Nm_per_kg": 0.29732078541236767,
+      "peak_change": -29.3762190490963,
+      "avg_change": -20.91682446155761,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 4.727224634932731,
+      "motor_Nm": 15.684248714699311
+    },
+    {
+      "F_pk": 280,
+      "torque_Nm_per_kg": 0.3451263983610729,
+      "peak_change": -33.37795964480798,
+      "avg_change": -23.39814575439066,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 4.282624862139565,
+      "motor_Nm": 17.874274584281824
+    },
+    {
+      "F_pk": 320,
+      "torque_Nm_per_kg": 0.39301291058143367,
+      "peak_change": -37.36353970311222,
+      "avg_change": -25.88959741088729,
+      "over_assist_pct": 0.0,
+      "compression_impulse_pct": 4.000879675090192,
+      "motor_Nm": 20.06501801114145
+    }
+  ],
+  "emg_threshold_sweep": [
+    {
+      "a_th": 0.1,
+      "peak_change": -20.328203359273562,
+      "strike_avg_change": -22.719402888727544,
+      "avg_change": -20.2362028112146,
+      "recovery_impulse_pct": 14.914328689144831,
+      "extended_knee_impulse_pct": 14.959794965013348,
+      "window_pct": 100.0,
+      "J": 7.782341061648454
+    },
+    {
+      "a_th": 0.15,
+      "peak_change": -20.26211413249833,
+      "strike_avg_change": -22.130280383241455,
+      "avg_change": -18.93003113548697,
+      "recovery_impulse_pct": 9.156973179071652,
+      "extended_knee_impulse_pct": 12.653937094327217,
+      "window_pct": 79.72027972027972,
+      "J": 11.224825246542022
+    },
+    {
+      "a_th": 0.2,
+      "peak_change": -20.187763752376238,
+      "strike_avg_change": -21.467517564569565,
+      "avg_change": -17.94364473970991,
+      "recovery_impulse_pct": 5.632250731512786,
+      "extended_knee_impulse_pct": 9.886403146085422,
+      "window_pct": 66.33366633366633,
+      "J": 13.708190625770461
+    },
+    {
+      "a_th": 0.25,
+      "peak_change": -20.103499988237825,
+      "strike_avg_change": -20.71638637007481,
+      "avg_change": -17.0672341997012,
+      "recovery_impulse_pct": 3.149713028047874,
+      "extended_knee_impulse_pct": 7.494804249342895,
+      "window_pct": 60.63936063936064,
+      "J": 15.394127731379427
+    },
+    {
+      "a_th": 0.3,
+      "peak_change": -20.00404100528145,
+      "strike_avg_change": -19.857950719223627,
+      "avg_change": -16.206366132395047,
+      "recovery_impulse_pct": 1.2674595621972977,
+      "extended_knee_impulse_pct": 4.963281467331058,
+      "window_pct": 55.64435564435565,
+      "J": 16.74258020445945
+    },
+    {
+      "a_th": 0.35,
+      "peak_change": -19.88733184790891,
+      "strike_avg_change": -18.870789578782272,
+      "avg_change": -15.3579035019255,
+      "recovery_impulse_pct": 0.27466579815104936,
+      "extended_knee_impulse_pct": 2.344934318958003,
+      "window_pct": 50.349650349650354,
+      "J": 17.560989520227746
+    },
+    {
+      "a_th": 0.4,
+      "peak_change": -19.751171164307607,
+      "strike_avg_change": -17.88745214820973,
+      "avg_change": -14.584920405449335,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.39733589385166007,
+      "window_pct": 41.95804195804196,
+      "J": 17.688784201283898,
+      "onset_phase": -2.3999999999999915,
+      "offset_phase": 40.300000000000004,
+      "knee_at_onset": 60.57028590256154,
+      "knee_at_offset": 14.799101055962355
+    },
+    {
+      "a_th": 0.45,
+      "peak_change": -19.585690173362718,
+      "strike_avg_change": -17.037495941622495,
+      "avg_change": -13.936663467434379,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 37.46253746253746,
+      "J": 17.037495941622495
+    },
+    {
+      "a_th": 0.5,
+      "peak_change": -19.383366129071636,
+      "strike_avg_change": -16.232282852957546,
+      "avg_change": -13.322531860109109,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 33.96603396603396,
+      "J": 16.232282852957546
+    },
+    {
+      "a_th": 0.55,
+      "peak_change": -19.129072566099293,
+      "strike_avg_change": -15.44020851407388,
+      "avg_change": -12.718421105195455,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 31.06893106893107,
+      "J": 15.44020851407388
+    },
+    {
+      "a_th": 0.6,
+      "peak_change": -18.802610989509663,
+      "strike_avg_change": -14.643195930710577,
+      "avg_change": -12.110543978296143,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 28.271728271728268,
+      "J": 14.643195930710577
+    },
+    {
+      "a_th": 0.65,
+      "peak_change": -18.36524884720515,
+      "strike_avg_change": -13.826863086458555,
+      "avg_change": -11.487931394359979,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 25.574425574425575,
+      "J": 13.826863086458555
+    },
+    {
+      "a_th": 0.7,
+      "peak_change": -17.752777781147323,
+      "strike_avg_change": -12.978948666374366,
+      "avg_change": -10.841231715714718,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 22.77722277722278,
+      "J": 12.978948666374366
+    },
+    {
+      "a_th": 0.75,
+      "peak_change": -16.83778359646518,
+      "strike_avg_change": -12.091814898472025,
+      "avg_change": -10.164619655548492,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 19.78021978021978,
+      "J": 12.091814898472025
+    },
+    {
+      "a_th": 0.8,
+      "peak_change": -15.326170445088342,
+      "strike_avg_change": -11.167401172842046,
+      "avg_change": -9.459574376048678,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 16.483516483516482,
+      "J": 11.167401172842046
+    },
+    {
+      "a_th": 0.85,
+      "peak_change": -12.356014207894026,
+      "strike_avg_change": -10.217803864390973,
+      "avg_change": -8.735321716025833,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 12.987012987012985,
+      "J": 10.217803864390973
+    },
+    {
+      "a_th": 0.9,
+      "peak_change": -7.150953186981389,
+      "strike_avg_change": -9.248421064391424,
+      "avg_change": -7.995978770093027,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.0,
+      "window_pct": 9.39060939060939,
+      "J": 9.248421064391424
+    }
+  ],
+  "thresholds": {
+    "knee_trigger": {
+      "theta_min_deg": 45,
+      "theta_max_deg": 75,
+      "theta_slope_deg": 1.0,
+      "T_min_s": 1.0,
+      "missed_pct": 0.0,
+      "timing_sd_pct": 0.3525499805744689,
+      "double_trigger_pct": 0.0,
+      "mean_trigger_phase_pct": 88.46461116128769
+    },
+    "quad_emg_onset": {
+      "a_th": 0.4,
+      "peak_change": -19.751171164307607,
+      "strike_avg_change": -17.88745214820973,
+      "avg_change": -14.584920405449335,
+      "recovery_impulse_pct": 0.0,
+      "extended_knee_impulse_pct": 0.39733589385166007,
+      "window_pct": 41.95804195804196,
+      "J": 17.688784201283898,
+      "onset_phase": -2.3999999999999915,
+      "offset_phase": 40.300000000000004,
+      "knee_at_onset": 60.57028590256154,
+      "knee_at_offset": 14.799101055962355
+    },
+    "torque": {
+      "paper_Nm_per_kg": 0.2,
+      "saturation_F_pk_N": 320,
+      "saturation_Nm_per_kg": 0.39604,
+      "first_over_assist_F_pk_N": null,
+      "motor_rated_limited_F_N": 147.12643678160921,
+      "motor_peak_limited_F_N": 294.25287356321843
+    }
+  }
+}

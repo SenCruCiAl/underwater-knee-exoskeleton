@@ -1,0 +1,57 @@
+144 runs
+  10/144 done
+  20/144 done
+  30/144 done
+  40/144 done
+  50/144 done
+  60/144 done
+  70/144 done
+  80/144 done
+  90/144 done
+  100/144 done
+  110/144 done
+  120/144 done
+  130/144 done
+  140/144 done
+E3            Sim D default                                              cable_peak 155.946±3.681  diff_cable_peak 0.393±0.203  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053
+E2            Ideal                                                      cable_peak 155.946±3.681  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053
+E2            HX711 @ 80 SPS                                             cable_peak 159.414±3.560  diff_cable_peak 3.468±0.366  exo_peak 0.197±0.004  trig_phase_sd 0.364±0.053
+E2            HX711 @ 10 SPS                                             cable_peak 268.332±7.075  diff_cable_peak 112.386±8.343  exo_peak 0.332±0.009  trig_phase_sd 0.364±0.053
+E3            ICM-42688-P tau 0.5 s                                      cable_peak 155.552±3.585  exo_peak 0.193±0.004  trig_phase_sd 0.275±0.028
+E2            NAU7802 @ 320 SPS                                          cable_peak 156.342±3.656  diff_cable_peak 0.397±0.122  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053
+E3            MPU-6050 tau 0.5 s                                         cable_peak 155.565±3.569  diff_cable_peak 0.013±0.052  exo_peak 0.193±0.004  trig_phase_sd 0.276±0.029
+E3            ICM-42688-P tau 2 s                                        cable_peak 155.664±3.414  diff_cable_peak 0.112±0.314  exo_peak 0.193±0.004  trig_phase_sd 0.263±0.035
+E2            ADS1220 @ 1000 SPS                                         cable_peak 155.776±3.644  diff_cable_peak -0.170±0.127  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053
+E2            ADS1220 @ 1000 SPS + cold zero shift                       cable_peak 152.126±3.363  diff_cable_peak -3.820±0.379  exo_peak 0.188±0.004  trig_phase_sd 0.364±0.053
+E4diag        no quantisation, 60 s                                      cable_peak 144.180±1.941  exo_peak 0.178±0.002  trig_phase_sd 0.333±0.084
+E4diag        24-bit, 60 s                                               cable_peak 144.167±1.944  exo_peak 0.178±0.002  trig_phase_sd 0.333±0.084
+E3            ICM-42688-P tau 0.5 s + soft tissue                        cable_peak 155.372±18.959  diff_cable_peak -0.181±17.045  exo_peak 0.192±0.023  trig_phase_sd 5.118±5.708
+E4            24-bit                                                     cable_peak 155.936±3.685  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053  torque_chatter_Nm 1.390±0.019
+E4            12-bit                                                     cable_peak 155.936±3.682  diff_cable_peak -0.000±0.003  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053  torque_chatter_Nm 1.398±0.019  diff_torque_chatter_Nm 0.007±0.000
+E4            14-bit                                                     cable_peak 155.936±3.685  diff_cable_peak -0.000±0.001  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053  torque_chatter_Nm 1.391±0.019  diff_torque_chatter_Nm 0.000±0.000
+E4            10-bit                                                     cable_peak 155.937±3.684  diff_cable_peak 0.001±0.010  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053  torque_chatter_Nm 1.506±0.017  diff_torque_chatter_Nm 0.115±0.002
+E4            8-bit                                                      cable_peak 155.969±3.695  diff_cable_peak 0.033±0.029  exo_peak 0.193±0.005  trig_phase_sd 0.364±0.053  torque_chatter_Nm 2.186±0.011  diff_torque_chatter_Nm 0.795±0.012
+water         drag x1.0, added mass x1.0 | no exo                        cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.343±0.102
+water         drag x1.0, added mass x1.0 | assist, ideal                 cable_peak 157.364±6.766  exo_peak 0.195±0.008  trig_phase_sd 0.356±0.084  i_peak 30.022±0.000  p_batt_EPC2218 18.286±1.428  p_batt_Infineon 19.673±1.442
+water         drag x0.75, added mass x1.0 | no exo                       cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.348±0.070
+water         drag x1.0, added mass x1.0 | assist, HX711 @ 10 SPS        cable_peak 265.727±13.651  exo_peak 0.329±0.017  trig_phase_sd 0.356±0.084
+water         drag x0.75, added mass x1.0 | assist, ideal                cable_peak 157.368±8.992  exo_peak 0.195±0.011  trig_phase_sd 0.337±0.094  i_peak 30.022±0.000  p_batt_EPC2218 18.296±1.423  p_batt_Infineon 19.683±1.437
+water         drag x0.75, added mass x1.0 | assist, HX711 @ 10 SPS       cable_peak 266.002±4.445  exo_peak 0.329±0.006  trig_phase_sd 0.337±0.094
+water         drag x0.5, added mass x1.0 | no exo                        cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.335±0.013
+water         drag x0.5, added mass x1.0 | assist, ideal                 cable_peak 157.094±8.055  exo_peak 0.194±0.010  trig_phase_sd 0.337±0.039  i_peak 30.022±0.000  p_batt_EPC2218 18.383±0.957  p_batt_Infineon 19.771±0.968
+water         drag x0.5, added mass x1.0 | assist, HX711 @ 10 SPS        cable_peak 269.522±8.448  exo_peak 0.334±0.010  trig_phase_sd 0.337±0.039
+water         drag x1.0, added mass x0.65 | no exo                       cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.350±0.102
+water         drag x1.0, added mass x0.65 | assist, ideal                cable_peak 157.382±6.622  exo_peak 0.195±0.008  trig_phase_sd 0.348±0.097  i_peak 30.022±0.000  p_batt_EPC2218 18.318±1.396  p_batt_Infineon 19.705±1.410
+water         drag x1.0, added mass x0.65 | assist, HX711 @ 10 SPS       cable_peak 265.855±12.065  exo_peak 0.329±0.015  trig_phase_sd 0.348±0.097
+water         drag x0.75, added mass x0.65 | no exo                      cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.339±0.087
+water         drag x0.75, added mass x0.65 | assist, ideal               cable_peak 157.472±8.413  exo_peak 0.195±0.010  trig_phase_sd 0.335±0.098  i_peak 30.022±0.000  p_batt_EPC2218 18.312±1.312  p_batt_Infineon 19.699±1.325
+water         drag x0.5, added mass x0.65 | no exo                       cable_peak 0.000±0.000  exo_peak 0.000±0.000  trig_phase_sd 0.337±0.039
+water         drag x0.5, added mass x0.65 | assist, ideal                cable_peak 157.099±7.683  exo_peak 0.194±0.010  trig_phase_sd 0.339±0.049  i_peak 30.022±0.000  p_batt_EPC2218 18.411±0.826  p_batt_Infineon 19.798±0.835
+water         drag x0.75, added mass x0.65 | assist, HX711 @ 10 SPS      cable_peak 265.413±6.494  exo_peak 0.328±0.008  trig_phase_sd 0.335±0.098
+water         drag x0.5, added mass x0.65 | assist, HX711 @ 10 SPS       cable_peak 268.390±5.265  exo_peak 0.332±0.007  trig_phase_sd 0.339±0.049
+water_offload drag x1.0, added mass x1.0                                 peak_change_pct -18.228±1.526  avg_change_pct -27.056±2.280
+water_offload drag x0.75, added mass x1.0                                peak_change_pct -22.222±1.422  avg_change_pct -32.491±2.756
+water_offload drag x0.5, added mass x1.0                                 peak_change_pct -24.447±2.324  avg_change_pct -41.033±3.330
+water_offload drag x1.0, added mass x0.65                                peak_change_pct -17.864±1.496  avg_change_pct -26.363±2.364
+water_offload drag x0.75, added mass x0.65                               peak_change_pct -21.605±1.333  avg_change_pct -31.470±2.521
+water_offload drag x0.5, added mass x0.65                                peak_change_pct -25.552±1.897  avg_change_pct -39.371±2.834

@@ -1,0 +1,8 @@
+Ideal (Sim D default: instant + 0.5 N noise) cable  154.2 N (sd 29.1, rms err  29.7)  exo 0.191 N*m/kg @ 19%  keys [14, 145, 11]
+HX711 @ 10 SPS                           cable  259.4 N (sd 28.1, rms err 103.3)  exo 0.321 N*m/kg @ 19%  keys [14, 119, 9]
+HX711 @ 80 SPS                           cable  157.7 N (sd 29.2, rms err  29.3)  exo 0.195 N*m/kg @ 19%  keys [14, 145, 8]
+NAU7802 @ 320 SPS                        cable  154.6 N (sd 29.2, rms err  29.7)  exo 0.191 N*m/kg @ 19%  keys [14, 145, 8]
+ADS1220 @ 1000 SPS                       cable  154.0 N (sd 29.2, rms err  29.8)  exo 0.191 N*m/kg @ 19%  keys [14, 145, 9]
+ADS1220 @ 2000 SPS (turbo)               cable  154.0 N (sd 29.2, rms err  29.8)  exo 0.191 N*m/kg @ 19%  keys [14, 145, 10]
+ADS131M04 @ 4000 SPS                     cable  154.0 N (sd 29.2, rms err  29.8)  exo 0.191 N*m/kg @ 19%  keys [14, 145, 10]
+ADS1220 @ 1000 SPS, +3.03 N cold-water zero shift cable  150.4 N (sd 29.4, rms err  30.9)  exo 0.186 N*m/kg @ 19%  keys [17, 145, 11]

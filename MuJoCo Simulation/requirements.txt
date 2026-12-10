@@ -1,0 +1,10 @@
+mujoco>=3.3
+numpy
+scipy
+matplotlib
+trimesh
+shapely
+manifold3d
+mapbox-earcut
+imageio[ffmpeg]
+pillow

@@ -1,0 +1,351 @@
+{
+ "adc": {
+  "Underwater knee, cable (this model)": {
+   "rise_total_s": 0.6442957661142604,
+   "rise_10_90_s": 0.38035,
+   "fall_s": 0.2577183064457042,
+   "load_cell": true,
+   "note": "measured in Sim D (E6)",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 33.11444721209869,
+    "HX711 @ 80 SPS": 0.5854467804264724,
+    "NAU7802 @ 320 SPS": 0.027749214485771057,
+    "ADS1220 @ 1000 SPS": 0.00042234328721579845,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 40,
+   "min_odr_sinc4_2pct": 80
+  },
+  "Underwater hip, DiveMate class": {
+   "rise_total_s": 0.954,
+   "rise_10_90_s": 0.5631790849540534,
+   "fall_s": 0.477,
+   "load_cell": false,
+   "note": "paper timing 10/60/0/30 % of cycle; cycle 1.59 s EST",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 16.4679848712583,
+    "HX711 @ 80 SPS": 0.27263565759929387,
+    "NAU7802 @ 320 SPS": 0.01354899215551264,
+    "ADS1220 @ 1000 SPS": 0.00022366420695363318,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 40,
+   "min_odr_sinc4_2pct": 40
+  },
+  "Land ankle, ExoBoot class": {
+   "rise_total_s": 0.34782,
+   "rise_10_90_s": 0.20533013556469484,
+   "fall_s": 0.10912000000000001,
+   "load_cell": false,
+   "note": "paper: 33 -> 84 % stance, toe-off 62 % stride; stride EST",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 77.26351744617617,
+    "HX711 @ 80 SPS": 1.969919381241021,
+    "NAU7802 @ 320 SPS": 0.09724941552521627,
+    "ADS1220 @ 1000 SPS": 0.0013338446088462241,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 80,
+   "min_odr_sinc4_2pct": 80
+  },
+  "Land knee QDD, AK80-9 (squat)": {
+   "rise_total_s": 1.2000000000000002,
+   "rise_10_90_s": 0.7084013647220799,
+   "fall_s": 0.8999999999999999,
+   "load_cell": false,
+   "note": "paper: peak at 60 % of squat; onset/end and 3 s cycle EST",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 10.77382459749197,
+    "HX711 @ 80 SPS": 0.1634577115230157,
+    "NAU7802 @ 320 SPS": 0.007269888850134355,
+    "ADS1220 @ 1000 SPS": 6.853888947777609e-05,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 20,
+   "min_odr_sinc4_2pct": 40
+  },
+  "Soft exosuit, ankle cable": {
+   "rise_total_s": 0.0825,
+   "rise_10_90_s": 0.04870259382464299,
+   "fall_s": 0.08800000000000001,
+   "load_cell": true,
+   "note": "paper: onset ~45 % GC, 13.75-22.5 % GC duration; peak EST",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 99.97004403741843,
+    "HX711 @ 80 SPS": 30.929308120902487,
+    "NAU7802 @ 320 SPS": 1.7255002532487136,
+    "ADS1220 @ 1000 SPS": 0.03352805359532418,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 320,
+   "min_odr_sinc4_2pct": 320
+  },
+  "Soft exosuit, hip-extension cable": {
+   "rise_total_s": 0.07700000000000001,
+   "rise_10_90_s": 0.04545575423633346,
+   "fall_s": 0.066,
+   "load_cell": true,
+   "note": "paper: 0/7/28/34 % of cycle; stride EST",
+   "under_read_pct": {
+    "HX711 @ 10 SPS": 99.97797590910189,
+    "HX711 @ 80 SPS": 33.8105005647103,
+    "NAU7802 @ 320 SPS": 1.7745989374190956,
+    "ADS1220 @ 1000 SPS": 0.01664455428182332,
+    "ADS1220 @ 2000 SPS (turbo)": 0.0,
+    "ADS131M04 @ 4000 SPS": 0.0
+   },
+   "min_odr_sinc3_2pct": 320,
+   "min_odr_sinc4_2pct": 320
+  }
+ },
+ "power": {
+  "Underwater knee, cable (this model)": {
+   "real": {
+    "i_peak": 30.022213997860536,
+    "p_mech": 6.419818014059097,
+    "p_cu": 7.42694537975313,
+    "mod_peak": 0.5044533494042328,
+    "p_inv_Si_20k": 1.1244823621461804,
+    "p_batt_Si_20k": 19.03633451335486,
+    "p_inv_GaN_40k": 0.5439354998931589,
+    "p_batt_GaN_40k": 17.6569710830545,
+    "p_inv_GaN_20k": 0.3743917115190414,
+    "p_batt_GaN_20k": 18.286243862727723,
+    "i_batt_mean_Si_20k": 0.39659030236155957,
+    "gan_saving_pct": 7.2459507860227585,
+    "gan_saving_same_fsw_pct": 3.9403103055418276,
+    "peak_phase_over_mean_batt": 75.70082732504684,
+    "inv_saving_W": 0.5805468622530214,
+    "saving_share_upper_pct": 4.601483002740311
+   },
+   "synthetic": {
+    "i_peak": 18.501047197511927,
+    "p_mech": 41.40277545585893,
+    "p_cu": 8.757066830656306,
+    "mod_peak": 0.40991786655116275,
+    "p_inv_Si_20k": 1.1574020168876096,
+    "p_batt_Si_20k": 55.3823330607993,
+    "p_inv_GaN_40k": 0.5787607397925959,
+    "p_batt_GaN_40k": 54.00487521565694,
+    "p_inv_GaN_20k": 0.41028228422609864,
+    "p_batt_GaN_20k": 54.63521332813779,
+    "i_batt_mean_Si_20k": 1.1537986054333187,
+    "gan_saving_pct": 2.48717915807225,
+    "gan_saving_same_fsw_pct": 1.3490217753038936,
+    "peak_phase_over_mean_batt": 16.034901680751904,
+    "inv_saving_W": 0.5786412770950137,
+    "saving_share_upper_pct": 4.139195913399449
+   },
+   "synthetic_params": {
+    "tau_pk": 9.859924234049219,
+    "w_pk": 25.327655111667525,
+    "cycle": 2.347,
+    "rise": 0.6442957661142604,
+    "fall": 0.2577183064457042
+   }
+  },
+  "Underwater hip, DiveMate class": {
+   "synthetic": {
+    "i_peak": 13.230943668928923,
+    "p_mech": 8.172036227670553,
+    "p_cu": 35.75253924284395,
+    "mod_peak": 0.4974284425816209,
+    "p_inv_Si_20k": 0.9092546421855534,
+    "p_batt_Si_20k": 50.53210844511662,
+    "p_inv_GaN_40k": 0.5012637835373587,
+    "p_batt_GaN_40k": 48.100408837156,
+    "p_inv_GaN_20k": 0.3965271757412989,
+    "p_batt_GaN_20k": 50.019380978672366,
+    "i_batt_mean_Si_20k": 2.105504518546526,
+    "gan_saving_pct": 4.812187107929022,
+    "gan_saving_same_fsw_pct": 1.0146567840151222,
+    "peak_phase_over_mean_batt": 6.283977807875958,
+    "inv_saving_W": 0.40799085864819473,
+    "saving_share_upper_pct": 0.9631495823563847
+   },
+   "params": {
+    "vdc": 24.0,
+    "gear": 9.0,
+    "w_nl": 12.5,
+    "km2": 4.5689062499999995,
+    "pp": 21,
+    "L": 5.8e-05,
+    "tau_pk": 22.0,
+    "cycle": 1.59,
+    "rise": 0.954,
+    "fall": 0.477,
+    "w_pk": 1.4,
+    "note": "V, gear, no-load speed, 22 N*m: paper. Km^2, pp, L: AK80-9 proxy. cycle, joint speed: EST"
+   }
+  },
+  "Land knee QDD, AK80-9 (squat)": {
+   "synthetic": {
+    "i_peak": 21.093814828501646,
+    "p_mech": 6.331719106047373,
+    "p_cu": 14.16173181491741,
+    "mod_peak": 0.19709612082426514,
+    "p_inv_Si_20k": 1.2336765039339963,
+    "p_batt_Si_20k": 25.189716675795317,
+    "p_inv_GaN_40k": 0.7886181078974276,
+    "p_batt_GaN_40k": 24.397716341586346,
+    "p_inv_GaN_20k": 0.682236318074875,
+    "p_batt_GaN_20k": 24.638276489936196,
+    "i_batt_mean_Si_20k": 1.1346719223331225,
+    "gan_saving_pct": 3.144141493937491,
+    "gan_saving_same_fsw_pct": 2.189148027968879,
+    "peak_phase_over_mean_batt": 18.590232483349332,
+    "inv_saving_W": 0.4450583960365687,
+    "saving_share_upper_pct": 2.3600511899022236
+   },
+   "params": {
+    "vdc": 22.2,
+    "gear": 9.0,
+    "w_nl": 25.830872929516076,
+    "km2": 4.5689062499999995,
+    "pp": 21,
+    "L": 5.8e-05,
+    "tau_pk": 15.7,
+    "cycle": 3.0,
+    "rise": 1.2,
+    "fall": 0.9,
+    "w_pk": 1.6,
+    "note": "V, 15.7 N*m: paper. gear, KV, Kt, R, pp, L: datasheet. cycle, pulse edges, joint speed: EST"
+   }
+  }
+ },
+ "encoder": {
+  "calibration": 1.3420774083245524,
+  "calibration_by_bits": {
+   "8": 1.0837248023318284,
+   "10": 1.4856829984196012,
+   "12": 1.4568244242222272
+  },
+  "classes": {
+   "Underwater knee, cable (this model)": {
+    "gear": 6.0,
+    "j_rotor": 6e-05,
+    "bits": 14,
+    "tau_pk": 16.0,
+    "source": "Sim D assumptions; 14-bit EST",
+    "chatter_Nm": 0.03263481973952093,
+    "chatter_pct_of_peak": 0.20396762337200583,
+    "min_bits_1pct": 12,
+    "gear_optimum": 1.224744871391589
+   },
+   "Land knee QDD, AK80-9": {
+    "gear": 9.0,
+    "j_rotor": 0.00011183,
+    "bits": 16,
+    "tau_pk": 15.7,
+    "source": "datasheet (16-bit integrated encoder)",
+    "chatter_Nm": 0.022114876813753896,
+    "chatter_pct_of_peak": 0.1408590879856936,
+    "min_bits_1pct": 14,
+    "gear_optimum": 0.8971025523087359
+   },
+   "Land hip QDD, M-BLUE (U8-KV100)": {
+    "gear": 9.0,
+    "j_rotor": 0.00012,
+    "bits": 14,
+    "tau_pk": 25.0,
+    "source": "paper; AS5047P 14-bit in the DAP family",
+    "chatter_Nm": 0.09485854270954082,
+    "chatter_pct_of_peak": 0.3794341708381633,
+    "min_bits_1pct": 13,
+    "gear_optimum": 0.8660254037844386
+   }
+  },
+  "vs_gear": {
+   "12": {
+    "gear": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     9,
+     12,
+     20,
+     36,
+     60,
+     123
+    ],
+    "chatter_Nm": [
+     0.0522157115832335,
+     0.057437282741556836,
+     0.07310199621652688,
+     0.0913774952706586,
+     0.13053927895808373,
+     0.19145760913852278,
+     0.2532462011786824,
+     0.41929216401336494,
+     0.7527765086582828,
+     1.2536992351134362,
+     2.569267720683299
+    ]
+   },
+   "14": {
+    "gear": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     9,
+     12,
+     20,
+     36,
+     60,
+     123
+    ],
+    "chatter_Nm": [
+     0.013053927895808375,
+     0.014359320685389209,
+     0.01827549905413172,
+     0.02284437381766465,
+     0.03263481973952093,
+     0.047864402284630694,
+     0.0633115502946706,
+     0.10482304100334124,
+     0.1881941271645707,
+     0.31342480877835904,
+     0.6423169301708247
+    ]
+   },
+   "16": {
+    "gear": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     9,
+     12,
+     20,
+     36,
+     60,
+     123
+    ],
+    "chatter_Nm": [
+     0.003263481973952094,
+     0.0035898301713473022,
+     0.00456887476353293,
+     0.005711093454416162,
+     0.008158704934880233,
+     0.011966100571157674,
+     0.01582788757366765,
+     0.02620576025083531,
+     0.04704853179114268,
+     0.07835620219458976,
+     0.16057923254270617
+    ]
+   }
+  }
+ },
+ "rc_10_90_share": 0.5903344706017332
+}

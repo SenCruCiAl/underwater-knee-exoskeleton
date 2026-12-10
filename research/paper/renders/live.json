@@ -1,0 +1,221 @@
+[
+ {
+  "name": "live_simD_baseline",
+  "captures": [
+   {
+    "file": "live_simD_baseline.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.69450000030832
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e1_power_stage",
+  "captures": [
+   {
+    "file": "live_e1_power_stage_assist_peak.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.6905000003083
+   },
+   {
+    "file": "live_e1_power_stage_return_stroke.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 103.39550000031167
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e2_ideal",
+  "captures": [
+   {
+    "file": "live_e2_ideal.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.69450000030832
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e2_hx711_80sps",
+  "captures": [
+   {
+    "file": "live_e2_hx711_80sps.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.69450000030832
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e2_hx711_10sps",
+  "captures": [
+   {
+    "file": "live_e2_hx711_10sps.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.69550000030833
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e2_ads1220_1000sps",
+  "captures": [
+   {
+    "file": "live_e2_ads1220_1000sps.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.69450000030832
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e3_icm42688p",
+  "captures": [
+   {
+    "file": "live_e3_icm42688p.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 104.37550000031635
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e3_icm42688p_softtissue",
+  "captures": [
+   {
+    "file": "live_e3_icm42688p_softtissue.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 104.22550000031563
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e4_enc24",
+  "captures": [
+   {
+    "file": "live_e4_enc24.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 103.30550000031124
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_e4_enc8",
+  "captures": [
+   {
+    "file": "live_e4_enc8.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 103.30550000031124
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_water_m0_full",
+  "captures": [
+   {
+    "file": "live_water_m0_full.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.8575000003091
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_water_m0_low",
+  "captures": [
+   {
+    "file": "live_water_m0_low.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.8560000003091
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_water_m2_full",
+  "captures": [
+   {
+    "file": "live_water_m2_full.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.91550000030938
+   }
+  ],
+  "summary_match": true
+ },
+ {
+  "name": "live_water_m2_low",
+  "captures": [
+   {
+    "file": "live_water_m2_low.png",
+    "w": 1704,
+    "h": 1002,
+    "title": "MuJoCo : underwater_knee_exoskeleton",
+    "valid": true,
+    "state_match": true,
+    "t": 102.91550000030938
+   }
+  ],
+  "summary_match": true
+ }
+]

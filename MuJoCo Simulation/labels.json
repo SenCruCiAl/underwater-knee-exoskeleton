@@ -1,0 +1,199 @@
+{
+ "labels": {
+  "diver": {
+   "lbl_tank": "Diving cylinder",
+   "lbl_bcd": "BCD jacket",
+   "lbl_frame": "Nylon mounting frame",
+   "lbl_belt": "Dynamic Waist Strap",
+   "lbl_fin": "Fins (0.50 x 0.19 m)",
+   "lbl_port0_R": "Force-signal port (load cell)",
+   "lbl_port1_R": "Kinematic port (IMUs)",
+   "lbl_port2_R": "COM port (Wi-Fi/SD module)",
+   "lbl_capsule_R": "Waterproof CNC aluminium capsule (0.5 MPa / 50 m)",
+   "lbl_battery_R": "Li-ion battery 48 V 2600 mAh",
+   "lbl_driver_R": "Motor driver",
+   "lbl_mcu_R": "STM32H743 controller, 200 Hz loop",
+   "lbl_motor_R": "BLDC motor (312 W)",
+   "lbl_ring_R": "6:1 planetary reducer (ring fixed)",
+   "lbl_disc_R": "Driving disc + driving block",
+   "lbl_pulley_R": "Cable pulley r = 43.5 mm + driven block",
+   "lbl_tspring_R": "Pretensioned spiral torsion spring",
+   "lbl_stop_R": "End stop",
+   "lbl_seal_R": "Rotary seal + O-ring",
+   "lbl_sheathport_R": "Bowden sheath exit",
+   "lbl_switch_R": "Contactless magnetic ON/OFF switch",
+   "lbl_port0_L": "Force-signal port (load cell)",
+   "lbl_port1_L": "Kinematic port (IMUs)",
+   "lbl_port2_L": "COM port (Wi-Fi/SD module)",
+   "lbl_capsule_L": "Waterproof CNC aluminium capsule (0.5 MPa / 50 m)",
+   "lbl_battery_L": "Li-ion battery 48 V 2600 mAh",
+   "lbl_driver_L": "Motor driver",
+   "lbl_mcu_L": "STM32H743 controller, 200 Hz loop",
+   "lbl_motor_L": "BLDC motor (312 W)",
+   "lbl_ring_L": "6:1 planetary reducer (ring fixed)",
+   "lbl_disc_L": "Driving disc + driving block",
+   "lbl_pulley_L": "Cable pulley r = 43.5 mm + driven block",
+   "lbl_tspring_L": "Pretensioned spiral torsion spring",
+   "lbl_stop_L": "End stop",
+   "lbl_seal_L": "Rotary seal + O-ring",
+   "lbl_sheathport_L": "Bowden sheath exit",
+   "lbl_switch_L": "Contactless magnetic ON/OFF switch",
+   "lbl_thighcuff_R": "Thigh cuff (3D-printed TPU, 3 buckles)",
+   "lbl_shankcuff_R": "Shank cuff (TPU)",
+   "lbl_rail_R": "Linear guideway THK SSEBW9-200",
+   "lbl_terminal_R": "Bowden sheath terminal",
+   "lbl_loadcell_R": "In-line load cell Futek LSB 210",
+   "lbl_imu_t_R": "Thigh IMU (Xsens, DP100 sealed)",
+   "lbl_imu_s_R": "Shank IMU (Xsens)",
+   "lbl_chain_R": "Continuum structure: rotation-limited modules",
+   "lbl_loop_R": "Dynamic Waist Strap wire loop",
+   "lbl_thighcuff_L": "Thigh cuff (3D-printed TPU, 3 buckles)",
+   "lbl_shankcuff_L": "Shank cuff (TPU)",
+   "lbl_rail_L": "Linear guideway THK SSEBW9-200",
+   "lbl_terminal_L": "Bowden sheath terminal",
+   "lbl_loadcell_L": "In-line load cell Futek LSB 210",
+   "lbl_imu_t_L": "Thigh IMU (Xsens, DP100 sealed)",
+   "lbl_imu_s_L": "Shank IMU (Xsens)",
+   "lbl_chain_L": "Continuum structure: rotation-limited modules",
+   "lbl_loop_L": "Dynamic Waist Strap wire loop"
+  },
+  "bench": {
+   "lbl_torque_sensor": "Knee torque sensor (20 N*m)",
+   "lbl_mech_knee": "Mechanical knee joint (d 120 mm)",
+   "lbl_port0_R": "Force-signal port (load cell)",
+   "lbl_port1_R": "Kinematic port (IMUs)",
+   "lbl_port2_R": "COM port (Wi-Fi/SD module)",
+   "lbl_capsule_R": "Waterproof CNC aluminium capsule (0.5 MPa / 50 m)",
+   "lbl_battery_R": "Li-ion battery 48 V 2600 mAh",
+   "lbl_driver_R": "Motor driver",
+   "lbl_mcu_R": "STM32H743 controller, 200 Hz loop",
+   "lbl_motor_R": "BLDC motor (312 W)",
+   "lbl_ring_R": "6:1 planetary reducer (ring fixed)",
+   "lbl_disc_R": "Driving disc + driving block",
+   "lbl_pulley_R": "Cable pulley r = 43.5 mm + driven block",
+   "lbl_tspring_R": "Pretensioned spiral torsion spring",
+   "lbl_stop_R": "End stop",
+   "lbl_seal_R": "Rotary seal + O-ring",
+   "lbl_sheathport_R": "Bowden sheath exit",
+   "lbl_switch_R": "Contactless magnetic ON/OFF switch",
+   "lbl_thighcuff_R": "Thigh cuff (3D-printed TPU, 3 buckles)",
+   "lbl_shankcuff_R": "Shank cuff (TPU)",
+   "lbl_rail_R": "Linear guideway THK SSEBW9-200",
+   "lbl_terminal_R": "Bowden sheath terminal",
+   "lbl_loadcell_R": "In-line load cell Futek LSB 210",
+   "lbl_imu_t_R": "Thigh IMU (Xsens, DP100 sealed)",
+   "lbl_imu_s_R": "Shank IMU (Xsens)",
+   "lbl_chain_R": "Continuum structure: rotation-limited modules"
+  }
+ },
+ "params": {
+  "diver": [
+   [
+    "SET_mode_0noexo_1off_2on",
+    [
+     0,
+     2
+    ],
+    2
+   ],
+   [
+    "SET_Fpk_target_N",
+    [
+     0,
+     320
+    ],
+    160
+   ],
+   [
+    "SET_assist_onset_shift_pct",
+    [
+     -15,
+     5
+    ],
+    0
+   ],
+   [
+    "SET_kinematics_0paper_1fixed",
+    [
+     0,
+     1
+    ],
+    0
+   ],
+   [
+    "SET_kick_variability",
+    [
+     0,
+     1
+    ],
+    1
+   ],
+   [
+    "SET_imu_noise_deg",
+    [
+     0,
+     2
+    ],
+    0.3
+   ],
+   [
+    "SET_exploded_view",
+    [
+     0,
+     1
+    ],
+    0
+   ],
+   [
+    "SET_capsule_opacity",
+    [
+     0,
+     1
+    ],
+    0.3
+   ]
+  ],
+  "bench": [
+   [
+    "SET_knee_angle_deg",
+    [
+     0,
+     90
+    ],
+    40
+   ],
+   [
+    "SET_cable_force_N",
+    [
+     0,
+     100
+    ],
+    40
+   ],
+   [
+    "SET_auto_sweep_0off_1on",
+    [
+     0,
+     1
+    ],
+    1
+   ],
+   [
+    "SET_exploded_view",
+    [
+     0,
+     1
+    ],
+    0
+   ],
+   [
+    "SET_capsule_opacity",
+    [
+     0,
+     1
+    ],
+    0.3
+   ]
+  ]
+ }
+}

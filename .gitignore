@@ -1,0 +1,15 @@
+# Not part of the public repo: own hardware design (patent), archives, caches
+CAD/
+knee exo/
+Hardware Plan/
+Exo-Suit CADD and Simulations Plan.docx
+*.zip
+.vscode/
+__pycache__/
+*.pyc
+node_modules/
+research/paper/render_scripts/_cache/
+research/paper/*.prev.*
+research/paper/build/*.prev.js
+research/paper/answers_open_questions.txt
+~$*

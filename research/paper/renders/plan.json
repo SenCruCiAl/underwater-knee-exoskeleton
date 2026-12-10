@@ -1,0 +1,6992 @@
+{
+ "kick": 44,
+ "images": [
+  {
+   "file": "simD_baseline_key.png",
+   "case": "Sim D baseline (assist on, ideal sensors)",
+   "camera": "knee_closeup_R",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.21405221112133,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "true cable force",
+        " 171.2 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        " 17.0 N*m (0.212 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 42.8 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  8.2 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 30.0 %",
+        false
+       ]
+      ],
+      "tag": "KEY: peak cable force of this kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44 peak cable force (N) vs run summary cable_peak: 171.21 here vs 154.23 reference (+11.0 %) -- single kick vs the 20-kick mean of per-kick, 1 %-phase-bin-averaged peaks (binning lowers peaks; kick-to-kick SD is about 29 N)",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "simD_baseline_range.png",
+   "case": "Sim D baseline (assist on, ideal sensors)",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.873514188489652,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "true cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m (0.017 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 61.3 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  0.9 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 10.9 %",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 6872,
+      "step": 204872,
+      "t": 102.43600000030709,
+      "kick": 44,
+      "phase": 8.007441880058304,
+      "T": 94.09537476901156,
+      "rows": [
+       [
+        "sim time",
+        "102.4360 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   8.0 %",
+        false
+       ],
+       [
+        "true cable force",
+        "  94.1 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  9.3 N*m (0.116 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 55.5 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  5.5 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 19.1 %",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.21405221112133,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "true cable force",
+        " 171.2 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        " 17.0 N*m (0.212 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 42.8 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  8.2 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 30.0 %",
+        false
+       ]
+      ],
+      "tag": "KEY: peak cable force of this kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "default",
+      "i": 7633,
+      "step": 205633,
+      "t": 102.8165000003089,
+      "kick": 44,
+      "phase": 24.005061824241885,
+      "T": 118.35311758209647,
+      "rows": [
+       [
+        "sim time",
+        "102.8165 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  24.0 %",
+        false
+       ],
+       [
+        "true cable force",
+        " 118.4 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        " 11.7 N*m (0.146 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 35.2 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  6.2 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 35.3 %",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8013,
+      "step": 206013,
+      "t": 103.00650000030981,
+      "kick": 44,
+      "phase": 31.993360876528037,
+      "T": 34.161065362011676,
+      "rows": [
+       [
+        "sim time",
+        "103.0065 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  32.0 %",
+        false
+       ],
+       [
+        "true cable force",
+        "  34.2 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  3.4 N*m (0.042 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 23.1 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  1.6 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 43.5 %",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8394,
+      "step": 206394,
+      "t": 103.19700000031072,
+      "kick": 44,
+      "phase": 40.00268176842547,
+      "T": 14.109128972072678,
+      "rows": [
+       [
+        "sim time",
+        "103.1970 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  40.0 %",
+        false
+       ],
+       [
+        "true cable force",
+        "  14.1 N",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m (0.017 N*m/kg)",
+        false
+       ],
+       [
+        "knee angle",
+        " 15.3 deg",
+        false
+       ],
+       [
+        "motor torque",
+        "  0.4 N*m",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 51.6 %",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "Sim D baseline | kick #44 (102.246-104.624 s), 0-40 % of the kick | frame with border = peak cable force | frames at 0.0-40.0 % of the kick",
+   "cols": null,
+   "key": 7389,
+   "check": "",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e1_power_stage_key_return_stroke.png",
+   "case": "E1 power stage",
+   "camera": "actuators",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 8791,
+      "step": 206791,
+      "t": 103.39550000031167,
+      "kick": 44,
+      "phase": 48.34835209410337,
+      "T": 7.9490293351891275,
+      "rows": [
+       [
+        "sim time",
+        "103.3955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  48.3 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        "+16.00 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        "-16.34 rad/s  (rotor  -936 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        " 30.0 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "16.00 N*m  (30.0 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   7.9 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 60.2 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY: max |motor torque| of the kick = peak phase current",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "phase current (A) vs e1_power.json i_peak: 30.02 here vs 30.02 reference (+0.0 %); |tau| at the 16 N*m limit for 3 physics steps (1.5 ms) in this kick, at p = 60.2 %",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e1_power_stage_key_assist_peak.png",
+   "case": "E1 power stage",
+   "camera": "actuators",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 7381,
+      "step": 205381,
+      "t": 102.6905000003083,
+      "kick": 44,
+      "phase": 18.70755824219949,
+      "T": 170.30340942718837,
+      "rows": [
+       [
+        "sim time",
+        "102.6905 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.7 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        "+10.08 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        " +2.57 rad/s  (rotor  +147 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        " 18.9 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "10.08 N*m  (18.9 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        " 170.3 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 30.0 %  (assist, p 10-55 %)",
+        false
+       ]
+      ],
+      "tag": "KEY: assist peak (max |motor torque|, p 10-55 %)",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "assist peak 18.9 A; REPORT_experiments.md: assist draws 13-19 A",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e1_power_stage_range_pm50ms.png",
+   "case": "E1 power stage",
+   "camera": "actuators",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 8691,
+      "step": 206691,
+      "t": 103.34550000031143,
+      "kick": 44,
+      "phase": 46.246168132975434,
+      "T": 7.956426155137764,
+      "rows": [
+       [
+        "sim time",
+        "103.3455 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  46.2 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        "-10.83 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        "-22.28 rad/s  (rotor -1277 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        " 20.3 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "10.83 N*m  (20.3 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   8.0 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 58.0 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8736,
+      "step": 206736,
+      "t": 103.36800000031154,
+      "kick": 44,
+      "phase": 47.192150915483005,
+      "T": 7.925515398722154,
+      "rows": [
+       [
+        "sim time",
+        "103.3680 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  47.2 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        " +2.32 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        "-24.44 rad/s  (rotor -1400 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        "  4.4 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "10.83 N*m  (20.3 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   7.9 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 58.9 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8766,
+      "step": 206766,
+      "t": 103.38300000031161,
+      "kick": 44,
+      "phase": 47.822806103821385,
+      "T": 7.926255997303916,
+      "rows": [
+       [
+        "sim time",
+        "103.3830 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  47.8 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        " +2.32 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        "-24.44 rad/s  (rotor -1400 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        "  4.4 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "10.83 N*m  (20.3 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   7.9 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 59.5 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "default",
+      "i": 8791,
+      "step": 206791,
+      "t": 103.39550000031167,
+      "kick": 44,
+      "phase": 48.34835209410337,
+      "T": 7.9490293351891275,
+      "rows": [
+       [
+        "sim time",
+        "103.3955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  48.3 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        "+16.00 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        "-16.34 rad/s  (rotor  -936 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        " 30.0 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        "16.00 N*m  (30.0 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   7.9 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 60.2 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY: max |motor torque|",
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8816,
+      "step": 206816,
+      "t": 103.40800000031173,
+      "kick": 44,
+      "phase": 48.87389808438535,
+      "T": 8.196151581496364,
+      "rows": [
+       [
+        "sim time",
+        "103.4080 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  48.9 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        " -2.21 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        " +4.34 rad/s  (rotor  +249 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        "  4.2 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        " 2.27 N*m  ( 4.3 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   8.2 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 60.6 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8891,
+      "step": 206891,
+      "t": 103.44550000031191,
+      "kick": 44,
+      "phase": 50.4505360552313,
+      "T": 8.230547600632532,
+      "rows": [
+       [
+        "sim time",
+        "103.4455 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  50.5 %",
+        false
+       ],
+       [
+        "motor torque (output)",
+        " -0.00 N*m   (limit 16)",
+        true
+       ],
+       [
+        "motor speed (output)",
+        " +0.00 rad/s  (rotor    +0 rpm)",
+        false
+       ],
+       [
+        "phase current |tau|/(6*Kt)",
+        "  0.0 A",
+        true
+       ],
+       [
+        "peak |tau| within +-2.5 ms",
+        " 0.00 N*m  ( 0.0 A, one 5 ms command step)",
+        false
+       ],
+       [
+        "cable force",
+        "   8.2 N",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 62.3 %  (slack)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E1 power stage (Sim D, assist on) | kick #44 (102.246-104.624 s) | -50, -27.5, -12.5, 0, +12.5, +50 ms around the max |motor torque| (end of the return-stroke rewind, p = 60.2 %)",
+   "cols": null,
+   "key": 8791,
+   "check": "",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e2_ideal_key.png",
+   "case": "E2 load-cell ADC: Ideal",
+   "camera": "knee_closeup_R",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.21405221112133,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.2 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 17.0 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44 true peak (N) vs e2_adc.json cable_peak (SD 29.1 N): 171.21 here vs 154.23 reference (+11.0 %) -- single kick vs the 20-kick mean of per-kick, 1 %-phase-bin-averaged peaks (binning lowers peaks; kick-to-kick SD is about 29 N)",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e2_ideal_range.png",
+   "case": "E2 load-cell ADC: Ideal",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.873514188489652,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 6824,
+      "step": 204824,
+      "t": 102.41200000030697,
+      "kick": 44,
+      "phase": 6.998393578716895,
+      "T": 84.05922822490999,
+      "rows": [
+       [
+        "sim time",
+        "102.4120 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   7.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  84.1 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  8.3 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 7157,
+      "step": 205157,
+      "t": 102.57850000030777,
+      "kick": 44,
+      "phase": 13.998666169272916,
+      "T": 146.37842915109843,
+      "rows": [
+       [
+        "sim time",
+        "102.5785 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  14.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 146.4 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 14.5 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "default",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.21405221112133,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.2 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 17.0 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 7823,
+      "step": 205823,
+      "t": 102.91150000030936,
+      "kick": 44,
+      "phase": 27.99921135038496,
+      "T": 71.9130425253068,
+      "rows": [
+       [
+        "sim time",
+        "102.9115 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  71.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  7.1 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8156,
+      "step": 206156,
+      "t": 103.07800000031015,
+      "kick": 44,
+      "phase": 34.99948394094098,
+      "T": 18.389988287853505,
+      "rows": [
+       [
+        "sim time",
+        "103.0780 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  35.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  18.4 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.8 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E2 load-cell ADC: Ideal | kick #44 (102.246-104.624 s), 0-35 % of the kick | border = true peak cable force | frames at 0.0-35.0 % of the kick",
+   "cols": null,
+   "key": 7389,
+   "check": "",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "e2_hx711_10sps_key.png",
+   "case": "E2 load-cell ADC: HX711 @ 10 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "adc_hx10",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 272.5751627642862,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 272.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 124.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "-147.7 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 27.0 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44 true peak (N) vs e2_adc.json cable_peak (SD 28.1 N): 272.58 here vs 259.38 reference (+5.1 %) -- single kick vs the 20-kick mean of per-kick, 1 %-phase-bin-averaged peaks (binning lowers peaks; kick-to-kick SD is about 29 N)",
+   "runs": [
+    "adc_hx10"
+   ]
+  },
+  {
+   "file": "e2_hx711_10sps_range.png",
+   "case": "E2 load-cell ADC: HX711 @ 10 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "adc_hx10",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.881489604304376,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  13.6 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -0.3 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx10",
+      "i": 6824,
+      "step": 204824,
+      "t": 102.41200000030697,
+      "kick": 44,
+      "phase": 6.998393578716895,
+      "T": 127.27332228017175,
+      "rows": [
+       [
+        "sim time",
+        "102.4120 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   7.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 127.3 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  20.4 N",
+        true
+       ],
+       [
+        "reading - true",
+        "-106.9 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 12.6 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx10",
+      "i": 7157,
+      "step": 205157,
+      "t": 102.57850000030777,
+      "kick": 44,
+      "phase": 13.998666169272916,
+      "T": 223.8902834140514,
+      "rows": [
+       [
+        "sim time",
+        "102.5785 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  14.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 223.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  62.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "-161.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 22.2 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "adc_hx10",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 272.5751627642862,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 272.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 124.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "-147.7 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 27.0 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     },
+     {
+      "run": "adc_hx10",
+      "i": 7823,
+      "step": 205823,
+      "t": 102.91150000030936,
+      "kick": 44,
+      "phase": 27.99921135038496,
+      "T": 90.5591277531899,
+      "rows": [
+       [
+        "sim time",
+        "102.9115 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  90.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 240.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "+150.3 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  9.0 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx10",
+      "i": 8156,
+      "step": 206156,
+      "t": 103.07800000031015,
+      "kick": 44,
+      "phase": 34.99948394094098,
+      "T": 8.274087803796258,
+      "rows": [
+       [
+        "sim time",
+        "103.0780 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  35.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "   8.3 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 179.3 N",
+        true
+       ],
+       [
+        "reading - true",
+        "+171.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  0.8 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E2 load-cell ADC: HX711 @ 10 SPS | kick #44 (102.246-104.624 s), 0-35 % of the kick | border = true peak cable force | frames at 0.0-35.0 % of the kick",
+   "cols": null,
+   "key": 7391,
+   "check": "",
+   "runs": [
+    "adc_hx10"
+   ]
+  },
+  {
+   "file": "e2_hx711_80sps_key.png",
+   "case": "E2 load-cell ADC: HX711 @ 80 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "adc_hx80",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 174.28811701296922,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 174.3 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 168.7 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -5.5 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 17.3 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44 true peak (N) vs e2_adc.json cable_peak (SD 29.2 N): 174.29 here vs 157.72 reference (+10.5 %) -- single kick vs the 20-kick mean of per-kick, 1 %-phase-bin-averaged peaks (binning lowers peaks; kick-to-kick SD is about 29 N)",
+   "runs": [
+    "adc_hx80"
+   ]
+  },
+  {
+   "file": "e2_hx711_80sps_range.png",
+   "case": "E2 load-cell ADC: HX711 @ 80 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "adc_hx80",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.873819152592295,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  13.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx80",
+      "i": 6824,
+      "step": 204824,
+      "t": 102.41200000030697,
+      "kick": 44,
+      "phase": 6.998393578716895,
+      "T": 84.92787036088602,
+      "rows": [
+       [
+        "sim time",
+        "102.4120 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   7.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  84.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  71.0 N",
+        true
+       ],
+       [
+        "reading - true",
+        " -13.9 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  8.4 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx80",
+      "i": 7157,
+      "step": 205157,
+      "t": 102.57850000030777,
+      "kick": 44,
+      "phase": 13.998666169272916,
+      "T": 148.54748253219753,
+      "rows": [
+       [
+        "sim time",
+        "102.5785 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  14.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 148.5 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 140.5 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -8.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 14.7 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "adc_hx80",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 174.28811701296922,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 174.3 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 168.7 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -5.5 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 17.3 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     },
+     {
+      "run": "adc_hx80",
+      "i": 7823,
+      "step": 205823,
+      "t": 102.91150000030936,
+      "kick": 44,
+      "phase": 27.99921135038496,
+      "T": 71.49888045724063,
+      "rows": [
+       [
+        "sim time",
+        "102.9115 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  71.5 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  89.0 N",
+        true
+       ],
+       [
+        "reading - true",
+        " +17.5 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  7.1 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_hx80",
+      "i": 8156,
+      "step": 206156,
+      "t": 103.07800000031015,
+      "kick": 44,
+      "phase": 34.99948394094098,
+      "T": 15.384512528606583,
+      "rows": [
+       [
+        "sim time",
+        "103.0780 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  35.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  15.4 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  20.3 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +4.9 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.5 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E2 load-cell ADC: HX711 @ 80 SPS | kick #44 (102.246-104.624 s), 0-35 % of the kick | border = true peak cable force | frames at 0.0-35.0 % of the kick",
+   "cols": null,
+   "key": 7389,
+   "check": "",
+   "runs": [
+    "adc_hx80"
+   ]
+  },
+  {
+   "file": "e2_ads1220_1000sps_key.png",
+   "case": "E2 load-cell ADC: ADS1220 @ 1000 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "adc_ads1k",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.0561921581923,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.1 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 171.1 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 16.9 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44 true peak (N) vs e2_adc.json cable_peak (SD 29.2 N): 171.06 here vs 154.01 reference (+11.1 %) -- single kick vs the 20-kick mean of per-kick, 1 %-phase-bin-averaged peaks (binning lowers peaks; kick-to-kick SD is about 29 N)",
+   "runs": [
+    "adc_ads1k"
+   ]
+  },
+  {
+   "file": "e2_ads1220_1000sps_range.png",
+   "case": "E2 load-cell ADC: ADS1220 @ 1000 SPS",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "adc_ads1k",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.873553016844982,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  13.8 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -0.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.4 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_ads1k",
+      "i": 6824,
+      "step": 204824,
+      "t": 102.41200000030697,
+      "kick": 44,
+      "phase": 6.998393578716895,
+      "T": 83.63346310864442,
+      "rows": [
+       [
+        "sim time",
+        "102.4120 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   7.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  83.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  83.5 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -0.1 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  8.3 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_ads1k",
+      "i": 7157,
+      "step": 205157,
+      "t": 102.57850000030777,
+      "kick": 44,
+      "phase": 13.998666169272916,
+      "T": 146.1106675900817,
+      "rows": [
+       [
+        "sim time",
+        "102.5785 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  14.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 146.1 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 145.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -0.2 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 14.5 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "adc_ads1k",
+      "i": 7389,
+      "step": 205389,
+      "t": 102.69450000030832,
+      "kick": 44,
+      "phase": 18.875732959089724,
+      "T": 171.0561921581923,
+      "rows": [
+       [
+        "sim time",
+        "102.6945 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.1 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 171.1 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 16.9 N*m",
+        false
+       ]
+      ],
+      "tag": "KEY: true peak cable force of this kick",
+      "label": null
+     },
+     {
+      "run": "adc_ads1k",
+      "i": 7823,
+      "step": 205823,
+      "t": 102.91150000030936,
+      "kick": 44,
+      "phase": 27.99921135038496,
+      "T": 71.3726972691488,
+      "rows": [
+       [
+        "sim time",
+        "102.9115 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  71.4 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  71.7 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.3 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  7.1 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "adc_ads1k",
+      "i": 8156,
+      "step": 206156,
+      "t": 103.07800000031015,
+      "kick": 44,
+      "phase": 34.99948394094098,
+      "T": 17.56639732175471,
+      "rows": [
+       [
+        "sim time",
+        "103.0780 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  35.0 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        "  17.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "  17.6 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.0 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        "  1.7 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E2 load-cell ADC: ADS1220 @ 1000 SPS | kick #44 (102.246-104.624 s), 0-35 % of the kick | border = true peak cable force | frames at 0.0-35.0 % of the kick",
+   "cols": null,
+   "key": 7389,
+   "check": "",
+   "runs": [
+    "adc_ads1k"
+   ]
+  },
+  {
+   "file": "e2_compare_4adc_same_instant.png",
+   "case": "E2 load-cell ADC (4 cases)",
+   "camera": "knee_closeup_R",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 171.10800604497274,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.1 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        "ideal sensor: true force + 0.5 N noise",
+        true
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 163.9 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 16.9 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "Ideal"
+     },
+     {
+      "run": "adc_hx10",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 272.5751627642862,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 272.6 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 124.9 N",
+        true
+       ],
+       [
+        "reading - true",
+        "-147.7 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 173.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 27.0 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "HX711 @ 10 SPS"
+     }
+    ],
+    [
+     {
+      "run": "adc_hx80",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 174.1877787469188,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 174.2 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 168.7 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  -5.4 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.0 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 17.2 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "HX711 @ 80 SPS"
+     },
+     {
+      "run": "adc_ads1k",
+      "i": 7391,
+      "step": 205391,
+      "t": 102.69550000030833,
+      "kick": 44,
+      "phase": 18.917776638312283,
+      "T": 170.9508391632612,
+      "rows": [
+       [
+        "sim time",
+        "102.6955 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  18.9 %",
+        false
+       ],
+       [
+        "TRUE cable force",
+        " 171.0 N",
+        true
+       ],
+       [
+        "reading the controller sees",
+        " 171.0 N",
+        true
+       ],
+       [
+        "reading - true",
+        "  +0.1 N",
+        false
+       ],
+       [
+        "Eq.4 sample, 30 % key (last cycle)",
+        " 164.1 N  (target 160 N)",
+        false
+       ],
+       [
+        "exo knee torque",
+        " 16.9 N*m",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "ADS1220 @ 1000 SPS"
+     }
+    ]
+   ],
+   "header": "E2: the four ADC cases at the same instant, t = 102.6955 s | = true peak of the HX711 @ 10 SPS case, kick #44 (102.246-104.624 s) | same seed, same kick",
+   "cols": null,
+   "key": null,
+   "check": "",
+   "runs": [
+    "default",
+    "adc_hx10",
+    "adc_hx80",
+    "adc_ads1k"
+   ]
+  },
+  {
+   "file": "e3_icm42688p_key.png",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "imu_icm",
+      "i": 10751,
+      "step": 208751,
+      "t": 104.37550000031635,
+      "kick": 44,
+      "phase": 89.55115773221088,
+      "T": 13.576948529131098,
+      "rows": [
+       [
+        "sim time",
+        "104.3755 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  89.6 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.27 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.36 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.91 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.78 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER (controller detected the PD point)",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "this frame IMU error -0.91 deg; e3_imu.json knee_err_rms 1.09 deg, trigger 89.7 +/- 0.28 %",
+   "runs": [
+    "imu_icm"
+   ]
+  },
+  {
+   "file": "e3_icm42688p_range.png",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "imu_icm",
+      "i": 10535,
+      "step": 208535,
+      "t": 104.26750000031583,
+      "kick": 44,
+      "phase": 85.01044037617454,
+      "T": 13.391436126580553,
+      "rows": [
+       [
+        "sim time",
+        "104.2675 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  85.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 37.61 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 36.67 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.94 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.78 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm",
+      "i": 10630,
+      "step": 208630,
+      "t": 104.31500000031606,
+      "kick": 44,
+      "phase": 87.00751513924608,
+      "T": 13.46872485206225,
+      "rows": [
+       [
+        "sim time",
+        "104.3150 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  87.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 41.45 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 40.23 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -1.23 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.80 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm",
+      "i": 10751,
+      "step": 208751,
+      "t": 104.37550000031635,
+      "kick": 44,
+      "phase": 89.55115773221088,
+      "T": 13.576948529131098,
+      "rows": [
+       [
+        "sim time",
+        "104.3755 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  89.6 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.27 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.36 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.91 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.78 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER (controller detected the PD point)",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 10820,
+      "step": 208820,
+      "t": 104.41000000031651,
+      "kick": 44,
+      "phase": 91.00166466538916,
+      "T": 13.673140311233842,
+      "rows": [
+       [
+        "sim time",
+        "104.4100 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  91.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 48.85 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 47.65 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -1.20 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.75 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm",
+      "i": 10915,
+      "step": 208915,
+      "t": 104.45750000031674,
+      "kick": 44,
+      "phase": 92.9987394284607,
+      "T": 13.757873703638124,
+      "rows": [
+       [
+        "sim time",
+        "104.4575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  93.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 52.25 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 51.34 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.91 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.73 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm",
+      "i": 11010,
+      "step": 209010,
+      "t": 104.50500000031697,
+      "kick": 44,
+      "phase": 94.99581419153223,
+      "T": 13.849355798208965,
+      "rows": [
+       [
+        "sim time",
+        "104.5050 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  95.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 55.75 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 54.71 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -1.04 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.76 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E3 IMU trigger: ICM-42688-P, tau 0.5 s | kick #44 (102.246-104.624 s), requested 85-95 % of the kick | border = TRIGGER | frames at 85.0-95.0 % of the kick",
+   "cols": null,
+   "key": 10751,
+   "check": "",
+   "runs": [
+    "imu_icm"
+   ]
+  },
+  {
+   "file": "e3_icm42688p_softtissue_key.png",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s + 3.5 deg/segment soft tissue",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "imu_icm_soft",
+      "i": 10451,
+      "step": 208451,
+      "t": 104.22550000031563,
+      "kick": 44,
+      "phase": 83.24460584882708,
+      "T": 13.310318166915902,
+      "rows": [
+       [
+        "sim time",
+        "104.2255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  83.2 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 34.29 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.52 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+11.23 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.33 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER (controller detected the PD point)",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "this frame IMU error +11.23 deg; e3_imu.json knee_err_rms 5.03 deg, trigger 90.3 +/- 2.75 %",
+   "runs": [
+    "imu_icm_soft"
+   ]
+  },
+  {
+   "file": "e3_icm42688p_softtissue_range.png",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s + 3.5 deg/segment soft tissue",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "imu_icm_soft",
+      "i": 10451,
+      "step": 208451,
+      "t": 104.22550000031563,
+      "kick": 44,
+      "phase": 83.24460584882708,
+      "T": 13.310318166915902,
+      "rows": [
+       [
+        "sim time",
+        "104.2255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  83.2 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 34.29 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.52 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+11.23 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.33 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER (controller detected the PD point)",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 10535,
+      "step": 208535,
+      "t": 104.26750000031583,
+      "kick": 44,
+      "phase": 85.01044037617454,
+      "T": 13.432891884634838,
+      "rows": [
+       [
+        "sim time",
+        "104.2675 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  85.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 37.61 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 51.55 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+13.94 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.87 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 10630,
+      "step": 208630,
+      "t": 104.31500000031606,
+      "kick": 44,
+      "phase": 87.00751513924608,
+      "T": 13.511252798284595,
+      "rows": [
+       [
+        "sim time",
+        "104.3150 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  87.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 41.45 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 51.66 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+10.21 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "-0.05 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm_soft",
+      "i": 10725,
+      "step": 208725,
+      "t": 104.36250000031629,
+      "kick": 44,
+      "phase": 89.00458990231762,
+      "T": 13.59624973658405,
+      "rows": [
+       [
+        "sim time",
+        "104.3625 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  89.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 45.26 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 57.07 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+11.81 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+1.91 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 10820,
+      "step": 208820,
+      "t": 104.41000000031651,
+      "kick": 44,
+      "phase": 91.00166466538916,
+      "T": 13.675236508373748,
+      "rows": [
+       [
+        "sim time",
+        "104.4100 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  91.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 48.85 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 52.80 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " +3.95 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "-0.03 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 10915,
+      "step": 208915,
+      "t": 104.45750000031674,
+      "kick": 44,
+      "phase": 92.9987394284607,
+      "T": 13.760665734662823,
+      "rows": [
+       [
+        "sim time",
+        "104.4575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  93.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 52.25 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 52.26 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " +0.00 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+1.51 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E3 IMU trigger: ICM-42688-P, tau 0.5 s + 3.5 deg/segment soft tissue | kick #44 (102.246-104.624 s), requested 85-95 % of the kick | border = TRIGGER | frames at 83.2-93.0 % of the kick",
+   "cols": null,
+   "key": 10451,
+   "check": "",
+   "runs": [
+    "imu_icm_soft"
+   ]
+  },
+  {
+   "file": "e3_trigger_events_6kicks.png",
+   "case": "E3 IMU trigger (2 cases)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "imu_icm",
+      "i": 10751,
+      "step": 208751,
+      "t": 104.37550000031635,
+      "kick": 44,
+      "phase": 89.55115773221088,
+      "T": 13.576948529131098,
+      "rows": [
+       [
+        "sim time",
+        "104.3755 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  89.6 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.27 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.36 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.91 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.78 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 89.6 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 10451,
+      "step": 208451,
+      "t": 104.22550000031563,
+      "kick": 44,
+      "phase": 83.24460584882708,
+      "T": 13.310318166915902,
+      "rows": [
+       [
+        "sim time",
+        "104.2255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  83.2 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 34.29 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.52 deg",
+        true
+       ],
+       [
+        "IMU error",
+        "+11.23 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.33 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 83.2 % of kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 15421,
+      "step": 213421,
+      "t": 106.7105000003275,
+      "kick": 45,
+      "phase": 89.98120702567185,
+      "T": 13.56062919948729,
+      "rows": [
+       [
+        "sim time",
+        "106.7105 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#45   phase  90.0 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 45.91 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.13 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.78 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.73 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 90.0 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 15451,
+      "step": 213451,
+      "t": 106.72550000032757,
+      "kick": 45,
+      "phase": 90.62809945017119,
+      "T": 13.58526386511175,
+      "rows": [
+       [
+        "sim time",
+        "106.7255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#45   phase  90.6 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.96 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 46.69 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.27 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.66 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 90.6 % of kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 19911,
+      "step": 217911,
+      "t": 108.95550000033822,
+      "kick": 46,
+      "phase": 89.89942346300332,
+      "T": 13.565078281625924,
+      "rows": [
+       [
+        "sim time",
+        "108.9555 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#46   phase  89.9 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 45.95 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.08 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.87 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.77 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 89.9 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 20011,
+      "step": 218011,
+      "t": 109.00550000033846,
+      "kick": 46,
+      "phase": 92.13274977002398,
+      "T": 13.64860307069491,
+      "rows": [
+       [
+        "sim time",
+        "109.0055 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#46   phase  92.1 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 49.61 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.38 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -4.23 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.18 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 92.1 % of kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 24741,
+      "step": 222741,
+      "t": 111.37050000034975,
+      "kick": 47,
+      "phase": 89.49650053883687,
+      "T": 13.57114192875707,
+      "rows": [
+       [
+        "sim time",
+        "111.3705 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#47   phase  89.5 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.06 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.21 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.85 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.74 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 89.5 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 25051,
+      "step": 223051,
+      "t": 111.52550000035049,
+      "kick": 47,
+      "phase": 95.83390829770426,
+      "T": 13.827062623459584,
+      "rows": [
+       [
+        "sim time",
+        "111.5255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#47   phase  95.8 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 57.01 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 50.90 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -6.12 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.94 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 95.8 % of kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 29701,
+      "step": 227701,
+      "t": 113.85050000036159,
+      "kick": 48,
+      "phase": 89.84429282311237,
+      "T": 13.556112323200015,
+      "rows": [
+       [
+        "sim time",
+        "113.8505 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#48   phase  89.8 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 45.73 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.02 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.71 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.68 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 89.8 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 29821,
+      "step": 227821,
+      "t": 113.91050000036188,
+      "kick": 48,
+      "phase": 92.26912308910609,
+      "T": 13.642615237297358,
+      "rows": [
+       [
+        "sim time",
+        "113.9105 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#48   phase  92.3 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 49.53 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 46.62 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -2.91 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.92 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 92.3 % of kick",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "imu_icm",
+      "i": 33931,
+      "step": 231931,
+      "t": 115.96550000037169,
+      "kick": 49,
+      "phase": 90.09080663511823,
+      "T": 13.569303629068303,
+      "rows": [
+       [
+        "sim time",
+        "115.9655 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#49   phase  90.1 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 46.14 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 45.16 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -0.98 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.83 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 90.1 % of kick",
+      "label": null
+     },
+     {
+      "run": "imu_icm_soft",
+      "i": 34131,
+      "step": 232131,
+      "t": 116.06550000037217,
+      "kick": 49,
+      "phase": 94.9248519055081,
+      "T": 13.773188002725416,
+      "rows": [
+       [
+        "sim time",
+        "116.0655 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#49   phase  94.9 %",
+        false
+       ],
+       [
+        "knee angle TRUE",
+        " 54.07 deg",
+        true
+       ],
+       [
+        "knee angle IMU (controller)",
+        " 51.21 deg",
+        true
+       ],
+       [
+        "IMU error",
+        " -2.86 deg",
+        false
+       ],
+       [
+        "IMU theta_k - theta_k-2",
+        "+0.84 deg  (trigger: 45<theta<75, 0..1)",
+        false
+       ]
+      ],
+      "tag": "TRIGGER at 94.9 % of kick",
+      "label": null
+     }
+    ]
+   ],
+   "header": "E3: trigger events of kicks #44-#49 (one row per kick, same seed) | trigger-phase SD over these 6 kicks: 0.22 % vs 4.09 %",
+   "cols": [
+    "ICM-42688-P, tau 0.5 s",
+    "ICM-42688-P, tau 0.5 s + 3.5 deg/segment soft tissue"
+   ],
+   "key": null,
+   "check": "trigger-phase SD over 6 kicks 0.22 / 4.09 % vs e3_imu.json (kicks 4-52) 0.28 / 2.75 %",
+   "runs": [
+    "imu_icm",
+    "imu_icm_soft"
+   ]
+  },
+  {
+   "file": "e4_enc24_key.png",
+   "case": "E4 encoder: encoder 24 bit (reference)",
+   "camera": "actuators",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "enc24",
+      "i": 8611,
+      "step": 206611,
+      "t": 103.30550000031124,
+      "kick": 44,
+      "phase": 44.564420964073086,
+      "T": 7.9668373112545225,
+      "rows": [
+       [
+        "sim time",
+        "103.3055 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  44.6 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.29 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.01 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.31 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.92 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 2.22 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 56.3 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY: largest local torque chatter of the kick (8-bit run)",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "RMS chatter (N*m) recomputed on e4's 40-60 s window vs e4_encoder.json: 1.36 here vs 1.36 reference (+0.0 %); kick #44 alone: 1.378 N*m",
+   "runs": [
+    "enc24"
+   ]
+  },
+  {
+   "file": "e4_enc8_key.png",
+   "case": "E4 encoder: encoder 8 bit",
+   "camera": "actuators",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "enc8",
+      "i": 8611,
+      "step": 206611,
+      "t": 103.30550000031124,
+      "kick": 44,
+      "phase": 44.564420964073086,
+      "T": 7.97007189332644,
+      "rows": [
+       [
+        "sim time",
+        "103.3055 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  44.6 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.80 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.16 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.96 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 6.32 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 2.22 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 56.3 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY: largest local torque chatter of the kick (8-bit run)",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "RMS chatter (N*m) recomputed on e4's 40-60 s window vs e4_encoder.json: 2.16 here vs 2.16 reference (+0.0 %); kick #44 alone: 2.170 N*m",
+   "runs": [
+    "enc8"
+   ]
+  },
+  {
+   "file": "e4_range_pm40ms_24bit_vs_8bit.png",
+   "case": "E4 encoder (2 cases)",
+   "camera": "actuators",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "enc24",
+      "i": 8531,
+      "step": 206531,
+      "t": 103.26550000031105,
+      "kick": 44,
+      "phase": 42.88267379517074,
+      "T": 19.45408461278558,
+      "rows": [
+       [
+        "sim time",
+        "103.2655 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  42.9 %",
+        false
+       ],
+       [
+        "motor torque",
+        " +1.21 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.62 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        " +0.59 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 1.00 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.61 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 54.6 %  (assist, p 10-55 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "enc8",
+      "i": 8531,
+      "step": 206531,
+      "t": 103.26550000031105,
+      "kick": 44,
+      "phase": 42.88267379517074,
+      "T": 19.1732554904051,
+      "rows": [
+       [
+        "sim time",
+        "103.2655 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  42.9 %",
+        false
+       ],
+       [
+        "motor torque",
+        " +0.33 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.70 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        " -0.37 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 1.89 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.61 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 54.6 %  (assist, p 10-55 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "enc24",
+      "i": 8571,
+      "step": 206571,
+      "t": 103.28550000031115,
+      "kick": 44,
+      "phase": 43.72354737962191,
+      "T": 8.979306934266605,
+      "rows": [
+       [
+        "sim time",
+        "103.2855 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  43.7 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.23 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -5.56 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        " -4.66 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.47 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 0.65 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 55.5 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "enc8",
+      "i": 8571,
+      "step": 206571,
+      "t": 103.28550000031115,
+      "kick": 44,
+      "phase": 43.72354737962191,
+      "T": 8.779802688799297,
+      "rows": [
+       [
+        "sim time",
+        "103.2855 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  43.7 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.13 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -5.79 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        " -4.34 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.51 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 0.65 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 55.5 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "enc24",
+      "i": 8611,
+      "step": 206611,
+      "t": 103.30550000031124,
+      "kick": 44,
+      "phase": 44.564420964073086,
+      "T": 7.9668373112545225,
+      "rows": [
+       [
+        "sim time",
+        "103.3055 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  44.6 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.29 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.01 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.31 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.92 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 2.22 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 56.3 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY",
+      "label": null
+     },
+     {
+      "run": "enc8",
+      "i": 8611,
+      "step": 206611,
+      "t": 103.30550000031124,
+      "kick": 44,
+      "phase": 44.564420964073086,
+      "T": 7.97007189332644,
+      "rows": [
+       [
+        "sim time",
+        "103.3055 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  44.6 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.80 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " +0.16 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.96 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 6.32 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 2.22 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 56.3 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": "KEY",
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "enc24",
+      "i": 8651,
+      "step": 206651,
+      "t": 103.32550000031134,
+      "kick": 44,
+      "phase": 45.40529454852426,
+      "T": 7.95704910206041,
+      "rows": [
+       [
+        "sim time",
+        "103.3255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  45.4 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.28 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -0.06 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.22 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.92 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.00 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 57.2 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "enc8",
+      "i": 8651,
+      "step": 206651,
+      "t": 103.32550000031134,
+      "kick": 44,
+      "phase": 45.40529454852426,
+      "T": 7.956733080889312,
+      "rows": [
+       [
+        "sim time",
+        "103.3255 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  45.4 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-11.51 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -0.02 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-11.49 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 6.00 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.00 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 57.2 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "enc24",
+      "i": 8691,
+      "step": 206691,
+      "t": 103.34550000031143,
+      "kick": 44,
+      "phase": 46.246168132975434,
+      "T": 7.956124448261464,
+      "rows": [
+       [
+        "sim time",
+        "103.3455 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  46.2 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-10.28 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -0.06 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-10.22 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 5.92 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.88 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 58.0 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "enc8",
+      "i": 8691,
+      "step": 206691,
+      "t": 103.34550000031143,
+      "kick": 44,
+      "phase": 46.246168132975434,
+      "T": 7.956811674028068,
+      "rows": [
+       [
+        "sim time",
+        "103.3455 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  46.2 %",
+        false
+       ],
+       [
+        "motor torque",
+        "-11.30 N*m",
+        true
+       ],
+       [
+        "10 ms moving mean",
+        " -0.13 N*m",
+        false
+       ],
+       [
+        "chatter = torque - mean",
+        "-11.17 N*m",
+        true
+       ],
+       [
+        "RMS chatter, +-10 ms",
+        " 6.21 N*m",
+        true
+       ],
+       [
+        "added by 8 bit (paired), +-10 ms",
+        " 1.88 N*m RMS",
+        false
+       ],
+       [
+        "controller cycle p",
+        " 58.0 %  (return stroke, p 55-60 %)",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "E4 encoder | kick #44 (102.246-104.624 s) | -40..+40 ms around the largest 8-bit chatter (p = 56.3 %, return stroke, p 55-60 %) | kick RMS chatter 1.38 vs 2.17 N*m, added by 8 bit 1.68 N*m",
+   "cols": [
+    "encoder 24 bit (reference)",
+    "encoder 8 bit"
+   ],
+   "key": 8611,
+   "check": "added chatter (N*m), kick #44 vs e4_encoder.json (40-60 s window): 1.68 here vs 1.67 reference (+0.3 %)",
+   "runs": [
+    "enc24",
+    "enc8"
+   ]
+  },
+  {
+   "file": "water_m0_full_key.png",
+   "case": "Water load: no exo, water (1, 1)",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "water_m0_full",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +44.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.8 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44: demand 44.1 N*m, cable 0.0 N; run summary (20-kick mean): muscle_peak 46.0 N*m, cable_peak 0.0 N, motor_peak 0.38 N*m",
+   "runs": [
+    "water_m0_full"
+   ]
+  },
+  {
+   "file": "water_m0_full_range.png",
+   "case": "Water load: no exo, water (1, 1)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "water_m0_full",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -7.8 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 61.3 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_full",
+      "i": 6967,
+      "step": 204967,
+      "t": 102.48350000030732,
+      "kick": 44,
+      "phase": 10.004516643129842,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.4835 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  10.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +19.8 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 53.8 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_full",
+      "i": 7442,
+      "step": 205442,
+      "t": 102.72100000030845,
+      "kick": 44,
+      "phase": 19.98989045848753,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.7210 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  20.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +37.2 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 41.6 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "water_m0_full",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +44.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.8 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     },
+     {
+      "run": "water_m0_full",
+      "i": 8394,
+      "step": 206394,
+      "t": 103.19700000031072,
+      "kick": 44,
+      "phase": 40.00268176842547,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "103.1970 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  40.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +8.7 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 15.3 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_full",
+      "i": 8870,
+      "step": 206870,
+      "t": 103.43500000031186,
+      "kick": 44,
+      "phase": 50.00907742339443,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "103.4350 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  50.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -8.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        "  9.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "Water load: no exo, water (1, 1) | kick #44 (102.246-104.624 s), 0-50 % (strike phase) | border = peak knee demand | frames at 0.0-50.0 % of the kick",
+   "cols": null,
+   "key": 7715,
+   "check": "",
+   "runs": [
+    "water_m0_full"
+   ]
+  },
+  {
+   "file": "water_m0_low_key.png",
+   "case": "Water load: no exo, water (0.5, 0.65)",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "water_m0_low",
+      "i": 7712,
+      "step": 205712,
+      "t": 102.8560000003091,
+      "kick": 44,
+      "phase": 25.665787153532953,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8560 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +29.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.5 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44: demand 29.4 N*m, cable 0.0 N; run summary (20-kick mean): muscle_peak 30.3 N*m, cable_peak 0.0 N, motor_peak 0.38 N*m",
+   "runs": [
+    "water_m0_low"
+   ]
+  },
+  {
+   "file": "water_m0_low_range.png",
+   "case": "Water load: no exo, water (0.5, 0.65)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "water_m0_low",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +6.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 61.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_low",
+      "i": 6967,
+      "step": 204967,
+      "t": 102.48350000030732,
+      "kick": 44,
+      "phase": 10.004516643129842,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.4835 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  10.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +13.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 53.6 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_low",
+      "i": 7442,
+      "step": 205442,
+      "t": 102.72100000030845,
+      "kick": 44,
+      "phase": 19.98989045848753,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.7210 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  20.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +26.0 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 41.4 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "water_m0_low",
+      "i": 7712,
+      "step": 205712,
+      "t": 102.8560000003091,
+      "kick": 44,
+      "phase": 25.665787153532953,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8560 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +29.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.5 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     },
+     {
+      "run": "water_m0_low",
+      "i": 8394,
+      "step": 206394,
+      "t": 103.19700000031072,
+      "kick": 44,
+      "phase": 40.00268176842547,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "103.1970 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  40.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +5.5 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 15.2 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m0_low",
+      "i": 8870,
+      "step": 206870,
+      "t": 103.43500000031186,
+      "kick": 44,
+      "phase": 50.00907742339443,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "103.4350 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  50.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -8.2 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        "  9.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "Water load: no exo, water (0.5, 0.65) | kick #44 (102.246-104.624 s), 0-50 % (strike phase) | border = peak knee demand | frames at 0.0-50.0 % of the kick",
+   "cols": null,
+   "key": 7712,
+   "check": "",
+   "runs": [
+    "water_m0_low"
+   ]
+  },
+  {
+   "file": "water_m2_full_key.png",
+   "case": "Water load: assist on, water (1, 1)",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 7831,
+      "step": 205831,
+      "t": 102.91550000030938,
+      "kick": 44,
+      "phase": 28.167386067275196,
+      "T": 69.9256071936377,
+      "rows": [
+       [
+        "sim time",
+        "102.9155 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.2 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +35.3 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +6.9 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  69.9 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +3.98 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 28.6 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44: demand 35.3 N*m, cable 69.9 N; run summary (20-kick mean): muscle_peak 37.9 N*m, cable_peak 154.2 N, motor_peak 10.80 N*m",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "water_m2_full_range.png",
+   "case": "Water load: assist on, water (1, 1)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "default",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.873514188489652,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -9.2 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +1.4 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.85 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 61.3 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 6967,
+      "step": 204967,
+      "t": 102.48350000030732,
+      "kick": 44,
+      "phase": 10.004516643129842,
+      "T": 114.79700218834597,
+      "rows": [
+       [
+        "sim time",
+        "102.4835 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  10.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +9.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        " +11.4 N*m",
+        true
+       ],
+       [
+        "cable force",
+        " 114.8 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +5.33 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 53.6 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 7442,
+      "step": 205442,
+      "t": 102.72100000030845,
+      "kick": 44,
+      "phase": 19.98989045848753,
+      "T": 159.70392940881942,
+      "rows": [
+       [
+        "sim time",
+        "102.7210 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  20.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +21.5 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        " +15.8 N*m",
+        true
+       ],
+       [
+        "cable force",
+        " 159.7 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +8.64 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 41.3 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "default",
+      "i": 7831,
+      "step": 205831,
+      "t": 102.91550000030938,
+      "kick": 44,
+      "phase": 28.167386067275196,
+      "T": 69.9256071936377,
+      "rows": [
+       [
+        "sim time",
+        "102.9155 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.2 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +35.3 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +6.9 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  69.9 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +3.98 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 28.6 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8394,
+      "step": 206394,
+      "t": 103.19700000031072,
+      "kick": 44,
+      "phase": 40.00268176842547,
+      "T": 14.109128972072678,
+      "rows": [
+       [
+        "sim time",
+        "103.1970 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  40.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +7.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +1.4 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  14.1 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.41 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 15.3 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "default",
+      "i": 8870,
+      "step": 206870,
+      "t": 103.43500000031186,
+      "kick": 44,
+      "phase": 50.00907742339443,
+      "T": 8.197048234857926,
+      "rows": [
+       [
+        "sim time",
+        "103.4350 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  50.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -9.2 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +0.8 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   8.2 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.01 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        "  9.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "Water load: assist on, water (1, 1) | kick #44 (102.246-104.624 s), 0-50 % (strike phase) | border = peak knee demand | frames at 0.0-50.0 % of the kick",
+   "cols": null,
+   "key": 7831,
+   "check": "",
+   "runs": [
+    "default"
+   ]
+  },
+  {
+   "file": "water_m2_low_key.png",
+   "case": "Water load: assist on, water (0.5, 0.65)",
+   "camera": "overview",
+   "kind": "key",
+   "frames": [
+    [
+     {
+      "run": "water_m2_low",
+      "i": 7831,
+      "step": 205831,
+      "t": 102.91550000030938,
+      "kick": 44,
+      "phase": 28.167386067275196,
+      "T": 65.5983824182125,
+      "rows": [
+       [
+        "sim time",
+        "102.9155 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.2 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +20.7 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +6.5 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  65.6 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +3.79 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 28.3 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     }
+    ]
+   ],
+   "header": null,
+   "cols": null,
+   "key": null,
+   "check": "kick #44: demand 20.7 N*m, cable 65.6 N; run summary (20-kick mean): muscle_peak 22.7 N*m, cable_peak 153.6 N, motor_peak 10.90 N*m",
+   "runs": [
+    "water_m2_low"
+   ]
+  },
+  {
+   "file": "water_m2_low_range.png",
+   "case": "Water load: assist on, water (0.5, 0.65)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "water_m2_low",
+      "i": 6492,
+      "step": 204492,
+      "t": 102.24600000030618,
+      "kick": 44,
+      "phase": 0.019142827772156146,
+      "T": 13.875489870517166,
+      "rows": [
+       [
+        "sim time",
+        "102.2460 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase   0.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +5.0 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +1.4 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  13.9 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.84 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 61.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m2_low",
+      "i": 6967,
+      "step": 204967,
+      "t": 102.48350000030732,
+      "kick": 44,
+      "phase": 10.004516643129842,
+      "T": 107.534297812561,
+      "rows": [
+       [
+        "sim time",
+        "102.4835 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  10.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +3.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        " +10.6 N*m",
+        true
+       ],
+       [
+        "cable force",
+        " 107.5 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +4.94 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 53.4 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m2_low",
+      "i": 7442,
+      "step": 205442,
+      "t": 102.72100000030845,
+      "kick": 44,
+      "phase": 19.98989045848753,
+      "T": 149.71441887074636,
+      "rows": [
+       [
+        "sim time",
+        "102.7210 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  20.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +11.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        " +14.8 N*m",
+        true
+       ],
+       [
+        "cable force",
+        " 149.7 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +8.13 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 41.0 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ],
+    [
+     {
+      "run": "water_m2_low",
+      "i": 7831,
+      "step": 205831,
+      "t": 102.91550000030938,
+      "kick": 44,
+      "phase": 28.167386067275196,
+      "T": 65.5983824182125,
+      "rows": [
+       [
+        "sim time",
+        "102.9155 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  28.2 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +20.7 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +6.5 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  65.6 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +3.79 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 28.3 deg",
+        false
+       ]
+      ],
+      "tag": "KEY: peak knee demand, strike phase",
+      "label": null
+     },
+     {
+      "run": "water_m2_low",
+      "i": 8394,
+      "step": 206394,
+      "t": 103.19700000031072,
+      "kick": 44,
+      "phase": 40.00268176842547,
+      "T": 23.516737656823015,
+      "rows": [
+       [
+        "sim time",
+        "103.1970 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  40.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  +3.3 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +2.3 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  23.5 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.93 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 15.2 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     },
+     {
+      "run": "water_m2_low",
+      "i": 8870,
+      "step": 206870,
+      "t": 103.43500000031186,
+      "kick": 44,
+      "phase": 50.00907742339443,
+      "T": 8.202751266756241,
+      "rows": [
+       [
+        "sim time",
+        "103.4350 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  50.0 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        "  -9.0 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +0.8 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   8.2 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +0.02 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        "  9.7 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": null
+     }
+    ]
+   ],
+   "header": "Water load: assist on, water (0.5, 0.65) | kick #44 (102.246-104.624 s), 0-50 % (strike phase) | border = peak knee demand | frames at 0.0-50.0 % of the kick",
+   "cols": null,
+   "key": 7831,
+   "check": "",
+   "runs": [
+    "water_m2_low"
+   ]
+  },
+  {
+   "file": "water_compare_2x2_same_instant.png",
+   "case": "Water load (4 cases)",
+   "camera": "overview",
+   "kind": "sheet",
+   "frames": [
+    [
+     {
+      "run": "water_m0_full",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +44.1 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.8 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "no exo, water (1, 1)"
+     },
+     {
+      "run": "water_m0_low",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 0.0,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +29.4 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  -0.0 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "   0.0 N",
+        true
+       ],
+       [
+        "motor torque",
+        " -0.38 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.4 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "no exo, water (0.5, 0.65)"
+     }
+    ],
+    [
+     {
+      "run": "default",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 98.4147676447949,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +33.7 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +9.7 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  98.4 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +4.86 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.5 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "assist on, water (1, 1)"
+     },
+     {
+      "run": "water_m2_low",
+      "i": 7715,
+      "step": 205715,
+      "t": 102.8575000003091,
+      "kick": 44,
+      "phase": 25.72885267236679,
+      "T": 92.28209387306158,
+      "rows": [
+       [
+        "sim time",
+        "102.8575 s",
+        false
+       ],
+       [
+        "kick (right leg)",
+        "#44   phase  25.7 %",
+        false
+       ],
+       [
+        "knee demand (extensor)",
+        " +19.8 N*m",
+        true
+       ],
+       [
+        "exo knee torque",
+        "  +9.1 N*m",
+        true
+       ],
+       [
+        "cable force",
+        "  92.3 N",
+        true
+       ],
+       [
+        "motor torque",
+        " +4.52 N*m",
+        false
+       ],
+       [
+        "knee angle",
+        " 32.2 deg",
+        false
+       ]
+      ],
+      "tag": null,
+      "label": "assist on, water (0.5, 0.65)"
+     }
+    ]
+   ],
+   "header": "Water-load sensitivity: four runs at the same instant, t = 102.8575 s | = peak knee demand of the no-exo full-water run, kick #44 (102.246-104.624 s) | same seed, same kinematics",
+   "cols": null,
+   "key": null,
+   "check": "",
+   "runs": [
+    "water_m0_full",
+    "water_m0_low",
+    "default",
+    "water_m2_low"
+   ]
+  }
+ ],
+ "live": [
+  {
+   "name": "live_simD_baseline",
+   "case": "Sim D baseline (assist on, ideal sensors)",
+   "run": "default",
+   "camera": "knee_closeup_R",
+   "keys": [
+    {
+     "run": "default",
+     "i": 7389,
+     "step": 205389,
+     "t": 102.69450000030832,
+     "kick": 44,
+     "phase": 18.875732959089724,
+     "T": 171.21405221112133,
+     "rows": [
+      [
+       "sim time",
+       "102.6945 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.9 %",
+       false
+      ],
+      [
+       "true cable force",
+       " 171.2 N",
+       true
+      ],
+      [
+       "exo knee torque",
+       " 17.0 N*m (0.212 N*m/kg)",
+       false
+      ],
+      [
+       "knee angle",
+       " 42.8 deg",
+       false
+      ],
+      [
+       "motor torque",
+       "  8.2 N*m",
+       false
+      ],
+      [
+       "controller cycle p",
+       " 30.0 %",
+       false
+      ]
+     ],
+     "tag": "KEY: peak cable force of this kick",
+     "label": null,
+     "file": "live_simD_baseline.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e1_power_stage",
+   "case": "E1 power stage",
+   "run": "default",
+   "camera": "actuators",
+   "keys": [
+    {
+     "run": "default",
+     "i": 7381,
+     "step": 205381,
+     "t": 102.6905000003083,
+     "kick": 44,
+     "phase": 18.70755824219949,
+     "T": 170.30340942718837,
+     "rows": [
+      [
+       "sim time",
+       "102.6905 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.7 %",
+       false
+      ],
+      [
+       "motor torque (output)",
+       "+10.08 N*m   (limit 16)",
+       true
+      ],
+      [
+       "motor speed (output)",
+       " +2.57 rad/s  (rotor  +147 rpm)",
+       false
+      ],
+      [
+       "phase current |tau|/(6*Kt)",
+       " 18.9 A",
+       true
+      ],
+      [
+       "peak |tau| within +-2.5 ms",
+       "10.08 N*m  (18.9 A, one 5 ms command step)",
+       false
+      ],
+      [
+       "cable force",
+       " 170.3 N",
+       false
+      ],
+      [
+       "controller cycle p",
+       " 30.0 %  (assist, p 10-55 %)",
+       false
+      ]
+     ],
+     "tag": "assist peak",
+     "label": null,
+     "file": "live_e1_power_stage_assist_peak.png"
+    },
+    {
+     "run": "default",
+     "i": 8791,
+     "step": 206791,
+     "t": 103.39550000031167,
+     "kick": 44,
+     "phase": 48.34835209410337,
+     "T": 7.9490293351891275,
+     "rows": [
+      [
+       "sim time",
+       "103.3955 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  48.3 %",
+       false
+      ],
+      [
+       "motor torque (output)",
+       "+16.00 N*m   (limit 16)",
+       true
+      ],
+      [
+       "motor speed (output)",
+       "-16.34 rad/s  (rotor  -936 rpm)",
+       false
+      ],
+      [
+       "phase current |tau|/(6*Kt)",
+       " 30.0 A",
+       true
+      ],
+      [
+       "peak |tau| within +-2.5 ms",
+       "16.00 N*m  (30.0 A, one 5 ms command step)",
+       false
+      ],
+      [
+       "cable force",
+       "   7.9 N",
+       false
+      ],
+      [
+       "controller cycle p",
+       " 60.2 %  (return stroke, p 55-60 %)",
+       false
+      ]
+     ],
+     "tag": "max |motor torque| = peak phase current",
+     "label": null,
+     "file": "live_e1_power_stage_return_stroke.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e2_ideal",
+   "case": "E2 load-cell ADC: Ideal",
+   "run": "default",
+   "camera": "knee_closeup_R",
+   "keys": [
+    {
+     "run": "default",
+     "i": 7389,
+     "step": 205389,
+     "t": 102.69450000030832,
+     "kick": 44,
+     "phase": 18.875732959089724,
+     "T": 171.21405221112133,
+     "rows": [
+      [
+       "sim time",
+       "102.6945 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.9 %",
+       false
+      ],
+      [
+       "TRUE cable force",
+       " 171.2 N",
+       true
+      ],
+      [
+       "reading the controller sees",
+       "ideal sensor: true force + 0.5 N noise",
+       true
+      ],
+      [
+       "Eq.4 sample, 30 % key (last cycle)",
+       " 163.9 N  (target 160 N)",
+       false
+      ],
+      [
+       "exo knee torque",
+       " 17.0 N*m",
+       false
+      ]
+     ],
+     "tag": "KEY: true peak cable force of this kick",
+     "label": null,
+     "file": "live_e2_ideal.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e2_hx711_10sps",
+   "case": "E2 load-cell ADC: HX711 @ 10 SPS",
+   "run": "adc_hx10",
+   "camera": "knee_closeup_R",
+   "keys": [
+    {
+     "run": "adc_hx10",
+     "i": 7391,
+     "step": 205391,
+     "t": 102.69550000030833,
+     "kick": 44,
+     "phase": 18.917776638312283,
+     "T": 272.5751627642862,
+     "rows": [
+      [
+       "sim time",
+       "102.6955 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.9 %",
+       false
+      ],
+      [
+       "TRUE cable force",
+       " 272.6 N",
+       true
+      ],
+      [
+       "reading the controller sees",
+       " 124.9 N",
+       true
+      ],
+      [
+       "reading - true",
+       "-147.7 N",
+       false
+      ],
+      [
+       "Eq.4 sample, 30 % key (last cycle)",
+       " 173.1 N  (target 160 N)",
+       false
+      ],
+      [
+       "exo knee torque",
+       " 27.0 N*m",
+       false
+      ]
+     ],
+     "tag": "KEY: true peak cable force of this kick",
+     "label": null,
+     "file": "live_e2_hx711_10sps.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e2_hx711_80sps",
+   "case": "E2 load-cell ADC: HX711 @ 80 SPS",
+   "run": "adc_hx80",
+   "camera": "knee_closeup_R",
+   "keys": [
+    {
+     "run": "adc_hx80",
+     "i": 7389,
+     "step": 205389,
+     "t": 102.69450000030832,
+     "kick": 44,
+     "phase": 18.875732959089724,
+     "T": 174.28811701296922,
+     "rows": [
+      [
+       "sim time",
+       "102.6945 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.9 %",
+       false
+      ],
+      [
+       "TRUE cable force",
+       " 174.3 N",
+       true
+      ],
+      [
+       "reading the controller sees",
+       " 168.7 N",
+       true
+      ],
+      [
+       "reading - true",
+       "  -5.5 N",
+       false
+      ],
+      [
+       "Eq.4 sample, 30 % key (last cycle)",
+       " 164.0 N  (target 160 N)",
+       false
+      ],
+      [
+       "exo knee torque",
+       " 17.3 N*m",
+       false
+      ]
+     ],
+     "tag": "KEY: true peak cable force of this kick",
+     "label": null,
+     "file": "live_e2_hx711_80sps.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e2_ads1220_1000sps",
+   "case": "E2 load-cell ADC: ADS1220 @ 1000 SPS",
+   "run": "adc_ads1k",
+   "camera": "knee_closeup_R",
+   "keys": [
+    {
+     "run": "adc_ads1k",
+     "i": 7389,
+     "step": 205389,
+     "t": 102.69450000030832,
+     "kick": 44,
+     "phase": 18.875732959089724,
+     "T": 171.0561921581923,
+     "rows": [
+      [
+       "sim time",
+       "102.6945 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  18.9 %",
+       false
+      ],
+      [
+       "TRUE cable force",
+       " 171.1 N",
+       true
+      ],
+      [
+       "reading the controller sees",
+       " 171.1 N",
+       true
+      ],
+      [
+       "reading - true",
+       "  +0.0 N",
+       false
+      ],
+      [
+       "Eq.4 sample, 30 % key (last cycle)",
+       " 164.1 N  (target 160 N)",
+       false
+      ],
+      [
+       "exo knee torque",
+       " 16.9 N*m",
+       false
+      ]
+     ],
+     "tag": "KEY: true peak cable force of this kick",
+     "label": null,
+     "file": "live_e2_ads1220_1000sps.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e3_icm42688p",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s",
+   "run": "imu_icm",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "imu_icm",
+     "i": 10751,
+     "step": 208751,
+     "t": 104.37550000031635,
+     "kick": 44,
+     "phase": 89.55115773221088,
+     "T": 13.576948529131098,
+     "rows": [
+      [
+       "sim time",
+       "104.3755 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  89.6 %",
+       false
+      ],
+      [
+       "knee angle TRUE",
+       " 46.27 deg",
+       true
+      ],
+      [
+       "knee angle IMU (controller)",
+       " 45.36 deg",
+       true
+      ],
+      [
+       "IMU error",
+       " -0.91 deg",
+       false
+      ],
+      [
+       "IMU theta_k - theta_k-2",
+       "+0.78 deg  (trigger: 45<theta<75, 0..1)",
+       false
+      ]
+     ],
+     "tag": "TRIGGER (controller detected the PD point)",
+     "label": null,
+     "file": "live_e3_icm42688p.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e3_icm42688p_softtissue",
+   "case": "E3 IMU trigger: ICM-42688-P, tau 0.5 s + 3.5 deg/segment soft tissue",
+   "run": "imu_icm_soft",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "imu_icm_soft",
+     "i": 10451,
+     "step": 208451,
+     "t": 104.22550000031563,
+     "kick": 44,
+     "phase": 83.24460584882708,
+     "T": 13.310318166915902,
+     "rows": [
+      [
+       "sim time",
+       "104.2255 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  83.2 %",
+       false
+      ],
+      [
+       "knee angle TRUE",
+       " 34.29 deg",
+       true
+      ],
+      [
+       "knee angle IMU (controller)",
+       " 45.52 deg",
+       true
+      ],
+      [
+       "IMU error",
+       "+11.23 deg",
+       false
+      ],
+      [
+       "IMU theta_k - theta_k-2",
+       "+0.33 deg  (trigger: 45<theta<75, 0..1)",
+       false
+      ]
+     ],
+     "tag": "TRIGGER (controller detected the PD point)",
+     "label": null,
+     "file": "live_e3_icm42688p_softtissue.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e4_enc24",
+   "case": "E4 encoder: encoder 24 bit (reference)",
+   "run": "enc24",
+   "camera": "actuators",
+   "keys": [
+    {
+     "run": "enc24",
+     "i": 8611,
+     "step": 206611,
+     "t": 103.30550000031124,
+     "kick": 44,
+     "phase": 44.564420964073086,
+     "T": 7.9668373112545225,
+     "rows": [
+      [
+       "sim time",
+       "103.3055 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  44.6 %",
+       false
+      ],
+      [
+       "motor torque",
+       "-10.29 N*m",
+       true
+      ],
+      [
+       "10 ms moving mean",
+       " +0.01 N*m",
+       false
+      ],
+      [
+       "chatter = torque - mean",
+       "-10.31 N*m",
+       true
+      ],
+      [
+       "RMS chatter, +-10 ms",
+       " 5.92 N*m",
+       true
+      ],
+      [
+       "added by 8 bit (paired), +-10 ms",
+       " 2.22 N*m RMS",
+       false
+      ],
+      [
+       "controller cycle p",
+       " 56.3 %  (return stroke, p 55-60 %)",
+       false
+      ]
+     ],
+     "tag": "largest local torque chatter (8-bit run)",
+     "label": null,
+     "file": "live_e4_enc24.png"
+    }
+   ]
+  },
+  {
+   "name": "live_e4_enc8",
+   "case": "E4 encoder: encoder 8 bit",
+   "run": "enc8",
+   "camera": "actuators",
+   "keys": [
+    {
+     "run": "enc8",
+     "i": 8611,
+     "step": 206611,
+     "t": 103.30550000031124,
+     "kick": 44,
+     "phase": 44.564420964073086,
+     "T": 7.97007189332644,
+     "rows": [
+      [
+       "sim time",
+       "103.3055 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  44.6 %",
+       false
+      ],
+      [
+       "motor torque",
+       "-10.80 N*m",
+       true
+      ],
+      [
+       "10 ms moving mean",
+       " +0.16 N*m",
+       false
+      ],
+      [
+       "chatter = torque - mean",
+       "-10.96 N*m",
+       true
+      ],
+      [
+       "RMS chatter, +-10 ms",
+       " 6.32 N*m",
+       true
+      ],
+      [
+       "added by 8 bit (paired), +-10 ms",
+       " 2.22 N*m RMS",
+       false
+      ],
+      [
+       "controller cycle p",
+       " 56.3 %  (return stroke, p 55-60 %)",
+       false
+      ]
+     ],
+     "tag": "largest local torque chatter (8-bit run)",
+     "label": null,
+     "file": "live_e4_enc8.png"
+    }
+   ]
+  },
+  {
+   "name": "live_water_m0_full",
+   "case": "Water load: no exo, water (1, 1)",
+   "run": "water_m0_full",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "water_m0_full",
+     "i": 7715,
+     "step": 205715,
+     "t": 102.8575000003091,
+     "kick": 44,
+     "phase": 25.72885267236679,
+     "T": 0.0,
+     "rows": [
+      [
+       "sim time",
+       "102.8575 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  25.7 %",
+       false
+      ],
+      [
+       "knee demand (extensor)",
+       " +44.1 N*m",
+       true
+      ],
+      [
+       "exo knee torque",
+       "  -0.0 N*m",
+       true
+      ],
+      [
+       "cable force",
+       "   0.0 N",
+       true
+      ],
+      [
+       "motor torque",
+       " -0.38 N*m",
+       false
+      ],
+      [
+       "knee angle",
+       " 32.8 deg",
+       false
+      ]
+     ],
+     "tag": "KEY: peak knee demand, strike phase",
+     "label": null,
+     "file": "live_water_m0_full.png"
+    }
+   ]
+  },
+  {
+   "name": "live_water_m0_low",
+   "case": "Water load: no exo, water (0.5, 0.65)",
+   "run": "water_m0_low",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "water_m0_low",
+     "i": 7712,
+     "step": 205712,
+     "t": 102.8560000003091,
+     "kick": 44,
+     "phase": 25.665787153532953,
+     "T": 0.0,
+     "rows": [
+      [
+       "sim time",
+       "102.8560 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  25.7 %",
+       false
+      ],
+      [
+       "knee demand (extensor)",
+       " +29.4 N*m",
+       true
+      ],
+      [
+       "exo knee torque",
+       "  -0.0 N*m",
+       true
+      ],
+      [
+       "cable force",
+       "   0.0 N",
+       true
+      ],
+      [
+       "motor torque",
+       " -0.38 N*m",
+       false
+      ],
+      [
+       "knee angle",
+       " 32.5 deg",
+       false
+      ]
+     ],
+     "tag": "KEY: peak knee demand, strike phase",
+     "label": null,
+     "file": "live_water_m0_low.png"
+    }
+   ]
+  },
+  {
+   "name": "live_water_m2_full",
+   "case": "Water load: assist on, water (1, 1)",
+   "run": "default",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "default",
+     "i": 7831,
+     "step": 205831,
+     "t": 102.91550000030938,
+     "kick": 44,
+     "phase": 28.167386067275196,
+     "T": 69.9256071936377,
+     "rows": [
+      [
+       "sim time",
+       "102.9155 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  28.2 %",
+       false
+      ],
+      [
+       "knee demand (extensor)",
+       " +35.3 N*m",
+       true
+      ],
+      [
+       "exo knee torque",
+       "  +6.9 N*m",
+       true
+      ],
+      [
+       "cable force",
+       "  69.9 N",
+       true
+      ],
+      [
+       "motor torque",
+       " +3.98 N*m",
+       false
+      ],
+      [
+       "knee angle",
+       " 28.6 deg",
+       false
+      ]
+     ],
+     "tag": "KEY: peak knee demand, strike phase",
+     "label": null,
+     "file": "live_water_m2_full.png"
+    }
+   ]
+  },
+  {
+   "name": "live_water_m2_low",
+   "case": "Water load: assist on, water (0.5, 0.65)",
+   "run": "water_m2_low",
+   "camera": "overview",
+   "keys": [
+    {
+     "run": "water_m2_low",
+     "i": 7831,
+     "step": 205831,
+     "t": 102.91550000030938,
+     "kick": 44,
+     "phase": 28.167386067275196,
+     "T": 65.5983824182125,
+     "rows": [
+      [
+       "sim time",
+       "102.9155 s",
+       false
+      ],
+      [
+       "kick (right leg)",
+       "#44   phase  28.2 %",
+       false
+      ],
+      [
+       "knee demand (extensor)",
+       " +20.7 N*m",
+       true
+      ],
+      [
+       "exo knee torque",
+       "  +6.5 N*m",
+       true
+      ],
+      [
+       "cable force",
+       "  65.6 N",
+       true
+      ],
+      [
+       "motor torque",
+       " +3.79 N*m",
+       false
+      ],
+      [
+       "knee angle",
+       " 28.3 deg",
+       false
+      ]
+     ],
+     "tag": "KEY: peak knee demand, strike phase",
+     "label": null,
+     "file": "live_water_m2_low.png"
+    }
+   ]
+  }
+ ]
+}

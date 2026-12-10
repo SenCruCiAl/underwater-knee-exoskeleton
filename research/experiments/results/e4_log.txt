@@ -1,0 +1,6 @@
+continuous (reference)           chatter 1.364 N*m  cable 143.1 N  F_pk at key 156.6 N  energy 0.249 Wh/min
+18-bit (optical / iC-MU class)   chatter 1.364 N*m  cable 143.1 N  F_pk at key 156.6 N  energy 0.249 Wh/min
+14-bit (AS5047P, MA730)          chatter 1.364 N*m  cable 143.1 N  F_pk at key 156.6 N  energy 0.249 Wh/min
+12-bit (AS5600)                  chatter 1.372 N*m  cable 143.1 N  F_pk at key 156.6 N  energy 0.250 Wh/min
+10-bit                           chatter 1.482 N*m  cable 143.1 N  F_pk at key 156.6 N  energy 0.253 Wh/min
+8-bit                            chatter 2.157 N*m  cable 143.1 N  F_pk at key 156.5 N  energy 0.283 Wh/min

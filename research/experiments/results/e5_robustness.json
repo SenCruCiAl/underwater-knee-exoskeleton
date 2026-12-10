@@ -1,0 +1,6263 @@
+{
+ "rows": [
+  {
+   "exo_peak": 0.19087635714405862,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.22794234445698,
+   "cable_peak_sd": 29.136907050515717,
+   "cable_err_rms": 29.70313118257577,
+   "muscle_peak": 37.90928171283963,
+   "muscle_avg": 8.841787640450569,
+   "motor_peak": 10.797446705993805,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2602480731457488,
+   "group": "E3",
+   "case": "Sim D default",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19087635714405862,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.22794234445698,
+   "cable_peak_sd": 29.136907050515717,
+   "cable_err_rms": 29.70313118257577,
+   "muscle_peak": 37.90928171283963,
+   "muscle_avg": 8.841787640450569,
+   "motor_peak": 10.797446705993805,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2602480731457488,
+   "group": "E2",
+   "case": "Ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19520340821778195,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 157.7241961157717,
+   "cable_peak_sd": 29.180278802931408,
+   "cable_err_rms": 29.26889055526835,
+   "muscle_peak": 37.89142790744246,
+   "muscle_avg": 8.818395405673547,
+   "motor_peak": 10.758841973862925,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2621367938474702,
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.32101827017171036,
+   "exo_peak_phase": 18.9,
+   "cable_peak": 259.38250291623905,
+   "cable_peak_sd": 28.088105746637154,
+   "cable_err_rms": 103.27547419562173,
+   "muscle_peak": 34.2873166508997,
+   "muscle_avg": 7.175025896847049,
+   "motor_peak": 14.69081594316533,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4031406776115607,
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19027253584199907,
+   "exo_peak_phase": 19.05,
+   "cable_peak": 153.74005522028,
+   "cable_peak_sd": 30.56957395109736,
+   "cable_err_rms": 31.203938216141143,
+   "muscle_peak": 37.29438382712604,
+   "muscle_avg": 8.801561063895132,
+   "motor_peak": 11.032857349660551,
+   "trig_phase_median": 89.7247790389191,
+   "trig_phase_sd": 0.2792904902127441,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2608234361964084,
+   "knee_err_rms": 1.0867048446108303,
+   "knee_err_max": 4.37917648259284,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.1912966498704155,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.5675385277572,
+   "cable_peak_sd": 29.170603829199777,
+   "cable_err_rms": 29.672137863786073,
+   "muscle_peak": 38.1579935690191,
+   "muscle_avg": 8.888566249186932,
+   "motor_peak": 10.713172750155344,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2573182793073986,
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19021846770400624,
+   "exo_peak_phase": 19.05,
+   "cable_peak": 153.69636820846878,
+   "cable_peak_sd": 30.85469869023806,
+   "cable_err_rms": 31.49203399319551,
+   "muscle_peak": 37.28448721268599,
+   "muscle_avg": 8.800759199834156,
+   "motor_peak": 11.03394833762887,
+   "trig_phase_median": 89.77703889198094,
+   "trig_phase_sd": 0.2860842618797812,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2607874560233458,
+   "knee_err_rms": 1.085563520285895,
+   "knee_err_max": 4.375799959584007,
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19047849049266602,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 153.9064664116077,
+   "cable_peak_sd": 31.32336252294768,
+   "cable_err_rms": 31.910565512645938,
+   "muscle_peak": 37.70311809783617,
+   "muscle_avg": 8.803205533935671,
+   "motor_peak": 10.846639919450002,
+   "trig_phase_median": 89.34136418647599,
+   "trig_phase_sd": 0.2842831468818112,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26296814349976017,
+   "knee_err_rms": 0.4114441822733936,
+   "knee_err_max": 1.2207715627489195,
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19059385730449654,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 153.99968270235047,
+   "cable_peak_sd": 29.160339486006002,
+   "cable_err_rms": 29.771281574893496,
+   "muscle_peak": 37.962947836478214,
+   "muscle_avg": 8.858677567772338,
+   "motor_peak": 10.783482190793682,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.259251656096661,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.18614057961712036,
+   "exo_peak_phase": 18.8,
+   "cable_peak": 150.40143792919528,
+   "cable_peak_sd": 29.353993986814874,
+   "cable_err_rms": 30.88348032209218,
+   "muscle_peak": 38.5217207725979,
+   "muscle_avg": 9.180403232503979,
+   "motor_peak": 10.663087520337829,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24378072595193792,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.17716575997863243,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 143.14979091294407,
+   "cable_peak_sd": 35.91556913522844,
+   "cable_err_rms": 39.67187483072708,
+   "muscle_peak": 42.01051337259604,
+   "muscle_avg": 10.077296542834565,
+   "motor_peak": 11.157435798850766,
+   "trig_phase_median": 89.3793776594679,
+   "trig_phase_sd": 0.330296934577722,
+   "kicks": 26,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2443830403409129,
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.17715470169621167,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 143.14085582968323,
+   "cable_peak_sd": 35.909816315330204,
+   "cable_err_rms": 39.67046319311487,
+   "muscle_peak": 42.00675786095244,
+   "muscle_avg": 10.076697344233953,
+   "motor_peak": 10.7097211882983,
+   "trig_phase_median": 89.3793776594679,
+   "trig_phase_sd": 0.330296934577722,
+   "kicks": 26,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24948161450824988,
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19293917652485087,
+   "exo_peak_phase": 22.55,
+   "cable_peak": 155.89469873738074,
+   "cable_peak_sd": 60.61242379632829,
+   "cable_err_rms": 60.75129148357726,
+   "muscle_peak": 37.609517665782064,
+   "muscle_avg": 8.71605919373622,
+   "motor_peak": 11.384523800566352,
+   "trig_phase_median": 89.7247790389191,
+   "trig_phase_sd": 2.5563178630950136,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.27475766540959656,
+   "knee_err_rms": 4.98253849835011,
+   "knee_err_max": 19.652832382818612,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19695539604610485,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.13980086545186,
+   "cable_peak_sd": 32.260470685944824,
+   "cable_err_rms": 32.2719369023581,
+   "muscle_peak": 38.538737410092864,
+   "muscle_avg": 9.033088403033368,
+   "motor_peak": 11.204035794198568,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2671706768315927,
+   "group": "E2",
+   "case": "Ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19086493163462287,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.21871054206477,
+   "cable_peak_sd": 29.13607228724567,
+   "cable_err_rms": 29.704107731491252,
+   "muscle_peak": 37.90277780800917,
+   "muscle_avg": 8.84045079462288,
+   "motor_peak": 10.354191290164582,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26532974370093193,
+   "torque_chatter_Nm": 1.3721082419545783,
+   "group": "E4",
+   "case": "24-bit",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.33266722379975666,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 268.7948480353553,
+   "cable_peak_sd": 25.557195551113086,
+   "cable_err_rms": 111.75638327842347,
+   "muscle_peak": 35.37178443931966,
+   "muscle_avg": 7.385323558950988,
+   "motor_peak": 14.943869254234286,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41568915634958403,
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19086269370033265,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.21690229296644,
+   "cable_peak_sd": 29.133520785673497,
+   "cable_err_rms": 29.701957047615007,
+   "muscle_peak": 37.903397747503824,
+   "muscle_avg": 8.840535588686953,
+   "motor_peak": 10.384770574413297,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26558393483533077,
+   "torque_chatter_Nm": 1.3790318748361687,
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.1908648384869463,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.21863527881732,
+   "cable_peak_sd": 29.13599295099954,
+   "cable_err_rms": 29.704044560968985,
+   "muscle_peak": 37.902813913675224,
+   "muscle_avg": 8.84045380875508,
+   "motor_peak": 10.356680715141731,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26533817254411846,
+   "torque_chatter_Nm": 1.3722761376644774,
+   "group": "E4",
+   "case": "14-bit",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19085003908749776,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.20667737602076,
+   "cable_peak_sd": 29.132016668969502,
+   "cable_err_rms": 29.702474345189266,
+   "muscle_peak": 37.902758303528074,
+   "muscle_avg": 8.840587527333184,
+   "motor_peak": 10.498455188864126,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2691117752175755,
+   "torque_chatter_Nm": 1.490042000188842,
+   "group": "E4",
+   "case": "10-bit",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19087767888354787,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.2290103088963,
+   "cable_peak_sd": 29.142264581719118,
+   "cable_err_rms": 29.70817912571798,
+   "muscle_peak": 37.91269888615676,
+   "muscle_avg": 8.84231749665096,
+   "motor_peak": 11.179631975530437,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.29839115910206787,
+   "torque_chatter_Nm": 2.1719702766009337,
+   "group": "E4",
+   "case": "8-bit",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.20157929032588878,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 162.8759037074144,
+   "cable_peak_sd": 32.316698928345,
+   "cable_err_rms": 32.44441171850115,
+   "muscle_peak": 38.81416360725673,
+   "muscle_avg": 9.072160310262005,
+   "motor_peak": 11.081929685891616,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2669156367312733,
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19748643613708664,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.56888082988516,
+   "cable_peak_sd": 32.237194491880764,
+   "cable_err_rms": 32.240077116008706,
+   "muscle_peak": 39.07778212337393,
+   "muscle_avg": 9.143379342434828,
+   "motor_peak": 11.040619235576653,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26202547472473553,
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19695539604610485,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.13980086545186,
+   "cable_peak_sd": 32.260470685944824,
+   "cable_err_rms": 32.2719369023581,
+   "muscle_peak": 38.538737410092864,
+   "muscle_avg": 9.033088403033368,
+   "motor_peak": 11.204035794198568,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2671706768315927,
+   "group": "E3",
+   "case": "Sim D default",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19665900185614998,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.9003145994546,
+   "cable_peak_sd": 32.23221468327751,
+   "cable_err_rms": 32.25096853381404,
+   "muscle_peak": 38.646711176647855,
+   "muscle_avg": 9.05737132081124,
+   "motor_peak": 11.174842609193865,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26589132753862277,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.191771619019075,
+   "exo_peak_phase": 18.4,
+   "cable_peak": 154.95131321609935,
+   "cable_peak_sd": 33.09257168405359,
+   "cable_err_rms": 33.47547667929702,
+   "muscle_peak": 39.29776154524396,
+   "muscle_avg": 9.414256470745793,
+   "motor_peak": 11.023438872842078,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24933415663270692,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1961682334826163,
+   "exo_peak_phase": 18.7,
+   "cable_peak": 158.50377415017977,
+   "cable_peak_sd": 32.048670461159254,
+   "cable_err_rms": 32.0835778884097,
+   "muscle_peak": 38.50612576384653,
+   "muscle_avg": 9.112845069398713,
+   "motor_peak": 11.1289164761865,
+   "trig_phase_median": 89.76321401056595,
+   "trig_phase_sd": 0.3006853586410964,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26263891685543644,
+   "knee_err_rms": 1.1001303522086627,
+   "knee_err_max": 4.71408079057736,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19616823348261664,
+   "exo_peak_phase": 18.7,
+   "cable_peak": 158.50377415018005,
+   "cable_peak_sd": 32.04867046115892,
+   "cable_err_rms": 32.08357788840936,
+   "muscle_peak": 38.50612576384808,
+   "muscle_avg": 9.112845069399215,
+   "motor_peak": 11.128916476185976,
+   "trig_phase_median": 89.76321401056595,
+   "trig_phase_sd": 0.3006853586410964,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2626389168554249,
+   "knee_err_rms": 1.1007290537130257,
+   "knee_err_max": 4.73445129385209,
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19642992403573387,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 158.71521990565304,
+   "cable_peak_sd": 32.01208062289947,
+   "cable_err_rms": 32.037852076845695,
+   "muscle_peak": 38.74311392874127,
+   "muscle_avg": 9.059848608396013,
+   "motor_peak": 11.162160067427424,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.2894412061985449,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2653011614818951,
+   "knee_err_rms": 0.4283279945832295,
+   "knee_err_max": 1.3442771523668424,
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.20800820362893996,
+   "exo_peak_phase": 22.4,
+   "cable_peak": 168.07046046172297,
+   "cable_peak_sd": 64.72066806055325,
+   "cable_err_rms": 65.22190741053615,
+   "muscle_peak": 38.16530268176924,
+   "muscle_avg": 8.954170429957324,
+   "motor_peak": 11.891886553351764,
+   "trig_phase_median": 89.8403174863419,
+   "trig_phase_sd": 2.8530417536160386,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.29034848735956764,
+   "knee_err_rms": 5.098457534524411,
+   "knee_err_max": 20.380808898034537,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19694954644193846,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.13507439001182,
+   "cable_peak_sd": 32.25731081164787,
+   "cable_err_rms": 32.268904491941896,
+   "muscle_peak": 38.51889567905858,
+   "muscle_avg": 9.02837103171167,
+   "motor_peak": 10.776255412267862,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2723265249654539,
+   "torque_chatter_Nm": 1.3957870376958967,
+   "group": "E4",
+   "case": "24-bit",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.17825267630226968,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 144.02801842421545,
+   "cable_peak_sd": 49.18008603726137,
+   "cable_err_rms": 51.70865554324181,
+   "muscle_peak": 37.721016910881005,
+   "muscle_avg": 8.897898864001702,
+   "motor_peak": 10.948117967550633,
+   "trig_phase_median": 89.25656757073833,
+   "trig_phase_sd": 0.4291372877905338,
+   "kicks": 25,
+   "triggers": 26,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24592726424764533,
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1969479886167985,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.1338156685575,
+   "cable_peak_sd": 32.257205024382884,
+   "cable_err_rms": 32.26883250570291,
+   "muscle_peak": 38.519203513141136,
+   "muscle_avg": 9.028436188194458,
+   "motor_peak": 10.785781199281839,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2723360507828185,
+   "torque_chatter_Nm": 1.3961164471581764,
+   "group": "E4",
+   "case": "14-bit",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.17823769716589138,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 144.0159152941249,
+   "cable_peak_sd": 49.17325592143303,
+   "cable_err_rms": 51.705899680784384,
+   "muscle_peak": 37.71598883439791,
+   "muscle_avg": 8.896960430094403,
+   "motor_peak": 10.530636424766875,
+   "trig_phase_median": 89.25656757073833,
+   "trig_phase_sd": 0.4291372877905338,
+   "kicks": 25,
+   "triggers": 26,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.25095737176651606,
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19694659952693205,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 159.13269328506777,
+   "cable_peak_sd": 32.25299094509186,
+   "cable_err_rms": 32.26465009638171,
+   "muscle_peak": 38.51930607756106,
+   "muscle_avg": 9.028470716009839,
+   "motor_peak": 10.801926743174956,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2725668147114428,
+   "torque_chatter_Nm": 1.4028193076819537,
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19694588872722013,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.1321189594749,
+   "cable_peak_sd": 32.2571328016748,
+   "cable_err_rms": 32.26880589804009,
+   "muscle_peak": 38.519182183997444,
+   "muscle_avg": 9.028613171209448,
+   "motor_peak": 10.934648621552354,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2761039763469776,
+   "torque_chatter_Nm": 1.5113106618124381,
+   "group": "E4",
+   "case": "10-bit",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19643954959889726,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.72299735291162,
+   "cable_peak_sd": 32.183778584672964,
+   "cable_err_rms": 32.20910336764941,
+   "muscle_peak": 37.93078623562228,
+   "muscle_avg": 8.755276008162799,
+   "motor_peak": 11.077454929372056,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2629030104850954,
+   "group": "E2",
+   "case": "Ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.1969920836955879,
+   "exo_peak_phase": 18.2,
+   "cable_peak": 159.16944445659058,
+   "cable_peak_sd": 32.25062097815482,
+   "cable_err_rms": 32.26131392220856,
+   "muscle_peak": 38.5272334080084,
+   "muscle_avg": 9.030169485493188,
+   "motor_peak": 11.387640934540306,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.3059409263792573,
+   "torque_chatter_Nm": 2.1840464947930482,
+   "group": "E4",
+   "case": "8-bit",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.3329249208332502,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 269.0030670301991,
+   "cable_peak_sd": 26.059342826559543,
+   "cable_err_rms": 112.07478739904994,
+   "muscle_peak": 34.47313275020855,
+   "muscle_avg": 7.080769043041303,
+   "motor_peak": 14.874341130616926,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41620756699667855,
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.2001447822178747,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 161.71682231522044,
+   "cable_peak_sd": 32.12770594331057,
+   "cable_err_rms": 32.173544536495704,
+   "muscle_peak": 38.350049708189225,
+   "muscle_avg": 8.843343662189392,
+   "motor_peak": 10.919644746595663,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26231604336212255,
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.1967763696621986,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.99514769190873,
+   "cable_peak_sd": 32.091344683843815,
+   "cable_err_rms": 32.107072924487326,
+   "muscle_peak": 38.55772348078163,
+   "muscle_avg": 8.900873245482964,
+   "motor_peak": 10.886278815282719,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.258237808264311,
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19643954959889726,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.72299735291162,
+   "cable_peak_sd": 32.183778584672964,
+   "cable_err_rms": 32.20910336764941,
+   "muscle_peak": 37.93078623562228,
+   "muscle_avg": 8.755276008162799,
+   "motor_peak": 11.077454929372056,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2629030104850954,
+   "group": "E3",
+   "case": "Sim D default",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19616481502001754,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.5010120351621,
+   "cable_peak_sd": 32.139195514763124,
+   "cable_err_rms": 32.1741332945411,
+   "muscle_peak": 38.055728576234266,
+   "muscle_avg": 8.78808232131687,
+   "motor_peak": 11.042180837942594,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26177214513014163,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19142769816316912,
+   "exo_peak_phase": 18.35,
+   "cable_peak": 154.67342544241515,
+   "cable_peak_sd": 32.74010068561897,
+   "cable_err_rms": 33.170568120277615,
+   "muscle_peak": 38.734695089629,
+   "muscle_avg": 9.165528030924635,
+   "motor_peak": 10.887375723874614,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24511673592107933,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19606136162541382,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 158.41742177591254,
+   "cable_peak_sd": 33.21361692203189,
+   "cable_err_rms": 33.251299266026265,
+   "muscle_peak": 37.918398234779175,
+   "muscle_avg": 8.845955821697183,
+   "motor_peak": 11.121164316544967,
+   "trig_phase_median": 89.65416136204487,
+   "trig_phase_sd": 0.24593783247331327,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.25935517353795534,
+   "knee_err_rms": 1.1210935754844003,
+   "knee_err_max": 4.606690976234242,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19606075352398974,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 158.41693043045322,
+   "cable_peak_sd": 33.21280972215435,
+   "cable_err_rms": 33.2505163704574,
+   "muscle_peak": 37.91855279546055,
+   "muscle_avg": 8.845850143576909,
+   "motor_peak": 11.121125376680302,
+   "trig_phase_median": 89.6480120428985,
+   "trig_phase_sd": 0.2448445993581616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2593874415223341,
+   "knee_err_rms": 1.1199578095262137,
+   "knee_err_max": 4.574644185888032,
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.1958845638430357,
+   "exo_peak_phase": 18.0,
+   "cable_peak": 158.27456931060357,
+   "cable_peak_sd": 31.765843502501752,
+   "cable_err_rms": 31.812669244961885,
+   "muscle_peak": 38.13420734057584,
+   "muscle_avg": 8.789299929467129,
+   "motor_peak": 11.077773228180158,
+   "trig_phase_median": 89.24829281762808,
+   "trig_phase_sd": 0.21899005382770767,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26309991402328275,
+   "knee_err_rms": 0.43152078244629727,
+   "knee_err_max": 1.2833842399383426,
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.1788476023221707,
+   "exo_peak_phase": 18.35,
+   "cable_peak": 144.50871816759576,
+   "cable_peak_sd": 39.289589242156545,
+   "cable_err_rms": 42.23330007977546,
+   "muscle_peak": 39.55644496781291,
+   "muscle_avg": 9.341926689856491,
+   "motor_peak": 10.774986073865646,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3664903345317314,
+   "kicks": 25,
+   "triggers": 26,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2406998746155915,
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.2105562342619154,
+   "exo_peak_phase": 25.55,
+   "cable_peak": 170.12926715436043,
+   "cable_peak_sd": 71.62608698346388,
+   "cable_err_rms": 72.33877514616306,
+   "muscle_peak": 37.28683426788682,
+   "muscle_avg": 8.395405047758898,
+   "motor_peak": 12.058019380437626,
+   "trig_phase_median": 89.33010457090055,
+   "trig_phase_sd": 3.0163721198178934,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.30230839991441016,
+   "knee_err_rms": 5.0066606197300585,
+   "knee_err_max": 18.19196235963658,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.17882791559007777,
+   "exo_peak_phase": 18.35,
+   "cable_peak": 144.49281130397154,
+   "cable_peak_sd": 39.28515919230697,
+   "cable_err_rms": 42.235016680701506,
+   "muscle_peak": 39.551916532696694,
+   "muscle_avg": 9.341150112214784,
+   "motor_peak": 10.358160512793045,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3664903345317314,
+   "kicks": 25,
+   "triggers": 26,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24563239984993945,
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19642922862419132,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.71465801368853,
+   "cable_peak_sd": 32.176954779988314,
+   "cable_err_rms": 32.202616709441294,
+   "muscle_peak": 37.913317540531935,
+   "muscle_avg": 8.75077989497687,
+   "motor_peak": 10.64125693602377,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2679797093440714,
+   "torque_chatter_Nm": 1.3968219535675,
+   "group": "E4",
+   "case": "24-bit",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19642928863021766,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.71470649850937,
+   "cable_peak_sd": 32.17669868463888,
+   "cable_err_rms": 32.20235888296097,
+   "muscle_peak": 37.91345089690522,
+   "muscle_avg": 8.750804622954611,
+   "motor_peak": 10.647168881823813,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2679878147297698,
+   "torque_chatter_Nm": 1.397079000614908,
+   "group": "E4",
+   "case": "14-bit",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19642650849047655,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.71246014784487,
+   "cable_peak_sd": 32.17707422405329,
+   "cable_err_rms": 32.202823858958745,
+   "muscle_peak": 37.912674475153175,
+   "muscle_avg": 8.750602090288812,
+   "motor_peak": 10.663370261013238,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26824089225662123,
+   "torque_chatter_Nm": 1.404670616969999,
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19643467413495633,
+   "exo_peak_phase": 18.05,
+   "cable_peak": 158.71905798198665,
+   "cable_peak_sd": 32.175030444482104,
+   "cable_err_rms": 32.20051857589971,
+   "muscle_peak": 37.91326859579415,
+   "muscle_avg": 8.751012012599663,
+   "motor_peak": 10.761915781801275,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2717062708755282,
+   "torque_chatter_Nm": 1.5109823085333856,
+   "group": "E4",
+   "case": "10-bit",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.1965082891140384,
+   "exo_peak_phase": 18.05,
+   "cable_peak": 158.77853882560413,
+   "cable_peak_sd": 32.153185724797986,
+   "cable_err_rms": 32.176378286779105,
+   "muscle_peak": 37.909445245847145,
+   "muscle_avg": 8.749169801739082,
+   "motor_peak": 11.218907030089309,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.3018571963223851,
+   "torque_chatter_Nm": 2.191408230048224,
+   "group": "E4",
+   "case": "8-bit",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19237508825662542,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.43891587243746,
+   "cable_peak_sd": 28.0156559301921,
+   "cable_err_rms": 28.384511016003266,
+   "muscle_peak": 36.52662678748341,
+   "muscle_avg": 8.472313673957407,
+   "motor_peak": 10.803893812914236,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2639748201769392,
+   "group": "E2",
+   "case": "Ideal",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.3331587581067522,
+   "exo_peak_phase": 18.8,
+   "cable_peak": 269.19200735824836,
+   "cable_peak_sd": 22.206994517149756,
+   "cable_err_rms": 111.42730848588461,
+   "muscle_peak": 32.97540782302379,
+   "muscle_avg": 6.746898787363844,
+   "motor_peak": 15.014634858793897,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4172984146240611,
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1966148403882227,
+   "exo_peak_phase": 18.65,
+   "cable_peak": 158.86463216905173,
+   "cable_peak_sd": 27.75138306541404,
+   "cable_err_rms": 27.77459850573724,
+   "muscle_peak": 36.72664110355783,
+   "muscle_avg": 8.496421826105232,
+   "motor_peak": 10.681768612090462,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26511108652239895,
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19303592644848286,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.97287259750152,
+   "cable_peak_sd": 27.948841495947278,
+   "cable_err_rms": 28.23748388368798,
+   "muscle_peak": 36.966861158606534,
+   "muscle_avg": 8.56138563513731,
+   "motor_peak": 10.64902687451519,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2604362199374465,
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19237508825662542,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.43891587243746,
+   "cable_peak_sd": 28.0156559301921,
+   "cable_err_rms": 28.384511016003266,
+   "muscle_peak": 36.52662678748341,
+   "muscle_avg": 8.472313673957407,
+   "motor_peak": 10.803893812914236,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2639748201769392,
+   "group": "E3",
+   "case": "Sim D default",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19238267649080149,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.44504715952044,
+   "cable_peak_sd": 28.01681032449635,
+   "cable_err_rms": 28.384665862711824,
+   "muscle_peak": 36.585723057177795,
+   "muscle_avg": 8.48277112800496,
+   "motor_peak": 10.783525343688396,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26342513563331454,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1880192911219639,
+   "exo_peak_phase": 18.7,
+   "cable_peak": 151.91943530711148,
+   "cable_peak_sd": 28.191480395928853,
+   "cable_err_rms": 29.32669590441441,
+   "muscle_peak": 37.22795372748725,
+   "muscle_avg": 8.839038757489284,
+   "motor_peak": 10.632912418258277,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24697217378810862,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19201822656396172,
+   "exo_peak_phase": 18.95,
+   "cable_peak": 155.15057191310913,
+   "cable_peak_sd": 28.787354014035873,
+   "cable_err_rms": 29.192956409027047,
+   "muscle_peak": 36.420530861079136,
+   "muscle_avg": 8.51609870150762,
+   "motor_peak": 10.878347092710088,
+   "trig_phase_median": 89.71127620292198,
+   "trig_phase_sd": 0.29044694192345893,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.261277454723708,
+   "knee_err_rms": 1.099810696371105,
+   "knee_err_max": 5.0269586420243275,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19208331476778728,
+   "exo_peak_phase": 18.9,
+   "cable_peak": 155.203163129209,
+   "cable_peak_sd": 28.61428307016815,
+   "cable_err_rms": 29.013563028085528,
+   "muscle_peak": 36.426399297052896,
+   "muscle_avg": 8.514410819422931,
+   "motor_peak": 10.881827568229268,
+   "trig_phase_median": 89.71127620292198,
+   "trig_phase_sd": 0.2892680895712074,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26121681498376564,
+   "knee_err_rms": 1.0991365523347028,
+   "knee_err_max": 5.010774269898466,
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19185452978582787,
+   "exo_peak_phase": 18.65,
+   "cable_peak": 155.0183050486438,
+   "cable_peak_sd": 28.091318531525527,
+   "cable_err_rms": 28.52962427772222,
+   "muscle_peak": 36.57729667578134,
+   "muscle_avg": 8.459632244530955,
+   "motor_peak": 10.90795184993316,
+   "trig_phase_median": 89.31507421503963,
+   "trig_phase_sd": 0.2694436033168394,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26481831852614535,
+   "knee_err_rms": 0.41926456912587534,
+   "knee_err_max": 1.3783247616821983,
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.17645899466683007,
+   "exo_peak_phase": 18.05,
+   "cable_peak": 142.57872511207356,
+   "cable_peak_sd": 44.15995977094864,
+   "cable_err_rms": 47.47212725055091,
+   "muscle_peak": 40.7183828119051,
+   "muscle_avg": 9.701548389002555,
+   "motor_peak": 10.900790147096568,
+   "trig_phase_median": 89.36451632327592,
+   "trig_phase_sd": 0.2801474105337348,
+   "kicks": 25,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24255424656411037,
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1764374634880305,
+   "exo_peak_phase": 18.05,
+   "cable_peak": 142.56132793700064,
+   "cable_peak_sd": 44.14868958357659,
+   "cable_err_rms": 47.468032140250344,
+   "muscle_peak": 40.714970631032664,
+   "muscle_avg": 9.700867432515274,
+   "motor_peak": 10.500221071695632,
+   "trig_phase_median": 89.36451632327592,
+   "trig_phase_sd": 0.2801474105337348,
+   "kicks": 25,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24755970444405942,
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.16384635900018749,
+   "exo_peak_phase": 32.35,
+   "cable_peak": 132.3877256844258,
+   "cable_peak_sd": 88.77596317456322,
+   "cable_err_rms": 92.97101338831325,
+   "muscle_peak": 36.790736579216386,
+   "muscle_avg": 9.068912480746341,
+   "motor_peak": 11.434730272817111,
+   "trig_phase_median": 89.98975620891152,
+   "trig_phase_sd": 3.868916331805847,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.28922579490868416,
+   "knee_err_rms": 5.398559417954951,
+   "knee_err_max": 22.557317724480452,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1923602685476658,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.42694155957236,
+   "cable_peak_sd": 28.00859665721013,
+   "cable_err_rms": 28.379470576560244,
+   "muscle_peak": 36.51472631116292,
+   "muscle_avg": 8.46968434853787,
+   "motor_peak": 10.344188540168016,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2689725246555065,
+   "torque_chatter_Nm": 1.3776755398886058,
+   "group": "E4",
+   "case": "24-bit",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19236028769172572,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.42695702795731,
+   "cable_peak_sd": 28.008452923628276,
+   "cable_err_rms": 28.379326228775234,
+   "muscle_peak": 36.51471954212183,
+   "muscle_avg": 8.46967693091607,
+   "motor_peak": 10.344869304844115,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26898727159696173,
+   "torque_chatter_Nm": 1.3779176591594282,
+   "group": "E4",
+   "case": "14-bit",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1923603449108331,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.42700326094985,
+   "cable_peak_sd": 28.009346316523843,
+   "cable_err_rms": 28.38020049707773,
+   "muscle_peak": 36.51509417475153,
+   "muscle_avg": 8.469755065861609,
+   "motor_peak": 10.363493875101192,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2691987635652942,
+   "torque_chatter_Nm": 1.3846875374027174,
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.1923691006062686,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.43407785578717,
+   "cable_peak_sd": 28.007383372011475,
+   "cable_err_rms": 28.377124032816255,
+   "muscle_peak": 36.516258972345966,
+   "muscle_avg": 8.470184073499222,
+   "motor_peak": 10.497011678124927,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.272636929208773,
+   "torque_chatter_Nm": 1.49347702304305,
+   "group": "E4",
+   "case": "10-bit",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.19237336601360333,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 155.43752430146716,
+   "cable_peak_sd": 27.999866304719596,
+   "cable_err_rms": 28.369150455765762,
+   "muscle_peak": 36.519958946304556,
+   "muscle_avg": 8.470785980619038,
+   "motor_peak": 11.029903317521935,
+   "trig_phase_median": 89.39607420857044,
+   "trig_phase_sd": 0.3273689901555191,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.30251006171304096,
+   "torque_chatter_Nm": 2.187194779966266,
+   "group": "E4",
+   "case": "8-bit",
+   "seed": 4
+  },
+  {
+   "exo_peak": 0.18836542481469867,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.1991110511655,
+   "cable_peak_sd": 25.953091682599766,
+   "cable_err_rms": 27.100126130287247,
+   "muscle_peak": 38.5247652427862,
+   "muscle_avg": 9.125281548730042,
+   "motor_peak": 11.197771586060266,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2667999569261479,
+   "group": "E2",
+   "case": "Ideal",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.34070191117071463,
+   "exo_peak_phase": 18.9,
+   "cable_peak": 275.2868689390684,
+   "cable_peak_sd": 20.150545961016345,
+   "cable_err_rms": 117.03463868573684,
+   "muscle_peak": 33.98280586625746,
+   "muscle_avg": 7.137281410859542,
+   "motor_peak": 15.111719121504782,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.43600724941836516,
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.19293029595341532,
+   "exo_peak_phase": 19.15,
+   "cable_peak": 155.8875232428363,
+   "cable_peak_sd": 25.826147441390376,
+   "cable_err_rms": 26.151526852989793,
+   "muscle_peak": 38.686635540166776,
+   "muscle_avg": 9.148269439762169,
+   "motor_peak": 11.099671295936801,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26753080946657365,
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18887095688735644,
+   "exo_peak_phase": 19.15,
+   "cable_peak": 152.60758055740342,
+   "cable_peak_sd": 25.84930941529388,
+   "cable_err_rms": 26.885584659123197,
+   "muscle_peak": 38.92744085131722,
+   "muscle_avg": 9.21292095792761,
+   "motor_peak": 11.072930032120755,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26278151662982047,
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18816105978498626,
+   "exo_peak_phase": 19.15,
+   "cable_peak": 152.0339842722846,
+   "cable_peak_sd": 25.876308911514293,
+   "cable_err_rms": 27.074725658043572,
+   "muscle_peak": 38.576427202400076,
+   "muscle_avg": 9.151276694064105,
+   "motor_peak": 11.183076493789027,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26551572162734244,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18836542481469867,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.1991110511655,
+   "cable_peak_sd": 25.953091682599766,
+   "cable_err_rms": 27.100126130287247,
+   "muscle_peak": 38.5247652427862,
+   "muscle_avg": 9.125281548730042,
+   "motor_peak": 11.197771586060266,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2667999569261479,
+   "group": "E3",
+   "case": "Sim D default",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18401519578885128,
+   "exo_peak_phase": 19.2,
+   "cable_peak": 148.68412951326232,
+   "cable_peak_sd": 25.873730643965548,
+   "cable_err_rms": 28.240022349656574,
+   "muscle_peak": 39.292515133475135,
+   "muscle_avg": 9.504850568849946,
+   "motor_peak": 11.02005067763601,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.24891711920990622,
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18805722952464093,
+   "exo_peak_phase": 19.35,
+   "cable_peak": 151.95008950582036,
+   "cable_peak_sd": 25.062010870649885,
+   "cable_err_rms": 26.323097231231678,
+   "muscle_peak": 38.54717095754865,
+   "muscle_avg": 9.204393715022642,
+   "motor_peak": 11.032744092065482,
+   "trig_phase_median": 89.75013837684168,
+   "trig_phase_sd": 0.2577891468836503,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2628555397674537,
+   "knee_err_rms": 1.1319480896964365,
+   "knee_err_max": 4.725739728665321,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18812679734794888,
+   "exo_peak_phase": 19.3,
+   "cable_peak": 152.00630025084246,
+   "cable_peak_sd": 25.098730394224372,
+   "cable_err_rms": 26.340947270013736,
+   "muscle_peak": 38.54797613908276,
+   "muscle_avg": 9.195216409495151,
+   "motor_peak": 11.03615367400504,
+   "trig_phase_median": 89.80127428557186,
+   "trig_phase_sd": 0.25941211685080595,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26269999352368756,
+   "knee_err_rms": 1.1318291006266041,
+   "knee_err_max": 4.740439448211832,
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.1886214926387863,
+   "exo_peak_phase": 18.7,
+   "cable_peak": 152.40601364612564,
+   "cable_peak_sd": 24.824141598413767,
+   "cable_err_rms": 25.959711763440794,
+   "muscle_peak": 38.7775266887614,
+   "muscle_avg": 9.135854581991428,
+   "motor_peak": 10.919638688500138,
+   "trig_phase_median": 89.33881050103604,
+   "trig_phase_sd": 0.2538101318757876,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2669290406808681,
+   "knee_err_rms": 0.4426301068688378,
+   "knee_err_max": 1.3405842621221926,
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18610860003075255,
+   "exo_peak_phase": 30.3,
+   "cable_peak": 150.3755984492496,
+   "cable_peak_sd": 73.63280895425964,
+   "cable_err_rms": 74.2591385602108,
+   "muscle_peak": 38.801486897087884,
+   "muscle_avg": 9.048766644043493,
+   "motor_peak": 11.640118730289757,
+   "trig_phase_median": 89.59519939811777,
+   "trig_phase_sd": 13.294997610027071,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2891953684703478,
+   "knee_err_rms": 5.450169667263719,
+   "knee_err_max": 23.110732516721715,
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18147600644381356,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 146.63246657413475,
+   "cable_peak_sd": 36.682409344210306,
+   "cable_err_rms": 39.04215804982906,
+   "muscle_peak": 43.08891017837952,
+   "muscle_avg": 10.342136210020453,
+   "motor_peak": 11.227983653540303,
+   "trig_phase_median": 89.38115356283903,
+   "trig_phase_sd": 0.260941206093437,
+   "kicks": 26,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2528445975209076,
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18834831985217737,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.18529025526908,
+   "cable_peak_sd": 25.949093842532584,
+   "cable_err_rms": 27.100279696766144,
+   "muscle_peak": 38.510590620852525,
+   "muscle_avg": 9.12211139664389,
+   "motor_peak": 10.794579324102923,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2720631758074974,
+   "torque_chatter_Nm": 1.409308753797716,
+   "group": "E4",
+   "case": "24-bit",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18146635693435725,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 146.62466977829087,
+   "cable_peak_sd": 36.677693634475595,
+   "cable_err_rms": 39.04039790888687,
+   "muscle_peak": 43.078997724929685,
+   "muscle_avg": 10.34058806902676,
+   "motor_peak": 10.736693756587783,
+   "trig_phase_median": 89.38115356283903,
+   "trig_phase_sd": 0.260941206093437,
+   "kicks": 26,
+   "triggers": 27,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.25811685724167377,
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.188348226056036,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.1852144680626,
+   "cable_peak_sd": 25.94857443576908,
+   "cable_err_rms": 27.099804208865176,
+   "muscle_peak": 38.51078259321524,
+   "muscle_avg": 9.122151731454847,
+   "motor_peak": 10.797489058825283,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.27207456795165463,
+   "torque_chatter_Nm": 1.4096746182070254,
+   "group": "E4",
+   "case": "14-bit",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18835349554327382,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.189472209493,
+   "cable_peak_sd": 25.94749609179917,
+   "cable_err_rms": 27.097544128577685,
+   "muscle_peak": 38.51064216128271,
+   "muscle_avg": 9.122085730527264,
+   "motor_peak": 10.82523961547971,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2723088783577361,
+   "torque_chatter_Nm": 1.4165191026533943,
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18835667780683701,
+   "exo_peak_phase": 19.1,
+   "cable_peak": 152.1920434758808,
+   "cable_peak_sd": 25.950314012382464,
+   "cable_err_rms": 27.099501516149505,
+   "muscle_peak": 38.50733764117896,
+   "muscle_avg": 9.121515222679594,
+   "motor_peak": 10.87490854908094,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.27593391100555825,
+   "torque_chatter_Nm": 1.5228051515495162,
+   "group": "E4",
+   "case": "10-bit",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.18840518753826785,
+   "exo_peak_phase": 19.05,
+   "cable_peak": 152.23123929968108,
+   "cable_peak_sd": 25.938557839620273,
+   "cable_err_rms": 27.07697223875199,
+   "muscle_peak": 38.513221164785456,
+   "muscle_avg": 9.122293458856365,
+   "motor_peak": 11.278412689298964,
+   "trig_phase_median": 89.4565207211002,
+   "trig_phase_sd": 0.4227097575421046,
+   "kicks": 52,
+   "triggers": 53,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.3048848912061808,
+   "torque_chatter_Nm": 2.194369152621543,
+   "group": "E4",
+   "case": "8-bit",
+   "seed": 5
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 45.961612354469445,
+   "muscle_avg": 11.979743615655538,
+   "motor_peak": 0.3784957454192038,
+   "trig_phase_median": 89.34178810200125,
+   "trig_phase_sd": 0.3065235525269301,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173898,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19087635714405862,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.22794234445698,
+   "cable_peak_sd": 29.136907050515717,
+   "cable_err_rms": 29.70313118257577,
+   "muscle_peak": 37.90928171283963,
+   "muscle_avg": 8.841787640450569,
+   "motor_peak": 10.797446705993805,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2602480731457488,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.419818014059097,
+   "p_cu": 7.42694537975313,
+   "p_inv_EPC2218": 0.5439354998931589,
+   "p_batt_EPC2218": 17.6569710830545,
+   "p_inv_Infineon": 1.1244823621461804,
+   "p_batt_Infineon": 19.03633451335486,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 37.69434756890512,
+   "muscle_avg": 10.022734754695005,
+   "motor_peak": 0.3784957454193806,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.3355840016559597,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173968,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.32101827017171036,
+   "exo_peak_phase": 18.9,
+   "cable_peak": 259.38250291623905,
+   "cable_peak_sd": 28.088105746637154,
+   "cable_err_rms": 103.27547419562173,
+   "muscle_peak": 34.2873166508997,
+   "muscle_avg": 7.175025896847049,
+   "motor_peak": 14.69081594316533,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.31854337313052883,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4031406776115607,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.1897307962730722,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 153.30233008631225,
+   "cable_peak_sd": 29.700933272645795,
+   "cable_err_rms": 30.446743989117724,
+   "muscle_peak": 29.562230568577622,
+   "muscle_avg": 6.881480354006456,
+   "motor_peak": 10.828231534291016,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.31452755056586545,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26142298210742193,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.451219587075193,
+   "p_cu": 7.417898941050065,
+   "p_inv_EPC2218": 0.543754750077558,
+   "p_batt_EPC2218": 17.679145467551926,
+   "p_inv_Infineon": 1.1244448361302386,
+   "p_batt_Infineon": 19.058652121651946,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.3299734819131611,
+   "exo_peak_phase": 18.65,
+   "cable_peak": 266.61830676752743,
+   "cable_peak_sd": 27.797322320378953,
+   "cable_err_rms": 110.18236912572543,
+   "muscle_peak": 26.031546608585614,
+   "muscle_avg": 5.126110326396497,
+   "motor_peak": 14.838555860222083,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.31452755056586545,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41366524486796,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 28.903942368976317,
+   "muscle_avg": 7.976073212113604,
+   "motor_peak": 0.378495745419266,
+   "trig_phase_median": 88.95625246020983,
+   "trig_phase_sd": 0.33884972018943305,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173944,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.18981505249862243,
+   "exo_peak_phase": 18.3,
+   "cable_peak": 153.37040904847788,
+   "cable_peak_sd": 28.264106954459596,
+   "cable_err_rms": 29.031211103184027,
+   "muscle_peak": 22.08654929402087,
+   "muscle_avg": 4.785943509109138,
+   "motor_peak": 10.879687006129505,
+   "trig_phase_median": 88.95625246020983,
+   "trig_phase_sd": 0.35365083870484015,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26367880595349197,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.556336361218247,
+   "p_cu": 7.5669536723741055,
+   "p_inv_EPC2218": 0.5491018066587783,
+   "p_batt_EPC2218": 17.938664029600243,
+   "p_inv_Infineon": 1.132969346948181,
+   "p_batt_Infineon": 19.321348137936983,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.3368279549364225,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 272.1567154319139,
+   "cable_peak_sd": 24.57675356184206,
+   "cable_err_rms": 114.8178802805331,
+   "muscle_peak": 19.507437124918738,
+   "muscle_avg": 3.279693095712375,
+   "motor_peak": 14.982225373041866,
+   "trig_phase_median": 88.95625246020983,
+   "trig_phase_sd": 0.35365083870484015,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4206358250342472,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 47.22132290102841,
+   "muscle_avg": 12.321752147949075,
+   "motor_peak": 0.37849574541928227,
+   "trig_phase_median": 89.35386542052753,
+   "trig_phase_sd": 0.3044998584057395,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739404,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19097616411061452,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 154.30858629279027,
+   "cable_peak_sd": 29.036942426287485,
+   "cable_err_rms": 29.58946122277574,
+   "muscle_peak": 39.10851406652084,
+   "muscle_avg": 9.17770092788089,
+   "motor_peak": 10.798848394112344,
+   "trig_phase_median": 89.35806159202761,
+   "trig_phase_sd": 0.30430222400514373,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26070413505562023,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.433566520807898,
+   "p_cu": 7.441731648535906,
+   "p_inv_EPC2218": 0.5445070054366669,
+   "p_batt_EPC2218": 17.686077364129584,
+   "p_inv_Infineon": 1.1254648657810304,
+   "p_batt_Infineon": 19.065851792521286,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.32214153281691665,
+   "exo_peak_phase": 18.9,
+   "cable_peak": 260.29009822597044,
+   "cable_peak_sd": 27.55921083363309,
+   "cable_err_rms": 104.00775886417046,
+   "muscle_peak": 35.47238163744118,
+   "muscle_avg": 7.506625991763157,
+   "motor_peak": 14.727811469866051,
+   "trig_phase_median": 89.35806159202761,
+   "trig_phase_sd": 0.30430222400514373,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.40481260352036313,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 39.00118942262801,
+   "muscle_avg": 10.372235922771612,
+   "motor_peak": 0.37849574541931885,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.3197705753386849,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173959,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19018804019587113,
+   "exo_peak_phase": 18.55,
+   "cable_peak": 153.67178280648105,
+   "cable_peak_sd": 29.678358304721932,
+   "cable_err_rms": 30.345531541098545,
+   "muscle_peak": 30.804772048406818,
+   "muscle_avg": 7.215550335898928,
+   "motor_peak": 10.836619654177621,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.308300837560512,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26139232586491196,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.470660161097784,
+   "p_cu": 7.459961293686504,
+   "p_inv_EPC2218": 0.545172239748497,
+   "p_batt_EPC2218": 17.7420658838819,
+   "p_inv_Infineon": 1.1265447537646671,
+   "p_batt_Infineon": 19.122254965945405,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 30.261633624576678,
+   "muscle_avg": 8.33501057346724,
+   "motor_peak": 0.3784957454194352,
+   "trig_phase_median": 88.95625246020983,
+   "trig_phase_sd": 0.35365083870484015,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739195,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | no exo",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.19004516404215022,
+   "exo_peak_phase": 18.3,
+   "cable_peak": 153.55633898971837,
+   "cable_peak_sd": 28.16160149481337,
+   "cable_err_rms": 28.889385005016955,
+   "muscle_peak": 22.694716006037346,
+   "muscle_avg": 5.120528101086857,
+   "motor_peak": 10.90385790062468,
+   "trig_phase_median": 89.01580914889784,
+   "trig_phase_sd": 0.33465282851028966,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26424601842233275,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.598768655453751,
+   "p_cu": 7.611201511355363,
+   "p_inv_EPC2218": 0.550740384893274,
+   "p_batt_EPC2218": 18.0269827410515,
+   "p_inv_Infineon": 1.1356698130532412,
+   "p_batt_Infineon": 19.410728737258808,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, ideal",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.32655202069145944,
+   "exo_peak_phase": 18.65,
+   "cable_peak": 263.85376886493043,
+   "cable_peak_sd": 28.029482000200765,
+   "cable_err_rms": 107.5697781379601,
+   "muscle_peak": 27.199046137619984,
+   "muscle_avg": 5.492243594610543,
+   "motor_peak": 14.765143264929804,
+   "trig_phase_median": 89.30847488628785,
+   "trig_phase_sd": 0.308300837560512,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41346461026040476,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.333528677890897,
+   "exo_peak_phase": 18.5,
+   "cable_peak": 269.4909022449425,
+   "cable_peak_sd": 25.53914595209354,
+   "cable_err_rms": 112.4300033370714,
+   "muscle_peak": 20.184780492039604,
+   "muscle_avg": 3.602285411823554,
+   "motor_peak": 14.912294214044357,
+   "trig_phase_median": 89.01580914889784,
+   "trig_phase_sd": 0.33465282851028966,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41605102894736534,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 1
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 47.31780566995677,
+   "muscle_avg": 12.366163885107673,
+   "motor_peak": 0.3784957454192464,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.3877770334089145,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173876,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19695539604610485,
+   "exo_peak_phase": 18.15,
+   "cable_peak": 159.13980086545186,
+   "cable_peak_sd": 32.260470685944824,
+   "cable_err_rms": 32.2719369023581,
+   "muscle_peak": 38.538737410092864,
+   "muscle_avg": 9.033088403033368,
+   "motor_peak": 11.204035794198568,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2671706768315927,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.797417816812051,
+   "p_cu": 8.151536505818811,
+   "p_inv_EPC2218": 0.5678950360000585,
+   "p_batt_EPC2218": 18.78312154798003,
+   "p_inv_Infineon": 1.1590928577968589,
+   "p_batt_Infineon": 20.17313593782417,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.33266722379975666,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 268.7948480353553,
+   "cable_peak_sd": 25.557195551113086,
+   "cable_err_rms": 111.75638327842347,
+   "muscle_peak": 35.37178443931966,
+   "muscle_avg": 7.385323558950988,
+   "motor_peak": 14.943869254234286,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41568915634958403,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 38.76385962489478,
+   "muscle_avg": 10.331783993541107,
+   "motor_peak": 0.378495745419305,
+   "trig_phase_median": 89.15217271162217,
+   "trig_phase_sd": 0.32822578489185156,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173887,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1983175351255802,
+   "exo_peak_phase": 18.0,
+   "cable_peak": 160.24040814106064,
+   "cable_peak_sd": 31.61804449514722,
+   "cable_err_rms": 31.618958454879532,
+   "muscle_peak": 29.980869795124356,
+   "muscle_avg": 6.965879378260409,
+   "motor_peak": 11.164152221342947,
+   "trig_phase_median": 89.15217271162217,
+   "trig_phase_sd": 0.31502822610726966,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2661729650816245,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.791971065742368,
+   "p_cu": 8.183514017959006,
+   "p_inv_EPC2218": 0.5689629249501179,
+   "p_batt_EPC2218": 18.810720198000602,
+   "p_inv_Infineon": 1.1606569603025987,
+   "p_batt_Infineon": 20.201230801400424,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.33094291215438904,
+   "exo_peak_phase": 18.4,
+   "cable_peak": 267.4016056191407,
+   "cable_peak_sd": 27.197100719779513,
+   "cable_err_rms": 110.79163857047726,
+   "muscle_peak": 27.203480735941934,
+   "muscle_avg": 5.4247062857962405,
+   "motor_peak": 14.841069598126285,
+   "trig_phase_median": 89.15217271162217,
+   "trig_phase_sd": 0.31502822610726966,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41276967979114404,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 29.65654428636201,
+   "muscle_avg": 8.202374439088151,
+   "motor_peak": 0.3784957454193497,
+   "trig_phase_median": 88.93933654700923,
+   "trig_phase_sd": 0.3296605190135029,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173884,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1971494534866696,
+   "exo_peak_phase": 17.95,
+   "cable_peak": 159.29659912062988,
+   "cable_peak_sd": 29.414033391206484,
+   "cable_err_rms": 29.422442677930547,
+   "muscle_peak": 22.446181086827504,
+   "muscle_avg": 4.875786599244625,
+   "motor_peak": 11.020257536864552,
+   "trig_phase_median": 88.93933654700923,
+   "trig_phase_sd": 0.3225354981548049,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26590728051606716,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.731291122245582,
+   "p_cu": 8.033579866317167,
+   "p_inv_EPC2218": 0.5641261293172204,
+   "p_batt_EPC2218": 18.59526930722908,
+   "p_inv_Infineon": 1.1539053636634857,
+   "p_batt_Infineon": 19.983865109622684,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.3350575296585959,
+   "exo_peak_phase": 18.35,
+   "cable_peak": 270.72621323793226,
+   "cable_peak_sd": 25.956360364189564,
+   "cable_err_rms": 113.7278635223915,
+   "muscle_peak": 20.151735097204643,
+   "muscle_avg": 3.5150250227101503,
+   "motor_peak": 14.927672421385342,
+   "trig_phase_median": 88.93933654700923,
+   "trig_phase_sd": 0.3225354981548049,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4235402376712368,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 48.601835908621304,
+   "muscle_avg": 12.716554430357602,
+   "motor_peak": 0.37849574541936704,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.38495377843083495,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173919,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1968610212139293,
+   "exo_peak_phase": 18.2,
+   "cable_peak": 159.06354607730879,
+   "cable_peak_sd": 31.830385296453155,
+   "cable_err_rms": 31.844157612817853,
+   "muscle_peak": 39.80600165911946,
+   "muscle_avg": 9.387367682185097,
+   "motor_peak": 11.192187711534956,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.3805439432638128,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26726954593066293,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.796990363408469,
+   "p_cu": 8.130387458958838,
+   "p_inv_EPC2218": 0.5672881180795951,
+   "p_batt_EPC2218": 18.760938129796017,
+   "p_inv_Infineon": 1.1583932646585993,
+   "p_batt_Infineon": 20.150859844422357,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.3317207188971468,
+   "exo_peak_phase": 18.6,
+   "cable_peak": 268.0300728388218,
+   "cable_peak_sd": 26.71646903280718,
+   "cable_err_rms": 111.28461868174811,
+   "muscle_peak": 36.707810382463606,
+   "muscle_avg": 7.754998043735647,
+   "motor_peak": 14.896215828380708,
+   "trig_phase_median": 89.36139141333892,
+   "trig_phase_sd": 0.3805439432638128,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4147302947400894,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 40.09683008098035,
+   "muscle_avg": 10.689711902512183,
+   "motor_peak": 0.3784957454193553,
+   "trig_phase_median": 89.18778498761324,
+   "trig_phase_sd": 0.31848736643250103,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173914,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.1982311051356879,
+   "exo_peak_phase": 18.05,
+   "cable_peak": 160.170572779063,
+   "cable_peak_sd": 30.854312427045762,
+   "cable_err_rms": 30.8547839146332,
+   "muscle_peak": 31.24931531328523,
+   "muscle_avg": 7.321123386493814,
+   "motor_peak": 11.198044929246882,
+   "trig_phase_median": 89.22433039723975,
+   "trig_phase_sd": 0.3152646413932266,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2663030843738884,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.787184985538418,
+   "p_cu": 8.16271387094211,
+   "p_inv_EPC2218": 0.5683868253158486,
+   "p_batt_EPC2218": 18.784557871145488,
+   "p_inv_Infineon": 1.1600379207822982,
+   "p_batt_Infineon": 20.175025534659273,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.3322173998232124,
+   "exo_peak_phase": 18.4,
+   "cable_peak": 268.43139062576495,
+   "cable_peak_sd": 26.066985656683357,
+   "cable_err_rms": 111.52064478948715,
+   "muscle_peak": 28.38516158319026,
+   "muscle_avg": 5.743788052078649,
+   "motor_peak": 14.894182676881062,
+   "trig_phase_median": 89.22433039723975,
+   "trig_phase_sd": 0.3152646413932266,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41412920888433075,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 31.041977577100567,
+   "muscle_avg": 8.56995533512718,
+   "motor_peak": 0.3784957454193548,
+   "trig_phase_median": 88.93933654700923,
+   "trig_phase_sd": 0.3225354981548049,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.0514983394117394,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | no exo",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.19710192080050612,
+   "exo_peak_phase": 17.95,
+   "cable_peak": 159.25819274861615,
+   "cable_peak_sd": 29.550772731628,
+   "cable_err_rms": 29.560081986262055,
+   "muscle_peak": 23.211155014339834,
+   "muscle_avg": 5.238753002711859,
+   "motor_peak": 11.030442784868915,
+   "trig_phase_median": 89.009217600927,
+   "trig_phase_sd": 0.32147115718130215,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26613534251665444,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.737412193475203,
+   "p_cu": 8.049565421807023,
+   "p_inv_EPC2218": 0.564640802384829,
+   "p_batt_EPC2218": 18.617890607016168,
+   "p_inv_Infineon": 1.1546214546885998,
+   "p_batt_Infineon": 20.006687827367276,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, ideal",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.33382752043612524,
+   "exo_peak_phase": 18.35,
+   "cable_peak": 269.73236678002235,
+   "cable_peak_sd": 26.10105596621537,
+   "cable_err_rms": 112.79387147224296,
+   "muscle_peak": 20.87793759325489,
+   "muscle_avg": 3.824966074712061,
+   "motor_peak": 14.907632418447204,
+   "trig_phase_median": 89.009217600927,
+   "trig_phase_sd": 0.32147115718130215,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.418379229695107,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 2
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 46.60497632647431,
+   "muscle_avg": 12.163650255266981,
+   "motor_peak": 0.3784957454192911,
+   "trig_phase_median": 89.34408214854656,
+   "trig_phase_sd": 0.33518145557314494,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.05149833941173898,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19643954959889726,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.72299735291162,
+   "cable_peak_sd": 32.183778584672964,
+   "cable_err_rms": 32.20910336764941,
+   "muscle_peak": 37.93078623562228,
+   "muscle_avg": 8.755276008162799,
+   "motor_peak": 11.077454929372056,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2629030104850954,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.5479897247937755,
+   "p_cu": 8.040422099137006,
+   "p_inv_EPC2218": 0.5645328027329289,
+   "p_batt_EPC2218": 18.41921681601282,
+   "p_inv_Infineon": 1.154825839154597,
+   "p_batt_Infineon": 19.808326420481826,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 38.199005099774574,
+   "muscle_avg": 10.16483191259309,
+   "motor_peak": 0.37849574541925024,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411738904,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.3329249208332502,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 269.0030670301991,
+   "cable_peak_sd": 26.059342826559543,
+   "cable_err_rms": 112.07478739904994,
+   "muscle_peak": 34.47313275020855,
+   "muscle_avg": 7.080769043041303,
+   "motor_peak": 14.874341130616926,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.3642844282052616,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.41620756699667855,
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19623909769718662,
+   "exo_peak_phase": 17.8,
+   "cable_peak": 158.5610323782944,
+   "cable_peak_sd": 32.53261591390568,
+   "cable_err_rms": 32.564424239006996,
+   "muscle_peak": 29.62909885429018,
+   "muscle_avg": 6.754050468989862,
+   "motor_peak": 11.063676364455509,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2637809865267383,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.521629041989787,
+   "p_cu": 8.046973743807884,
+   "p_inv_EPC2218": 0.5645216810072723,
+   "p_batt_EPC2218": 18.399396656154057,
+   "p_inv_Infineon": 1.1543787115623478,
+   "p_batt_Infineon": 19.78807025475647,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.3267158026911515,
+   "exo_peak_phase": 18.4,
+   "cable_peak": 263.98610458834577,
+   "cable_peak_sd": 28.530487455397022,
+   "cable_err_rms": 107.8290251365603,
+   "muscle_peak": 26.761243237977784,
+   "muscle_avg": 5.25142023992011,
+   "motor_peak": 14.696943711870276,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4047446789806825,
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 29.258522864222748,
+   "muscle_avg": 8.072675650109947,
+   "motor_peak": 0.3784957454193369,
+   "trig_phase_median": 88.97823477161828,
+   "trig_phase_sd": 0.3379708719454239,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739154,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19630482813333142,
+   "exo_peak_phase": 17.6,
+   "cable_peak": 158.61414251758924,
+   "cable_peak_sd": 32.77415062826723,
+   "cable_err_rms": 32.80343808758318,
+   "muscle_peak": 21.814247390393255,
+   "muscle_avg": 4.637994116491803,
+   "motor_peak": 11.193071245022521,
+   "trig_phase_median": 88.99971569525857,
+   "trig_phase_sd": 0.33501543371234266,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.266756987191644,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.61291643971466,
+   "p_cu": 8.168074010974726,
+   "p_inv_EPC2218": 0.5689125691714819,
+   "p_batt_EPC2218": 18.61617520920998,
+   "p_inv_Infineon": 1.1614506317798485,
+   "p_batt_Infineon": 20.007529839865686,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.3288160125649399,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 265.683072469399,
+   "cable_peak_sd": 26.698311204599186,
+   "cable_err_rms": 109.0032642985973,
+   "muscle_peak": 19.372930500600397,
+   "muscle_avg": 3.4273901515115965,
+   "motor_peak": 14.793562567610838,
+   "trig_phase_median": 88.99971569525857,
+   "trig_phase_sd": 0.33501543371234266,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.406459752149043,
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 47.87495212456049,
+   "muscle_avg": 12.50910594248941,
+   "motor_peak": 0.3784957454193044,
+   "trig_phase_median": 89.34657995323435,
+   "trig_phase_sd": 0.36058704815076076,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739216,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19650354395952718,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 158.7747047445932,
+   "cable_peak_sd": 32.15448144215231,
+   "cable_err_rms": 32.177818839639194,
+   "muscle_peak": 39.10656708991603,
+   "muscle_avg": 9.082507398228696,
+   "motor_peak": 11.097544023856415,
+   "trig_phase_median": 89.36014022740342,
+   "trig_phase_sd": 0.3577405604432527,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.2647988747581061,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.584760283081392,
+   "p_cu": 8.090407274636144,
+   "p_inv_EPC2218": 0.5663445949810539,
+   "p_batt_EPC2218": 18.507784342047703,
+   "p_inv_Infineon": 1.157743666419903,
+   "p_batt_Infineon": 19.89799998153389,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.33322236834079894,
+   "exo_peak_phase": 18.45,
+   "cable_peak": 269.2434043759611,
+   "cable_peak_sd": 25.93328478283002,
+   "cable_err_rms": 112.27936880512432,
+   "muscle_peak": 35.66945465917128,
+   "muscle_avg": 7.41784195255795,
+   "motor_peak": 14.883728905649857,
+   "trig_phase_median": 89.36014022740342,
+   "trig_phase_sd": 0.3577405604432527,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.4183202741748871,
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 39.51680632643224,
+   "muscle_avg": 10.518469694396394,
+   "motor_peak": 0.3784957454192218,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739445,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19625527640996587,
+   "exo_peak_phase": 17.8,
+   "cable_peak": 158.57410476514764,
+   "cable_peak_sd": 32.48149683140128,
+   "cable_err_rms": 32.51277923569601,
+   "muscle_peak": 30.927707126925604,
+   "muscle_avg": 7.1039074153502115,
+   "motor_peak": 11.062353831666377,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26389730338895784,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.522702043125954,
+   "p_cu": 8.056198927300837,
+   "p_inv_EPC2218": 0.5648404579896652,
+   "p_batt_EPC2218": 18.41001361776557,
+   "p_inv_Infineon": 1.1548652416272833,
+   "p_batt_Infineon": 19.798854969450524,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.32667673152240756,
+   "exo_peak_phase": 18.4,
+   "cable_peak": 263.95453511557014,
+   "cable_peak_sd": 28.516312610281698,
+   "cable_err_rms": 107.79483037688593,
+   "muscle_peak": 28.047015122947005,
+   "muscle_avg": 5.5797627053644705,
+   "motor_peak": 14.696510245457016,
+   "trig_phase_median": 89.08778390225767,
+   "trig_phase_sd": 0.3800268710289283,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.40490174400035805,
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.0,
+   "exo_peak_phase": 0.0,
+   "cable_peak": 0.0,
+   "cable_peak_sd": 0.0,
+   "cable_err_rms": 160.0,
+   "muscle_peak": 30.627416116935173,
+   "muscle_avg": 8.437083463974163,
+   "motor_peak": 0.37849574541947895,
+   "trig_phase_median": 88.99971569525857,
+   "trig_phase_sd": 0.33501543371234266,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.051498339411739286,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | no exo",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.19614281347651888,
+   "exo_peak_phase": 17.6,
+   "cable_peak": 158.48323480579242,
+   "cable_peak_sd": 33.08665589104611,
+   "cable_err_rms": 33.12140357392566,
+   "muscle_peak": 22.534254597900805,
+   "muscle_avg": 5.0051661136228685,
+   "motor_peak": 11.183495463834536,
+   "trig_phase_median": 88.99971569525857,
+   "trig_phase_sd": 0.36013027469879727,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.26663137430258865,
+   "i_peak": 30.022213997860536,
+   "p_mech": 6.597318732108822,
+   "p_cu": 8.154867807735075,
+   "p_inv_EPC2218": 0.5683511124469962,
+   "p_batt_EPC2218": 18.586809841640004,
+   "p_inv_Infineon": 1.1604031555590952,
+   "p_batt_Infineon": 19.977678452799445,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, ideal",
+   "seed": 3
+  },
+  {
+   "exo_peak": 0.3291420653492664,
+   "exo_peak_phase": 18.1,
+   "cable_peak": 265.9465228556843,
+   "cable_peak_sd": 26.949541341579003,
+   "cable_err_rms": 109.32037085434497,
+   "muscle_peak": 20.245693469979944,
+   "muscle_avg": 3.7130540582444262,
+   "motor_peak": 14.76184669567414,
+   "trig_phase_median": 88.99971569525857,
+   "trig_phase_sd": 0.36013027469879727,
+   "kicks": 51,
+   "triggers": 52,
+   "missed": 0,
+   "doubles": 0,
+   "energy_Wh_per_min": 0.40676205175525787,
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "seed": 3
+  }
+ ],
+ "summary": [
+  {
+   "group": "E3",
+   "case": "Sim D default",
+   "cable_peak": {
+    "mean": 155.94575349728467,
+    "ci": 3.6812830670297716,
+    "sd": 2.9647981034766637,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.933761719774758,
+    "ci": 2.8536062938123132,
+    "sd": 2.298211350204599,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19300236317207695,
+    "ci": 0.004556047955832716,
+    "sd": 0.003669308252815302,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.886039477764875,
+    "ci": 1.0172044865850849,
+    "sd": 0.8192268504656731,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.845549454866838,
+    "ci": 0.3171043676020694,
+    "sd": 0.2553866167182136,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.016120565707789,
+    "ci": 0.25212933159366663,
+    "sd": 0.2030576161976235,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2642193075131048,
+    "ci": 0.00356281018308442,
+    "sd": 0.0028693834952438903,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.39337098422432176,
+    "ci": 0.20344975736049503,
+    "sd": 0.16385250571395546,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 0.0004868457643505908,
+    "ci": 0.0002517945059532681,
+    "sd": 0.00020278795738422242,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.08874211146599723,
+    "ci": 0.0675370081824022,
+    "sd": 0.05439233824940053,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.0028292032969124193,
+    "ci": 0.0025039847599035944,
+    "sd": 0.0020166363553472994,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "Ideal",
+   "cable_peak": {
+    "mean": 155.94575349728467,
+    "ci": 3.6812830670297716,
+    "sd": 2.9647981034766637,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.933761719774758,
+    "ci": 2.8536062938123132,
+    "sd": 2.298211350204599,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19300236317207695,
+    "ci": 0.004556047955832716,
+    "sd": 0.003669308252815302,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.886039477764875,
+    "ci": 1.0172044865850849,
+    "sd": 0.8192268504656731,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.845549454866838,
+    "ci": 0.3171043676020694,
+    "sd": 0.2553866167182136,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.016120565707789,
+    "ci": 0.25212933159366663,
+    "sd": 0.2030576161976235,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2642193075131048,
+    "ci": 0.00356281018308442,
+    "sd": 0.0028693834952438903,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 80 SPS",
+   "cable_peak": {
+    "mean": 159.41381551005892,
+    "ci": 3.5599747726152233,
+    "sd": 2.8670999382805746,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.56259443379845,
+    "ci": 3.402731693027731,
+    "sd": 2.7404609443055814,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.1972945234206367,
+    "ci": 0.004405913777957903,
+    "sd": 0.003548394561114486,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 38.093783573322604,
+    "ci": 1.0473712799678143,
+    "sd": 0.8435223067456087,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.87571812879847,
+    "ci": 0.31721625522014524,
+    "sd": 0.2554767277452207,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.908371262875495,
+    "ci": 0.23275246659641236,
+    "sd": 0.18745205380289715,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26480207398596767,
+    "ci": 0.0031222788702690726,
+    "sd": 0.002514592413717297,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 3.4680620127742317,
+    "ci": 0.366179745474929,
+    "sd": 0.2949104959189103,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 0.004292160248559729,
+    "ci": 0.0004531932074934312,
+    "sd": 0.00036498860251165917,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.0005827664728629278,
+    "ci": 0.0012577027534887123,
+    "sd": 0.001012917146110502,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 268.3318588558221,
+    "ci": 7.074975743478987,
+    "sd": 5.69797928724188,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 111.1137184089433,
+    "ci": 6.143739778769586,
+    "sd": 4.947988979029223,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.3320942168164368,
+    "ci": 0.008756166854523214,
+    "sd": 0.007051961615372757,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 34.21808950594183,
+    "ci": 1.075396366540582,
+    "sd": 0.8660928947736981,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 7.105059739412544,
+    "ci": 0.28676163058870413,
+    "sd": 0.23094946056545396,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 14.927076061663044,
+    "ci": 0.1969529515827443,
+    "sd": 0.15862016766827705,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.4176686130000499,
+    "ci": 0.014606798843549042,
+    "sd": 0.011763890122190677,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 112.38610535853736,
+    "ci": 8.3428207692411,
+    "sd": 6.719064723878702,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 0.13909185364435986,
+    "ci": 0.010325283554532065,
+    "sd": 0.008315682478890418,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.1534493054869451,
+    "ci": 0.01216748187824264,
+    "sd": 0.009799335324084902,
+    "n": 5
+   }
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "cable_peak": {
+    "mean": 155.55238251306037,
+    "ci": 3.584822849388978,
+    "sd": 2.887111855199887,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 30.410973802167167,
+    "ci": 3.3827167893574033,
+    "sd": 2.724341524157069,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19251551740772635,
+    "ci": 0.004436666378975061,
+    "sd": 0.0035731618097917814,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.73732192887591,
+    "ci": 1.1122836028451812,
+    "sd": 0.8958007999380273,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.896170874304257,
+    "ci": 0.3388380537414549,
+    "sd": 0.27289029417912597,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.038805865433517,
+    "ci": 0.12528196587173643,
+    "sd": 0.10089844438831588,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.72071379825871,
+    "ci": 0.052704559931298,
+    "sd": 0.042446716670163843,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.2748299540268526,
+    "ci": 0.028160274552613884,
+    "sd": 0.022679464487455184,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "knee_err_rms": {
+    "mean": 1.1079375116742871,
+    "ci": 0.02261919311199172,
+    "sd": 0.018216838971503935,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26139010421619235,
+    "ci": 0.0017758160886845356,
+    "sd": 0.0014301905275932096,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "NAU7802 @ 320 SPS",
+   "cable_peak": {
+    "mean": 156.34240404089124,
+    "ci": 3.656210779291046,
+    "sd": 2.9446056135800447,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.828471289418655,
+    "ci": 2.926755789688784,
+    "sd": 2.3571238224855793,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.193493267801108,
+    "ci": 0.0045250178657200895,
+    "sd": 0.0036443175225070097,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 38.33756023661968,
+    "ci": 1.0490810938618302,
+    "sd": 0.8448993410290294,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.941425086033927,
+    "ci": 0.3186048018525248,
+    "sd": 0.25659502273838175,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.872405541530132,
+    "ci": 0.2355494994168865,
+    "sd": 0.18970470252632027,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2601598597727424,
+    "ci": 0.002925090025249221,
+    "sd": 0.0023557822643491006,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.39665054360652335,
+    "ci": 0.12228947517830574,
+    "sd": 0.09848837958998094,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 0.000490904629031047,
+    "ci": 0.00015134851171755837,
+    "sd": 0.0001218916807900564,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": -0.004059447740362388,
+    "ci": 0.0010921849561646105,
+    "sd": 0.0008796139356094763,
+    "n": 5
+   }
+  },
+  {
+   "group": "E3",
+   "case": "MPU-6050 tau 0.5 s",
+   "cable_peak": {
+    "mean": 155.5653072338307,
+    "ci": 3.5694846231384783,
+    "sd": 2.8747588947591485,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 30.436127710032302,
+    "ci": 3.4311294013148816,
+    "sd": 2.7633316310036187,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19253151336526977,
+    "ci": 0.004417683406711796,
+    "sd": 0.0035578734771263207,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.73670824162606,
+    "ci": 1.1113828771783536,
+    "sd": 0.895075381734608,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.893816328345672,
+    "ci": 0.3364683331136583,
+    "sd": 0.2709817902430976,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.040394286545892,
+    "ci": 0.1234763274957998,
+    "sd": 0.09944423585964085,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.74016308678785,
+    "ci": 0.07591436523746092,
+    "sd": 0.06113921749143196,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.2760588852602105,
+    "ci": 0.02867209593841348,
+    "sd": 0.023091670516252036,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "knee_err_rms": {
+    "mean": 1.1074432072972882,
+    "ci": 0.022760823342407303,
+    "sd": 0.018330903831740256,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2613461245817116,
+    "ci": 0.0017193284923544619,
+    "sd": 0.0013846970636514422,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.012924720770342901,
+    "ci": 0.05193896330706095,
+    "sd": 0.04183012745976184,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 1.5995957543385452e-05,
+    "ci": 6.428095946286705e-05,
+    "sd": 5.1770011497360166e-05,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.001228931233357916,
+    "ci": 0.004109835462833505,
+    "sd": 0.0033099417143276615,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": -4.397963448077302e-05,
+    "ci": 8.896885688356278e-05,
+    "sd": 7.165292463361129e-05,
+    "n": 5
+   }
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 2 s",
+   "cable_peak": {
+    "mean": 155.66411486452677,
+    "ci": 3.41431277126381,
+    "sd": 2.7497880072250447,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 30.05008457512331,
+    "ci": 3.375537453129403,
+    "sd": 2.718559495976832,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19265380015920996,
+    "ci": 0.004225638843535339,
+    "sd": 0.0034032063824418687,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.9870525463392,
+    "ci": 1.1254304228138055,
+    "sd": 0.9063888656205653,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.849568179664237,
+    "ci": 0.3308571829898834,
+    "sd": 0.26646273345165306,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.982832750698176,
+    "ci": 0.1634582472335697,
+    "sd": 0.13164450887682522,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.32098662670373,
+    "ci": 0.05442409164788525,
+    "sd": 0.043831577404690084,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.2631936284201382,
+    "ci": 0.03520052465134276,
+    "sd": 0.02834947675237835,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "knee_err_rms": {
+    "mean": 0.42663752705952673,
+    "ci": 0.014791766427203543,
+    "sd": 0.011912857623803093,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2646233156423903,
+    "ci": 0.0020472603647935083,
+    "sd": 0.0016488038372338644,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.11173235146639512,
+    "ci": 0.31396522745940286,
+    "sd": 0.2528584447270729,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 0.0001382827514835816,
+    "ci": 0.00038857121463446926,
+    "sd": 0.0003129439326553644,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": -0.011636325606714437,
+    "ci": 0.015919139505042264,
+    "sd": 0.01282081104716853,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.0032332114261979126,
+    "ci": 0.0009958971002020944,
+    "sd": 0.0008020665024054777,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS",
+   "cable_peak": {
+    "mean": 155.77600815375445,
+    "ci": 3.644159398560153,
+    "sd": 2.9348997827366543,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.931154984800806,
+    "ci": 2.844255142253396,
+    "sd": 2.290680205247151,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19279228209129035,
+    "ci": 0.004510102775643009,
+    "sd": 0.0036323053436094514,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.96550756978765,
+    "ci": 1.0293860411294182,
+    "sd": 0.8290375195049267,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.867635806393903,
+    "ci": 0.32317960937001317,
+    "sd": 0.26027943939546966,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.993421495081511,
+    "ci": 0.24785975513113231,
+    "sd": 0.19961902373725515,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26317119720521653,
+    "ci": 0.003416299087701786,
+    "sd": 0.0027513877285996273,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": -0.16974534353024068,
+    "ci": 0.12718824213444624,
+    "sd": 0.10243370373824265,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": -0.00021008108078660048,
+    "ci": 0.00015741134817163683,
+    "sd": 0.00012677451258903677,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": -0.001048110307888317,
+    "ci": 0.0003761931039346198,
+    "sd": 0.0003029749630164314,
+    "n": 5
+   }
+  },
+  {
+   "group": "E2",
+   "case": "ADS1220 @ 1000 SPS + cold zero shift",
+   "cable_peak": {
+    "mean": 152.1259482816167,
+    "ci": 3.362539066413739,
+    "sd": 2.7080909741106365,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 31.01924867514756,
+    "ci": 2.863139485585465,
+    "sd": 2.305889105045637,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.18827487674203594,
+    "ci": 0.0041615624120703255,
+    "sd": 0.0033516010918336944,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 38.61492925368665,
+    "ci": 1.052143635289679,
+    "sd": 0.8473658226474696,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 9.220815412102727,
+    "ci": 0.32171959041469955,
+    "sd": 0.2591035826762399,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.845373042589761,
+    "ci": 0.23423677027838652,
+    "sd": 0.188647468733282,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.24682418230074782,
+    "ci": 0.0029696450615802235,
+    "sd": 0.0023916655922022537,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": -3.8198052156679636,
+    "ci": 0.37859388015415263,
+    "sd": 0.30490847822103256,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": -0.0047274864300410335,
+    "ci": 0.00046855725092576767,
+    "sd": 0.00037736235535829293,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": -0.017395125212356994,
+    "ci": 0.0007854205746780903,
+    "sd": 0.0006325548423843391,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4diag",
+   "case": "no quantisation, 60 s",
+   "cable_peak": {
+    "mean": 144.1795438381927,
+    "ci": 1.9406494619582255,
+    "sd": 1.5629425229092886,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 44.02562315082486,
+    "ci": 6.741385045136167,
+    "sd": 5.429315060184154,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.1784402079427433,
+    "ci": 0.0024017962903560503,
+    "sd": 0.0019343367399156095,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 40.61905364831491,
+    "ci": 2.6026097759619375,
+    "sd": 2.096066069183746,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 9.672161339143154,
+    "ci": 0.7139302818164154,
+    "sd": 0.5749786438595407,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.001862728180786,
+    "ci": 0.23222007888897558,
+    "sd": 0.1870232842579905,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.34563901391111,
+    "ci": 0.06419096516467657,
+    "sd": 0.05169753271218101,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.3334026347054318,
+    "ci": 0.08411378394949771,
+    "sd": 0.06774279037741268,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.24528180465783356,
+    "ci": 0.00578587069816429,
+    "sd": 0.0046597716504097235,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4diag",
+   "case": "24-bit, 60 s",
+   "cable_peak": {
+    "mean": 144.16711602861423,
+    "ci": 1.943538832003062,
+    "sd": 1.5652695373423529,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 44.023961920747595,
+    "ci": 6.740044918814786,
+    "sd": 5.428235761498423,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.17842482697491371,
+    "ci": 0.002405372246957783,
+    "sd": 0.0019372167111533242,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 40.61372631680187,
+    "ci": 2.601032170557596,
+    "sd": 2.094795511765134,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 9.671252677617035,
+    "ci": 0.7137593108665985,
+    "sd": 0.5748409488389359,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.567086590828328,
+    "ci": 0.1949065822510626,
+    "sd": 0.15697208144314523,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.34563901391111,
+    "ci": 0.06419096516467657,
+    "sd": 0.05169753271218101,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.3334026347054318,
+    "ci": 0.08411378394949771,
+    "sd": 0.06774279037741268,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2503495895620877,
+    "ci": 0.005938236647657387,
+    "sd": 0.004782482745934371,
+    "n": 5
+   }
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s + soft tissue",
+   "cable_peak": {
+    "mean": 155.37155009742793,
+    "ci": 18.958688002623653,
+    "sd": 15.268774829623775,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 73.10842519776011,
+    "ci": 15.350186725058315,
+    "sd": 12.362593058399414,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19229171468932926,
+    "ci": 0.02346374623924712,
+    "sd": 0.018897017448513142,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.73077561834848,
+    "ci": 0.9679201377067744,
+    "sd": 0.7795346721069489,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.836662759248455,
+    "ci": 0.3522857181694697,
+    "sd": 0.2837206512221494,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.681855747492524,
+    "ci": 0.36031330855991645,
+    "sd": 0.29018583858528446,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.69603134063816,
+    "ci": 0.3116482035606808,
+    "sd": 0.2509923812009709,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 5.117929135672372,
+    "ci": 5.708029163972982,
+    "sd": 4.597080347203771,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "knee_err_rms": {
+    "mean": 5.187277147564649,
+    "ci": 0.27498151374672586,
+    "sd": 0.2214620977531152,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.28916714321252124,
+    "ci": 0.012129689209298753,
+    "sd": 0.009768898209858705,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": -0.1808324156324545,
+    "ci": 17.045134307505347,
+    "sd": 13.727654447711663,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": -0.0002238027183971203,
+    "ci": 0.02109548434732631,
+    "sd": 0.01698968833584915,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 4.8430991816455204,
+    "ci": 5.71943925376276,
+    "sd": 4.60626970101147,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.027777038996328895,
+    "ci": 0.012784308974123087,
+    "sd": 0.010296109891739898,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4",
+   "case": "24-bit",
+   "cable_peak": {
+    "mean": 155.9361349521213,
+    "ci": 3.6849956150631114,
+    "sd": 2.967788081472894,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.931075841240165,
+    "ci": 2.851622751790481,
+    "sd": 2.2966138632639272,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19299045902011916,
+    "ci": 0.004560642698092538,
+    "sd": 0.0036730087243329337,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.87206159192303,
+    "ci": 1.0146602607421358,
+    "sd": 0.817177805114733,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.842279493298635,
+    "ci": 0.3166478234481576,
+    "sd": 0.25501892936110876,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.582094300545432,
+    "ci": 0.2740729452860751,
+    "sd": 0.22073036319210265,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2693343356946922,
+    "ci": 0.0036414028502580057,
+    "sd": 0.002932679739064506,
+    "n": 5
+   },
+   "torque_chatter_Nm": {
+    "mean": 1.3903403053808594,
+    "ci": 0.01887457026717218,
+    "sd": 0.015201028856821825,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "cable_peak": {
+    "mean": 155.9357062392644,
+    "ci": 3.682241601128614,
+    "sd": 2.965570078906594,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.929435125722176,
+    "ci": 2.8513027484614897,
+    "sd": 2.296356141908187,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19298992843436963,
+    "ci": 0.0045572342615968,
+    "sd": 0.003670263668906773,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.87222292725046,
+    "ci": 1.0145812667890106,
+    "sd": 0.8171141856869012,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.842289838274894,
+    "ci": 0.3166492356750914,
+    "sd": 0.2550200667275266,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.607760213836478,
+    "ci": 0.27589038652456055,
+    "sd": 0.22219407740231942,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.269579856745285,
+    "ci": 0.003634648024045958,
+    "sd": 0.002927239598880189,
+    "n": 5
+   },
+   "torque_chatter_Nm": {
+    "mean": 1.3975456879088466,
+    "ci": 0.019101654342435593,
+    "sd": 0.01538391575343147,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": -0.00042871285692740456,
+    "ci": 0.0034198554448586545,
+    "sd": 0.0027542519150156085,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": -5.305857495307986e-07,
+    "ci": 4.232498594968274e-06,
+    "sd": 3.408731026341393e-06,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_torque_chatter_Nm": {
+    "mean": 0.00720538252798728,
+    "ci": 0.00046483011734444596,
+    "sd": 0.0003743606305867658,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.00024552105059280074,
+    "ci": 1.6654791453000265e-05,
+    "sd": 1.3413283687933037e-05,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4",
+   "case": "14-bit",
+   "cable_peak": {
+    "mean": 155.9358657883808,
+    "ci": 3.6846310214094684,
+    "sd": 2.9674944483691146,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.93087327745466,
+    "ci": 2.8517349914180032,
+    "sd": 2.2967042577890844,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19299012589634484,
+    "ci": 0.004560191467871892,
+    "sd": 0.0036726453166628244,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.87219409181173,
+    "ci": 1.0147884670563194,
+    "sd": 0.8172810587440315,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.842304656455013,
+    "ci": 0.316676925267778,
+    "sd": 0.25504236711855566,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.586397831983357,
+    "ci": 0.2770276883756073,
+    "sd": 0.22311002717028566,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2693447755210646,
+    "ci": 0.003642412051392898,
+    "sd": 0.002933492520248749,
+    "n": 5
+   },
+   "torque_chatter_Nm": {
+    "mean": 1.390612772560803,
+    "ci": 0.018961865772584803,
+    "sd": 0.015271334112944986,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": -0.00026916374048937544,
+    "ci": 0.0006902502774959338,
+    "sd": 0.0005559074584545213,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": -3.3312377433203367e-07,
+    "ci": 8.542709997210423e-07,
+    "sd": 6.880049682980754e-07,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_torque_chatter_Nm": {
+    "mean": 0.00027246717994375833,
+    "ci": 9.629789637287407e-05,
+    "sd": 7.755551945790655e-05,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 1.0439826372399264e-05,
+    "ci": 3.3883568508112907e-06,
+    "sd": 2.728883865291262e-06,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4",
+   "case": "10-bit",
+   "cable_peak": {
+    "mean": 155.93679512983007,
+    "ci": 3.6844314706986996,
+    "sd": 2.967333736041901,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.929684873618964,
+    "ci": 2.851787614695335,
+    "sd": 2.2967466390431177,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19299127607255598,
+    "ci": 0.00455994449892349,
+    "sd": 0.003672446415068867,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.87176113936892,
+    "ci": 1.0131516616744192,
+    "sd": 0.8159628233886791,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.842382401464224,
+    "ci": 0.3162469674525678,
+    "sd": 0.2546960916238709,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 10.713387963884724,
+    "ci": 0.25628778250202705,
+    "sd": 0.20640671137504363,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2730985725308825,
+    "ci": 0.003679065703215672,
+    "sd": 0.0029630123032784563,
+    "n": 5
+   },
+   "torque_chatter_Nm": {
+    "mean": 1.5057234290254464,
+    "ci": 0.01696291965030334,
+    "sd": 0.013661441158672967,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.0006601777087439587,
+    "ci": 0.01014913007355409,
+    "sd": 0.008173813598716067,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 8.170524368023014e-07,
+    "ci": 1.2560817107249426e-05,
+    "sd": 1.0116116055084433e-05,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_torque_chatter_Nm": {
+    "mean": 0.11538312364458703,
+    "ci": 0.0021285938041104738,
+    "sd": 0.0017143074190681007,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.0037642368361902935,
+    "ci": 9.460120835223757e-05,
+    "sd": 7.618905637039576e-05,
+    "n": 5
+   }
+  },
+  {
+   "group": "E4",
+   "case": "8-bit",
+   "cable_peak": {
+    "mean": 155.96915143844785,
+    "ci": 3.6947192392694648,
+    "sd": 2.9756192050461148,
+    "n": 5
+   },
+   "cable_err_rms": {
+    "mean": 29.91839880584468,
+    "ci": 2.8521666836648896,
+    "sd": 2.297051930144497,
+    "n": 5
+   },
+   "exo_peak": {
+    "mean": 0.19303132104900905,
+    "ci": 0.004572676898500855,
+    "sd": 0.003682700718645184,
+    "n": 5
+   },
+   "muscle_peak": {
+    "mean": 37.87651153022046,
+    "ci": 1.014726530998274,
+    "sd": 0.8172311772478014,
+    "n": 5
+   },
+   "muscle_avg": {
+    "mean": 8.842947244671725,
+    "ci": 0.31679779254617524,
+    "sd": 0.2551397101023033,
+    "n": 5
+   },
+   "motor_peak": {
+    "mean": 11.218899189396192,
+    "ci": 0.16340622187054676,
+    "sd": 0.1316026091655521,
+    "n": 5
+   },
+   "trig_phase_median": {
+    "mean": 89.38288634335429,
+    "ci": 0.05628156696684175,
+    "sd": 0.0453275338966586,
+    "n": 5
+   },
+   "trig_phase_sd": {
+    "mean": 0.36357206549284976,
+    "ci": 0.05301918913696257,
+    "sd": 0.04270010986358792,
+    "n": 5
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.3027168469445864,
+    "ci": 0.003651233211238506,
+    "sd": 0.0029405968253251374,
+    "n": 5
+   },
+   "torque_chatter_Nm": {
+    "mean": 2.1857977868060035,
+    "ci": 0.0107739671906584,
+    "sd": 0.008677039204039425,
+    "n": 5
+   },
+   "diff_cable_peak": {
+    "mean": 0.03301648632653951,
+    "ci": 0.028726561875511987,
+    "sd": 0.02313553579476321,
+    "n": 5
+   },
+   "diff_exo_peak": {
+    "mean": 4.08620288899042e-05,
+    "ci": 3.55527111411802e-05,
+    "sd": 2.8633117487993555e-05,
+    "n": 5
+   },
+   "diff_trig_phase_sd": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "diff_torque_chatter_Nm": {
+    "mean": 0.7954574814251436,
+    "ci": 0.012067208272793496,
+    "sd": 0.009718577884395741,
+    "n": 5
+   },
+   "diff_energy_Wh_per_min": {
+    "mean": 0.033382511249894185,
+    "ci": 0.0005342047600359816,
+    "sd": 0.00043023294611809745,
+    "n": 5
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 46.628131450300174,
+    "ci": 1.6852218811514137,
+    "sd": 0.6783930992151002,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 12.169852585343397,
+    "ci": 0.48014602174056986,
+    "sd": 0.1932847842812457,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.3784957454192471,
+    "ci": 1.0846627649590079e-13,
+    "sd": 4.366355213836964e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.34908722129558,
+    "ci": 0.02662324903760546,
+    "sd": 0.010717299975630838,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.34316068050299653,
+    "ci": 0.10237188660564513,
+    "sd": 0.041210230061486254,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.051498339411738904,
+    "ci": 3.1853801477102026e-16,
+    "sd": 1.2822880682672682e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.3635801876068,
+    "ci": 6.765616350778884,
+    "sd": 2.7235270890082064,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 31.394723817527762,
+    "ci": 3.6400045776509864,
+    "sd": 1.4652990292902197,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.1947571009296869,
+    "ci": 0.008373295936132633,
+    "sd": 0.0033707052135337483,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 38.12626845285159,
+    "ci": 0.8877572489319877,
+    "sd": 0.35737038439244645,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 8.876717350548912,
+    "ci": 0.3531496440022392,
+    "sd": 0.14216186257782343,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.026312476521477,
+    "ci": 0.5168578763359649,
+    "sd": 0.20806329451509575,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.35394559570027,
+    "ci": 0.018397661860466874,
+    "sd": 0.007406055539289661,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.35592719325554173,
+    "ci": 0.08442297388844854,
+    "sd": 0.0339848203620579,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2634405868208123,
+    "ci": 0.008675778206838463,
+    "sd": 0.0034924707136004497,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5587877795420488,
+    "ci": 0.03222385400019899,
+    "sd": 0.012971846869751023,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1461336863658786,
+    "ci": 0.046879617424406377,
+    "sd": 0.01887158558185362,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.286436482349117,
+    "ci": 1.4276265734353994,
+    "sd": 0.5746970333740032,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.672598957220284,
+    "ci": 1.4418612962749298,
+    "sd": 0.5804272804421098,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 38.21907076452482,
+    "ci": 1.3291088186933135,
+    "sd": 0.5350383001741155,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 10.173116886943067,
+    "ci": 0.3842740127552836,
+    "sd": 0.1546911070741417,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.3784957454193119,
+    "ci": 1.62581933735033e-13,
+    "sd": 6.544803573730916e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.1828105000559,
+    "ci": 0.2819264641254953,
+    "sd": 0.11349067436637769,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.34794555252557985,
+    "ci": 0.06961988554562092,
+    "sd": 0.028025775389306642,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.05149833941173915,
+    "ci": 1.140392069207471e-15,
+    "sd": 4.590695853185804e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 265.7268059939311,
+    "ci": 13.65111651591118,
+    "sd": 5.495313907654728,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 109.0355482910317,
+    "ci": 12.398108457805261,
+    "sd": 4.9909102861570105,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.3288701382682391,
+    "ci": 0.016894963078004647,
+    "sd": 0.0068011378749612125,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 34.710744613475974,
+    "ci": 1.440718802422306,
+    "sd": 0.5799673647751081,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 7.21370616627978,
+    "ci": 0.38732228559923426,
+    "sd": 0.15591820202525164,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.83634210933885,
+    "ci": 0.3247665801489374,
+    "sd": 0.13073614180596532,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.35394559570027,
+    "ci": 0.018397661860466874,
+    "sd": 0.007406055539289661,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.35592719325554173,
+    "ci": 0.08442297388844854,
+    "sd": 0.0339848203620579,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.4116791336526078,
+    "ci": 0.018380287702474924,
+    "sd": 0.007399061499502829,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.36792353522242,
+    "ci": 8.991708102211772,
+    "sd": 3.6196496110822256,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 31.543375561001415,
+    "ci": 2.635325905010265,
+    "sd": 1.0608614379729404,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.19476247636527969,
+    "ci": 0.011128362739999856,
+    "sd": 0.004479768849915644,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 29.724066405997387,
+    "ci": 0.5586760401667215,
+    "sd": 0.22489737083580474,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 6.867136733752242,
+    "ci": 0.2649094551931838,
+    "sd": 0.10664040642357461,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.01868670669649,
+    "ci": 0.42831554708058284,
+    "sd": 0.17242021046361014,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.1828105000559,
+    "ci": 0.2819264641254953,
+    "sd": 0.11349067436637769,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.3365275492340212,
+    "ci": 0.09358330407039468,
+    "sd": 0.03767234949484972,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.2637923112385949,
+    "ci": 0.005899856221595305,
+    "sd": 0.0023750117369452316,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5590797853449828,
+    "ci": 0.03342745751871909,
+    "sd": 0.013456362487716518,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1464935026650618,
+    "ci": 0.04807059204356785,
+    "sd": 0.019351017383692947,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.296420773902195,
+    "ci": 1.4228458328527673,
+    "sd": 0.5727725263066138,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.682651059269613,
+    "ci": 1.4371684874796888,
+    "sd": 0.5785381706825972,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 266.00200565833796,
+    "ci": 4.44465076316232,
+    "sd": 1.7892127083528744,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 109.60101094425433,
+    "ci": 3.8865067596507927,
+    "sd": 1.5645295110923418,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.3292107322529006,
+    "ci": 0.005500810900758656,
+    "sd": 0.002214374378175182,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 26.665423527501776,
+    "ci": 1.4701467449707333,
+    "sd": 0.5918137058250542,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 5.267412284037616,
+    "ci": 0.37246905914980916,
+    "sd": 0.14993897374850707,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.792189723406215,
+    "ci": 0.20492904185501415,
+    "sd": 0.08249504078846764,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.1828105000559,
+    "ci": 0.2819264641254953,
+    "sd": 0.11349067436637769,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.3365275492340212,
+    "ci": 0.09358330407039468,
+    "sd": 0.03767234949484972,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.4103932012132622,
+    "ci": 0.012202619934182597,
+    "sd": 0.0049122155653700044,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 29.27300317318702,
+    "ci": 0.9353023300199989,
+    "sd": 0.37650985514848223,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 8.0837077671039,
+    "ci": 0.28208192648826014,
+    "sd": 0.11355325638911719,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.3784957454193176,
+    "ci": 1.1200227390997599e-13,
+    "sd": 4.508698265003146e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 88.95794125961244,
+    "ci": 0.04845068472119203,
+    "sd": 0.019504025276865004,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.3354937037161199,
+    "ci": 0.012596470898281467,
+    "sd": 0.0050707619141637525,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.05149833941173915,
+    "ci": 7.414988123838478e-16,
+    "sd": 2.9849344055140393e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.09371689556568,
+    "ci": 8.054776882456403,
+    "sd": 3.2424840395748373,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 30.419030622899253,
+    "ci": 5.1526038996387635,
+    "sd": 2.0742021971109743,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.1944231113728745,
+    "ci": 0.009968793239150165,
+    "sd": 0.004012979309478832,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 22.11565925708054,
+    "ci": 0.7873995236943004,
+    "sd": 0.3169709633929661,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 4.766574741615188,
+    "ci": 0.2982794475489167,
+    "sd": 0.12007363607017915,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.031005262672194,
+    "ci": 0.3899309392503784,
+    "sd": 0.15696832643615077,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 88.96510156749254,
+    "ci": 0.07737362878431543,
+    "sd": 0.03114707707963492,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33706725685732924,
+    "ci": 0.038898660861974396,
+    "sd": 0.015658818220092272,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26544769122040107,
+    "ci": 0.003949088869065114,
+    "sd": 0.0015897222003375068,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5607135017158269,
+    "ci": 0.025678234638472425,
+    "sd": 0.01033688048654093,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1494417807971715,
+    "ci": 0.03665585521872716,
+    "sd": 0.014755967451135932,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.383369515346434,
+    "ci": 0.9570589586247296,
+    "sd": 0.3852680767647069,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.770914362475114,
+    "ci": 0.9676102155910803,
+    "sd": 0.38951552927768224,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x1.0 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 269.52200037974836,
+    "ci": 8.447752062716534,
+    "sd": 3.40067783793042,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 112.51633603384063,
+    "ci": 7.678070995556724,
+    "sd": 3.090839513139042,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.3335671657199861,
+    "ci": 0.010455149146619654,
+    "sd": 0.004208763909168679,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 19.67736757424126,
+    "ci": 1.0341039470993443,
+    "sd": 0.4162828583165431,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 3.407369423311374,
+    "ci": 0.29545475045130687,
+    "sd": 0.1189365424685448,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.90115345401268,
+    "ci": 0.24117709028131934,
+    "sd": 0.09708684391389288,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 88.96510156749254,
+    "ci": 0.07737362878431543,
+    "sd": 0.03114707707963492,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33706725685732924,
+    "ci": 0.038898660861974396,
+    "sd": 0.015658818220092272,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.41687860495150897,
+    "ci": 0.022702799905137964,
+    "sd": 0.009139106820749286,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 47.8993703114034,
+    "ci": 1.715496703223341,
+    "sd": 0.6905803551505192,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 12.515804173598696,
+    "ci": 0.4905833011471657,
+    "sd": 0.197486354652013,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.37849574541931785,
+    "ci": 1.0921090958418612e-13,
+    "sd": 4.3963307294761784e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.35394559570027,
+    "ci": 0.018397661860466874,
+    "sd": 0.007406055539289661,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.35001356166244507,
+    "ci": 0.10248557755532678,
+    "sd": 0.04125599682761354,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.05149833941173928,
+    "ci": 2.9201614501974293e-16,
+    "sd": 1.175523175057745e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.38227903823076,
+    "ci": 6.6222413398565925,
+    "sd": 2.665810880182864,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 31.20381255841093,
+    "ci": 3.4976360193106744,
+    "sd": 1.4079879721507993,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.19478024309469033,
+    "ci": 0.008195851438240073,
+    "sd": 0.0032992741905863397,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 39.34036093851878,
+    "ci": 1.0017480777259198,
+    "sd": 0.4032578681075154,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 9.21585866943156,
+    "ci": 0.3874534850281879,
+    "sd": 0.15597101690275741,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.02952670983457,
+    "ci": 0.5099972892416287,
+    "sd": 0.20530153655703862,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.35986441092331,
+    "ci": 0.004178215907038445,
+    "sd": 0.0016819582454204857,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.34752890923740304,
+    "ci": 0.09721228843176387,
+    "sd": 0.039133212290097974,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26425751858146307,
+    "ci": 0.008237437686418058,
+    "sd": 0.0033160149082934447,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5593799061657719,
+    "ci": 0.03201791798374702,
+    "sd": 0.012888946467137325,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1472005989531775,
+    "ci": 0.04676761629582675,
+    "sd": 0.0188264990602611,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.318266611991103,
+    "ci": 1.395919945704263,
+    "sd": 0.5619333980967964,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.70490387282584,
+    "ci": 1.410227275640568,
+    "sd": 0.5676928734546356,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x1.0, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 265.85452514691775,
+    "ci": 12.065387710304005,
+    "sd": 4.856972161097582,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 109.19058211701429,
+    "ci": 11.218192247591817,
+    "sd": 4.51593009297679,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.32902820668495414,
+    "ci": 0.014932425464965048,
+    "sd": 0.006011110170878417,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 35.94988222635869,
+    "ci": 1.648821515648685,
+    "sd": 0.6637399802150746,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 7.559821996018918,
+    "ci": 0.4341269186356032,
+    "sd": 0.17475960232885648,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.835918734632207,
+    "ci": 0.23309057868798114,
+    "sd": 0.09383158493405139,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.35986441092331,
+    "ci": 0.004178215907038445,
+    "sd": 0.0016819582454204857,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.34752890923740304,
+    "ci": 0.09721228843176387,
+    "sd": 0.039133212290097974,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.4126210574784465,
+    "ci": 0.017380258981275813,
+    "sd": 0.006996495765538552,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 39.538275276680196,
+    "ci": 1.3616446865987113,
+    "sd": 0.5481357495431656,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 10.526805839893397,
+    "ci": 0.3947346251021937,
+    "sd": 0.15890207021738043,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.3784957454192986,
+    "ci": 1.7141471906908265e-13,
+    "sd": 6.900371032502195e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.19468125871958,
+    "ci": 0.2745146002163908,
+    "sd": 0.11050699762653941,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.3394282709333714,
+    "ci": 0.08735538004032592,
+    "sd": 0.03516527269286335,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.0514983394117394,
+    "ci": 5.719519889098988e-16,
+    "sd": 2.302416593912984e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.47215345023056,
+    "ci": 8.412865401184279,
+    "sd": 3.3866340667790724,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 31.237698230475917,
+    "ci": 2.8150971206809894,
+    "sd": 1.133229090869308,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.19489147391384165,
+    "ci": 0.010411972542140716,
+    "sd": 0.004191382986897458,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 30.993931496205885,
+    "ci": 0.5702377421977107,
+    "sd": 0.22955158222525424,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 7.213527045914318,
+    "ci": 0.2698323029464076,
+    "sd": 0.1086221193253747,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.03233947169696,
+    "ci": 0.45353513687416863,
+    "sd": 0.182572461554318,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.20686306192842,
+    "ci": 0.2766771701477442,
+    "sd": 0.11137754917491942,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33453078332755565,
+    "ci": 0.09825837506656895,
+    "sd": 0.039554318829343744,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26386423787591934,
+    "ci": 0.006099914988750849,
+    "sd": 0.0024555462283340295,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5594665076846703,
+    "ci": 0.031065505517993423,
+    "sd": 0.012505548855463646,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1471493053914161,
+    "ci": 0.0447903058365511,
+    "sd": 0.018030524485291813,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.312212457597653,
+    "ci": 1.3118297925672207,
+    "sd": 0.528082556116787,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.698711823351733,
+    "ci": 1.3252425464715314,
+    "sd": 0.5334819161606632,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | no exo",
+   "cable_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 160.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 30.643675772870807,
+    "ci": 0.9698719244553399,
+    "sd": 0.3904259896171237,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 8.447349790856194,
+    "ci": 0.29265217584165026,
+    "sd": 0.11780835436673386,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 0.37849574541942294,
+    "ci": 1.5639197340997247e-13,
+    "sd": 6.29562413831632e-14,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 88.96510156749254,
+    "ci": 0.07737362878431543,
+    "sd": 0.03114707707963492,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33706725685732924,
+    "ci": 0.038898660861974396,
+    "sd": 0.015658818220092272,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.05149833941173929,
+    "ci": 2.5038432833894297e-16,
+    "sd": 1.0079325600774423e-16,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, ideal",
+   "cable_peak": {
+    "mean": 157.09925551470897,
+    "ci": 7.6825078727699685,
+    "sd": 3.0926255965724434,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 30.52362352173489,
+    "ci": 5.650419284116894,
+    "sd": 2.2745998570810286,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.19442996610639174,
+    "ci": 0.00950806380603697,
+    "sd": 0.0038275107539579856,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 22.813375206092662,
+    "ci": 0.878656567216958,
+    "sd": 0.35370686699887266,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 5.121482405807195,
+    "ci": 0.2901382637661118,
+    "sd": 0.11679636857236854,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 11.039265383109376,
+    "ci": 0.34784732389410183,
+    "sd": 0.1400273914963465,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.00824748169448,
+    "ci": 0.020097834905880463,
+    "sd": 0.008090467292056636,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33875142013012965,
+    "ci": 0.04882014368380353,
+    "sd": 0.019652752523693515,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.26567091174719193,
+    "ci": 0.0031267120359574317,
+    "sd": 0.0012586709751104506,
+    "n": 3
+   },
+   "i_peak": {
+    "mean": 30.022213997860536,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "p_inv_EPC2218": {
+    "mean": 0.5612440999083664,
+    "ci": 0.023062061031286434,
+    "sd": 0.009283728885962945,
+    "n": 3
+   },
+   "p_inv_Infineon": {
+    "mean": 1.1502314744336453,
+    "ci": 0.03213945295792457,
+    "sd": 0.012937870878051696,
+    "n": 3
+   },
+   "p_batt_EPC2218": {
+    "mean": 18.410561063235892,
+    "ci": 0.8261046570330939,
+    "sd": 0.3325518763011807,
+    "n": 3
+   },
+   "p_batt_Infineon": {
+    "mean": 19.79836500580851,
+    "ci": 0.8347101697141274,
+    "sd": 0.33601606133421175,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.75, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 265.41323153542186,
+    "ci": 6.494251378504967,
+    "sd": 2.6142879872505542,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 108.9617511014444,
+    "ci": 5.512107800324129,
+    "sd": 2.218921992227348,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.32848205067902647,
+    "ci": 0.00803744786232232,
+    "sd": 0.0032355081702210116,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 27.877074281252415,
+    "ci": 1.5179227490232208,
+    "sd": 0.6110461355838797,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 5.605264784017887,
+    "ci": 0.31721592883717287,
+    "sd": 0.12769659561814778,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.785278729089294,
+    "ci": 0.24931481337534153,
+    "sd": 0.10036271829699556,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.20686306192842,
+    "ci": 0.2766771701477442,
+    "sd": 0.11137754917491942,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33453078332755565,
+    "ci": 0.09825837506656895,
+    "sd": 0.039554318829343744,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.41083185438169784,
+    "ci": 0.012784281057292478,
+    "sd": 0.005146365677241234,
+    "n": 3
+   }
+  },
+  {
+   "group": "water",
+   "case": "drag x0.5, added mass x0.65 | assist, HX711 @ 10 SPS",
+   "cable_peak": {
+    "mean": 268.38993062688303,
+    "ci": 5.265116508644281,
+    "sd": 2.1194946172828986,
+    "n": 3
+   },
+   "cable_err_rms": {
+    "mean": 111.5147485545531,
+    "ci": 4.7424070027616825,
+    "sd": 1.909075724880071,
+    "n": 3
+   },
+   "exo_peak": {
+    "mean": 0.3321660878920962,
+    "ci": 0.006516239819010826,
+    "sd": 0.002623139525714726,
+    "n": 3
+   },
+   "muscle_peak": {
+    "mean": 20.43613718509148,
+    "ci": 0.9534633733611113,
+    "sd": 0.3838206589156035,
+    "n": 3
+   },
+   "muscle_avg": {
+    "mean": 3.713435181593347,
+    "ci": 0.27658593148248906,
+    "sd": 0.11134082066956177,
+    "n": 3
+   },
+   "motor_peak": {
+    "mean": 14.860591109388565,
+    "ci": 0.21251035903153004,
+    "sd": 0.08554693164808269,
+    "n": 3
+   },
+   "trig_phase_median": {
+    "mean": 89.00824748169448,
+    "ci": 0.020097834905880463,
+    "sd": 0.008090467292056636,
+    "n": 3
+   },
+   "trig_phase_sd": {
+    "mean": 0.33875142013012965,
+    "ci": 0.04882014368380353,
+    "sd": 0.019652752523693515,
+    "n": 3
+   },
+   "missed": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "doubles": {
+    "mean": 0.0,
+    "ci": 0.0,
+    "sd": 0.0,
+    "n": 3
+   },
+   "energy_Wh_per_min": {
+    "mean": 0.41373077013257675,
+    "ci": 0.015268337028512787,
+    "sd": 0.006146332772249843,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x1.0, added mass x1.0",
+   "peak_change_pct": {
+    "mean": -18.228418349463468,
+    "ci": 1.526456977675423,
+    "sd": 0.6144816249336988,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -27.05600661065475,
+    "ci": 2.280178922814908,
+    "sd": 0.9178955385723312,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x0.75, added mass x1.0",
+   "peak_change_pct": {
+    "mean": -22.222135621093297,
+    "ci": 1.4218875173545715,
+    "sd": 0.5723867524046024,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -32.4913903142263,
+    "ci": 2.755568163090447,
+    "sd": 1.1092654606289385,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x0.5, added mass x1.0",
+   "peak_change_pct": {
+    "mean": -24.44745647859771,
+    "ci": 2.324276876950561,
+    "sd": 0.9356473539918482,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -41.033215807230796,
+    "ci": 3.3301412226869704,
+    "sd": 1.3405622429605741,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x1.0, added mass x0.65",
+   "peak_change_pct": {
+    "mean": -17.86443885339174,
+    "ci": 1.49618392032135,
+    "sd": 0.6022950793928147,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -26.36301468825288,
+    "ci": 2.363864670314776,
+    "sd": 0.951583585375865,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x0.75, added mass x0.65",
+   "peak_change_pct": {
+    "mean": -21.60549768685499,
+    "ci": 1.3331999178348282,
+    "sd": 0.5366851892021123,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -31.469655622241433,
+    "ci": 2.5212731208651924,
+    "sd": 1.0149490138727844,
+    "n": 3
+   }
+  },
+  {
+   "group": "water_offload",
+   "case": "drag x0.5, added mass x0.65",
+   "peak_change_pct": {
+    "mean": -25.552036872033117,
+    "ci": 1.897160223807785,
+    "sd": 0.7637097632848385,
+    "n": 3
+   },
+   "avg_change_pct": {
+    "mean": -39.371106612914815,
+    "ci": 2.833889637073241,
+    "sd": 1.1407940967477503,
+    "n": 3
+   }
+  }
+ ]
+}

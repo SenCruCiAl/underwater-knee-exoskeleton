@@ -1,0 +1,842 @@
+{
+ "title": "Part B: device-class parameters for extending the chip analysis",
+ "date": "2026-12-04",
+ "tags": {
+  "datasheet": "manufacturer datasheet or product page",
+  "paper": "peer-reviewed or preprint text",
+  "press": "press, product or reseller page",
+  "estimate": "my arithmetic or class inference, never measured"
+ },
+ "rule": "value null = not published in the sources read; nothing is invented",
+ "classes": [
+  {
+   "id": "underwater_hip_divemate",
+   "name": "Underwater hip exoskeleton (DiveMate class)",
+   "reference": [
+    "Zhou et al., DiveMate, arXiv 2606.11704 (v2 Oct 2026); SmartBot 2026, doi 10.1002/smb2.70066"
+   ],
+   "parameters": {
+    "motor_model": {
+     "value": "custom brushless stator/rotor with integrated driver",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "motor_kt": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "motor_kv": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "phase_resistance": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "phase_inductance": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "pole_pairs": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "rotor_inertia": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "gear_ratio": {
+     "value": 9,
+     "unit": ":1",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "single-stage reducer; output drives a carbon-fibre thigh rod directly"
+    },
+    "bus_voltage": {
+     "value": 24,
+     "unit": "V",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "battery nominal voltage; separate bus value not stated"
+    },
+    "battery": {
+     "value": "24 V, 3000 mAh LiPo, about 1 h of diving",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "battery_wh": {
+     "value": 72,
+     "unit": "Wh",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "estimate",
+     "note": "24 V x 3.0 Ah, my arithmetic"
+    },
+    "peak_torque_actuator": {
+     "value": 30,
+     "unit": "N*m",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "rated 22 N*m; no-load speed 12.5 rad/s"
+    },
+    "assist_torque_used": {
+     "value": 22,
+     "unit": "N*m",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "peak assist chosen by all participants"
+    },
+    "assist_timing": {
+     "value": [
+      10,
+      60,
+      0,
+      30
+     ],
+     "unit": "% of kick cycle",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "trigonometric profile parameters as listed (offset, rise, hold, fall)"
+    },
+    "task_frequency": {
+     "value": "cycle duration 1.0-2.5 s (normal range)",
+     "unit": "s",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "mean cycle ~1.59 s (~0.63 Hz) back-calculated from MAE 0.09 s = 5.67% (estimate)"
+    },
+    "joint_angular_velocity": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "absolute kick velocity not in the main text; only +29.9% / +23.9% peak-velocity changes with assist; actuator no-load speed 12.5 rad/s bounds it"
+    },
+    "torque_sensing": {
+     "value": "motor-current based torque estimate, low-level PID",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "imu": {
+     "value": "Xsens MTi-3, one per thigh",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "encoder": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": null,
+     "note": "not stated in the paper"
+    },
+    "control_loop_rates": {
+     "value": "PID torque loop 20 kHz; kinematics/phase 100 Hz; Wi-Fi link 100 Hz",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "communication": {
+     "value": "UART/RS-422 to surface buoy; Wi-Fi",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper"
+    },
+    "enclosure_cooling": {
+     "value": "lip seal + O-rings, aluminium battery housing; seal held to 30 m",
+     "unit": null,
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "no depth rating or cooling design given"
+    },
+    "mass": {
+     "value": 4.86,
+     "unit": "kg",
+     "source": "https://arxiv.org/html/2606.11704",
+     "tag": "paper",
+     "note": "actuator 1.12 kg each; battery 1.22 kg"
+    }
+   }
+  },
+  {
+   "id": "land_ankle_dephy_exoboot",
+   "name": "Land ankle exoskeleton (Dephy ExoBoot class, research versions)",
+   "reference": [
+    "Shepherd et al., IEEE RA-L 2022 (ExoBoot Model 504, fw v7.1)",
+    "Lee, Pan, Rouse, Dephy Actuator Package (DAP) + T-motor U8-KV100 characterisation (NSF PAR 10297861)",
+    "Nagaraja et al., Front. Bioeng. Biotechnol. 2025 (ExoBoot EB60)"
+   ],
+   "parameters": {
+    "motor_model": {
+     "value": "T-motor U8-KV100 with Dephy Actuator Package (class proxy)",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "the ExoBoot papers read do not name the ExoBoot motor; DAP is the same vendor's drive"
+    },
+    "motor_kt": {
+     "value": 0.14,
+     "unit": "N*m/A (q-axis)",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "Table I; measured 0.141"
+    },
+    "motor_kv": {
+     "value": 100,
+     "unit": "rpm/V",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "from the motor designation U8-KV100"
+    },
+    "phase_resistance": {
+     "value": 186,
+     "unit": "mOhm (terminal)",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "Table I"
+    },
+    "phase_inductance": {
+     "value": 138,
+     "unit": "uH (terminal)",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "Table I, value reported by Dephy"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper"
+    },
+    "rotor_inertia": {
+     "value": 0.12,
+     "unit": "g*m^2",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper"
+    },
+    "gear_ratio": {
+     "value": null,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": null,
+     "note": "nonlinear unidirectional belt transmission; ratio not stated (Shepherd); 'flat cable transmission' (Nagaraja)"
+    },
+    "bus_voltage": {
+     "value": 44.4,
+     "unit": "V",
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "estimate",
+     "note": "two 22.2 V LiPo in series (paper); DAP bench bus 36 V (paper, DAP)"
+    },
+    "battery": {
+     "value": "two 22.2 V LiPo in series; capacity not stated",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper"
+    },
+    "battery_wh": {
+     "value": null,
+     "unit": null,
+     "source": "https://exoskeletonreport.com/product/exoboot/",
+     "tag": null,
+     "note": "not published for the research ExoBoot; consumer Sidekick quoted at ~8 km per charge (press)"
+    },
+    "peak_torque_actuator": {
+     "value": 30,
+     "unit": "N*m",
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper",
+     "note": "~30 N*m plantarflexion; Nagaraja set max 35 N*m"
+    },
+    "assist_torque_used": {
+     "value": "18-24",
+     "unit": "N*m (average)",
+     "source": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2025.1533001/full",
+     "tag": "paper"
+    },
+    "assist_timing": {
+     "value": "3 N*m bias to 33% stance, peak at 84% stance; toe-off at 62% of stride",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper"
+    },
+    "task_frequency": {
+     "value": null,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": null,
+     "note": "stride frequency not stated; walking 0.9-1.5 m/s (Shepherd), 1.34 m/s (Nagaraja)"
+    },
+    "joint_angular_velocity": {
+     "value": null,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": null,
+     "note": "not stated; DAP rated for ~300 rad/s motor speed"
+    },
+    "torque_sensing": {
+     "value": "open-loop torque control via motor current; 12-bit drive current sensor",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper",
+     "note": "current sensor detail from DAP paper"
+    },
+    "imu": {
+     "value": "built-in shank IMU (model not stated); DAP drive carries an MPU-9250",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper"
+    },
+    "encoder": {
+     "value": "14-bit absolute ankle encoder; AS5047P 14-bit motor encoder in DAP",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper"
+    },
+    "control_loop_rates": {
+     "value": "main loop 200 Hz (Raspberry Pi 4B); drive PWM 20 kHz, current 10 kHz, position 1 kHz",
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "200 Hz from Shepherd; drive rates from DAP paper; current bandwidth > 320 Hz"
+    },
+    "communication": {
+     "value": null,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": null,
+     "note": "not recorded"
+    },
+    "enclosure_cooling": {
+     "value": null,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": null,
+     "note": "not stated"
+    },
+    "mass": {
+     "value": 1.4,
+     "unit": "kg per boot",
+     "source": "https://par.nsf.gov/servlets/purl/10339662",
+     "tag": "paper",
+     "note": "waist pack 1.9 kg"
+    }
+   }
+  },
+  {
+   "id": "land_knee_qdd_ak80_9",
+   "name": "Land knee QDD exoskeleton on CubeMars AK80-9",
+   "reference": [
+    "Joshi et al., arXiv 2610.41981 (AK80-9 V3.0)",
+    "Scheidl et al., Front. Robot. AI 2025, doi 10.3389/frobt.2025.1732294 (FAU Erlangen; one DLR co-author)",
+    "CubeMars AK80-9 V3.0 KV100 product datasheet page"
+   ],
+   "parameters": {
+    "motor_model": {
+     "value": "CubeMars AK80-9 V3.0 KV100",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "motor_kt": {
+     "value": 0.095,
+     "unit": "N*m/A (motor side)",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "convention differs from the DAP q-axis 0.14 N*m/A; do not mix"
+    },
+    "motor_kv": {
+     "value": 100,
+     "unit": "rpm/V",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "KE 10 V/krpm"
+    },
+    "phase_resistance": {
+     "value": 160,
+     "unit": "mOhm (phase-to-phase)",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet"
+    },
+    "phase_inductance": {
+     "value": 116,
+     "unit": "uH (phase-to-phase)",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": null,
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "36 slots, delta winding"
+    },
+    "rotor_inertia": {
+     "value": 1118.3,
+     "unit": "g*cm^2",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet"
+    },
+    "gear_ratio": {
+     "value": 9,
+     "unit": ":1",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "Joshi says only 'low gear ratio'; Scheidl states 9:1"
+    },
+    "bus_voltage": {
+     "value": 22.2,
+     "unit": "V",
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper",
+     "note": "LiPo nominal; actuator rated 48 V (datasheet)"
+    },
+    "battery": {
+     "value": "22.2 V LiPo, ~2 h estimated run time; capacity not stated",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "battery_wh": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": null,
+     "note": "capacity not stated"
+    },
+    "peak_torque_actuator": {
+     "value": 22,
+     "unit": "N*m",
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "rated 9 N*m; Joshi clamps at 18 N*m (stock driver); Scheidl MD80 18 peak / 9 cont., 16 N*m ceiling"
+    },
+    "assist_torque_used": {
+     "value": "15.7 +/- 1.7",
+     "unit": "N*m",
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper",
+     "note": "at 60.1% of the squat cycle"
+    },
+    "assist_timing": {
+     "value": "peak at 60.1 +/- 5.6% of squat cycle",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "task_frequency": {
+     "value": "squat 40 bpm metronome (each beat = direction change); sit-to-stand 20 bpm",
+     "unit": "bpm",
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper",
+     "note": "20 bpm from Scheidl; squat cycle ~3 s if one cycle = two beats (estimate)"
+    },
+    "joint_angular_velocity": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": null,
+     "note": "not stated; knee ROM 0-120 deg; actuator no-load 570 rpm output (datasheet)"
+    },
+    "torque_sensing": {
+     "value": "none (no load cell); torque commanded through the stock driver",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "imu": {
+     "value": "2x TDK ICM-20948 over SPI (thigh, shank)",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper",
+     "note": "Scheidl: BNO08X, offline only"
+    },
+    "encoder": {
+     "value": "integrated 16-bit magnetic encoder",
+     "unit": null,
+     "source": "https://www.cubemars.com/product/ak80-9-v3-0-robotic-actuator.html",
+     "tag": "datasheet",
+     "note": "papers do not state model/resolution"
+    },
+    "control_loop_rates": {
+     "value": "Teensy 4.1 low level 1 kHz (~80 us); Jetson Orin Nano high level 100 Hz; round trip < 0.5 ms",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "communication": {
+     "value": "CAN to motor; CAN-FD low-high level; SPI to IMU",
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper"
+    },
+    "enclosure_cooling": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": null,
+     "note": "not stated; structure printed in PAHT-CF; actuator has NTC (datasheet)"
+    },
+    "mass": {
+     "value": 3.5,
+     "unit": "kg bilateral",
+     "source": "https://arxiv.org/html/2610.41981",
+     "tag": "paper",
+     "note": "actuator 0.49 kg (datasheet 490 g)"
+    }
+   }
+  },
+  {
+   "id": "land_hip_qdd_mblue",
+   "name": "Land hip QDD research exoskeleton (M-BLUE; OpenExo as alternate)",
+   "reference": [
+    "Nesler, Thomas, Divekar, Rouse, Gregg, M-BLUE, IEEE RA-L 2022 / arXiv 2110.01562",
+    "OpenExo, Science Robotics 2025 supplementary materials (alternate hip build)"
+   ],
+   "parameters": {
+    "motor_model": {
+     "value": "T-Motor AK80-9 (motor ~ U8-KV100) with Dephy FASTER driver",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "original AK80-9, not V3.0"
+    },
+    "motor_kt": {
+     "value": "0.14 nominal; measured 0.147 falling to 0.125 at 20 A",
+     "unit": "N*m/A (q-axis, motor side)",
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper"
+    },
+    "motor_kv": {
+     "value": 100,
+     "unit": "rpm/V",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "U8-KV100 designation; M-BLUE calls it nearly identical"
+    },
+    "phase_resistance": {
+     "value": 186,
+     "unit": "mOhm (terminal)",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "U8-KV100 value; AK80-9 V3.0 datasheet 160 mOhm"
+    },
+    "phase_inductance": {
+     "value": 138,
+     "unit": "uH (terminal)",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "U8-KV100, Dephy-reported"
+    },
+    "pole_pairs": {
+     "value": 21,
+     "unit": null,
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper"
+    },
+    "rotor_inertia": {
+     "value": 0.12,
+     "unit": "g*m^2",
+     "source": "https://par.nsf.gov/servlets/purl/10297861",
+     "tag": "paper",
+     "note": "U8-KV100"
+    },
+    "gear_ratio": {
+     "value": 9,
+     "unit": ":1",
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "single-stage planetary"
+    },
+    "bus_voltage": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": null,
+     "note": "not stated; two LiPo batteries, spec not given"
+    },
+    "battery": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": null,
+     "note": "two LiPo batteries, spec not stated"
+    },
+    "battery_wh": {
+     "value": null,
+     "unit": null,
+     "source": "https://theopenexo.nau.edu/wp-content/uploads/wpforo/default_attachments/1758037360-sciroboticsadt1591_sm.pdf",
+     "tag": null,
+     "note": "not stated; OpenExo uses 22.2 V 1800 mAh LiPo (~40 Wh, estimate)"
+    },
+    "peak_torque_actuator": {
+     "value": 30,
+     "unit": "N*m",
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "benchtop; saturated at 25 N*m extension in use"
+    },
+    "assist_torque_used": {
+     "value": null,
+     "unit": null,
+     "source": "https://theopenexo.nau.edu/wp-content/uploads/wpforo/default_attachments/1758037360-sciroboticsadt1591_sm.pdf",
+     "tag": null,
+     "note": "gravity-compensation ratio, no single value recorded; OpenExo hip comfort 5 / 5.5 N*m flexion / extension"
+    },
+    "assist_timing": {
+     "value": "trajectory-free gravity-compensation control (no fixed % timing)",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper"
+    },
+    "task_frequency": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": null,
+     "note": "not recorded"
+    },
+    "joint_angular_velocity": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": null,
+     "note": "not recorded"
+    },
+    "torque_sensing": {
+     "value": "motor current (q-axis) through FASTER driver",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "OpenExo: strain-gauge torque transducer into Teensy ADC"
+    },
+    "imu": {
+     "value": "LORD MicroStrain 3DM-GX5-25 on thigh",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper"
+    },
+    "encoder": {
+     "value": "absolute motor encoder (hip encoder used for belt angle)",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "model not stated; DAP family uses AS5047P (paper)"
+    },
+    "control_loop_rates": {
+     "value": "Raspberry Pi 3B+ over USB, 300 Hz real-time loop",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper"
+    },
+    "communication": {
+     "value": "USB to Raspberry Pi",
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "OpenExo: CAN to AK-series"
+    },
+    "enclosure_cooling": {
+     "value": null,
+     "unit": null,
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": null,
+     "note": "not stated"
+    },
+    "mass": {
+     "value": 584,
+     "unit": "g per actuator module",
+     "source": "https://arxiv.org/pdf/2110.01562",
+     "tag": "paper",
+     "note": "AK80-9 alone 485 g"
+    }
+   }
+  },
+  {
+   "id": "soft_exosuit_harvard",
+   "name": "Cable-driven soft exosuit with load-cell force control (Harvard style)",
+   "reference": [
+    "Bae et al., ICRA 2018 (portable paretic-ankle exosuit)",
+    "Lee et al., JNER 2018 (multi-articular + hip-extension suit, PMC6044002)",
+    "Bae et al., ICORR 2015 (tethered/off-board unit)"
+   ],
+   "parameters": {
+    "motor_model": {
+     "value": "2x Maxon EC-4pole 22, 90 W",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "Lee 2018 uses an Emoteq frameless motor"
+    },
+    "motor_kt": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "winding variant not stated; Maxon catalog not opened"
+    },
+    "motor_kv": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "winding variant not stated"
+    },
+    "phase_resistance": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "winding variant not stated"
+    },
+    "phase_inductance": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "winding variant not stated"
+    },
+    "pole_pairs": {
+     "value": 2,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "estimate",
+     "note": "from the product name 'EC-4pole'; Maxon datasheet not opened"
+    },
+    "rotor_inertia": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "not stated"
+    },
+    "gear_ratio": {
+     "value": 123,
+     "unit": ":1",
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "Maxon GP 32 HP; Lee 2018: 38:1 / 36:1 spiroid, 55 mm pulley"
+    },
+    "bus_voltage": {
+     "value": 48,
+     "unit": "V",
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "drivers rated 50 V, 60 A peak"
+    },
+    "battery": {
+     "value": "48 V, 1450 mAh (Bae 2018); 48 V, 8 Ah (Lee 2018)",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper"
+    },
+    "battery_wh": {
+     "value": 69.6,
+     "unit": "Wh",
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "estimate",
+     "note": "48 V x 1.45 Ah; Lee 2018 pack 384 Wh (estimate)"
+    },
+    "peak_torque_actuator": {
+     "value": 300,
+     "unit": "N cable force (design max)",
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "Lee 2018 peaks 400 N multi-articular / 300 N hip extension; ~40 / 30 N*m with a 10 cm lever arm (estimate)"
+    },
+    "assist_torque_used": {
+     "value": "400 / 300",
+     "unit": "N cable force",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044002/",
+     "tag": "paper"
+    },
+    "assist_timing": {
+     "value": "ankle retraction onset 43.75-46.25% GC, duration 13.75-22.5% GC, force ~35-65% GC; hip extension 0/7/28/34% (max-hip-flexion cycle)",
+     "unit": null,
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044002/",
+     "tag": "paper"
+    },
+    "task_frequency": {
+     "value": "high-level update once per stride",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "~1 Hz stride is my estimate; walking 1.5 m/s (Lee), <= 1.4 m/s design (Bae)"
+    },
+    "joint_angular_velocity": {
+     "value": null,
+     "unit": null,
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044002/",
+     "tag": null,
+     "note": "not stated; cable speeds 394-800 mm/s (Lee 2018)"
+    },
+    "torque_sensing": {
+     "value": "Futek LSB200 load cells in series with the Bowden cables",
+     "unit": null,
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044002/",
+     "tag": "paper",
+     "note": "load-cell amplifier/ADC not stated in any paper read"
+    },
+    "imu": {
+     "value": "Xsens MTi-3 (shoe in Bae 2018; thigh, shank, foot in Lee 2018)",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper"
+    },
+    "encoder": {
+     "value": "Maxon 16 EASY",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper"
+    },
+    "control_loop_rates": {
+     "value": "low-level 1 kHz; high-level once per stride",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "ICORR 2015: PID 1 kHz on xPC Target; Asbeck RAM 2014: 20 Hz force bandwidth at 200 N p-p (search snippet only, not opened)"
+    },
+    "communication": {
+     "value": null,
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": null,
+     "note": "not recorded"
+    },
+    "enclosure_cooling": {
+     "value": "aluminium chassis with integrated heatsink fins",
+     "unit": null,
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper"
+    },
+    "mass": {
+     "value": 3.8,
+     "unit": "kg total",
+     "source": "https://sites.bu.edu/nrl/files/2022/06/0944.pdf",
+     "tag": "paper",
+     "note": "Lee 2018: actuation 5.9 kg incl. cables, suit 1.1 kg"
+    }
+   }
+  }
+ ]
+}
