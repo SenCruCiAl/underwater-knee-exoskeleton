@@ -116,9 +116,10 @@ NEW: "the experiment scripts (E1–E10)"
 ## 6. Commit and file list
 
 The commit hash is given in the author's message (a commit cannot contain its own hash).
-File list (`git ls-files`):
+File list (`git ls-files`, 245 files):
 
 ```
+.gitattributes
 .gitignore
 CITATION.cff
 LICENSE
