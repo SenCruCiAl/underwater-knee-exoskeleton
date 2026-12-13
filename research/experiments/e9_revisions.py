@@ -72,7 +72,7 @@ def main():
         print(s, flush=True)
         log.append(s)
 
-    with Pool(int(os.environ.get("E5_WORKERS", "12"))) as pool:
+    with Pool(int(os.environ.get("E5_WORKERS", "4")), maxtasksperchild=4) as pool:   # ~1.5 GB per worker
         # 1. calibration curve (3 seeds per drag scale)
         pw = pool.map(knee_power, [(d, s) for d in DRAG_GRID for s in (1, 2, 3)])
         grid = {d: float(np.mean([p for dd, _, p in pw if dd == d])) for d in DRAG_GRID}

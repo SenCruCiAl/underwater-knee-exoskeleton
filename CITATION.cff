@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Underwater knee exoskeleton: closed-loop simulation of semiconductor specifications"
+abstract: >-
+  MuJoCo and OpenSim models of a cable-driven underwater knee exoskeleton rebuilt from Wu et al. (IEEE T-RO, 2025),
+  with closed-loop experiments on power transistors, load-cell converters, inertial sensors and encoders.
+type: software
+authors:
+  - family-names: Sinha
+    given-names: Sidhant
+repository-code: "https://github.com/SenCruCiAl/underwater-knee-exoskeleton"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
+keywords:
+  - exoskeleton
+  - underwater robotics
+  - MuJoCo
+  - co-simulation
+  - power electronics
+references:
+  - type: article
+    authors:
+      - family-names: Wu
+        given-names: X.
+    title: "An Underwater Exoskeleton for Scuba Diving: Reducing Air Consumption and Muscle Activation"
+    journal: "IEEE Transactions on Robotics"
+    volume: 41
+    year: 2025
+    doi: "10.1109/TRO.2025.3621405"

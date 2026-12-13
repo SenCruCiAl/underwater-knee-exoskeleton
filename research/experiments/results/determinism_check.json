@@ -1,0 +1,516 @@
+{
+ "max_rel_diff": 0.0,
+ "n_values": 51,
+ "values": [
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "exo_peak",
+   "stored": 0.32101827017171036,
+   "rerun": 0.32101827017171036,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "exo_peak_phase",
+   "stored": 18.9,
+   "rerun": 18.9,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "cable_peak",
+   "stored": 259.38250291623905,
+   "rerun": 259.38250291623905,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "cable_peak_sd",
+   "stored": 28.088105746637154,
+   "rerun": 28.088105746637154,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "cable_err_rms",
+   "stored": 103.27547419562173,
+   "rerun": 103.27547419562173,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "muscle_peak",
+   "stored": 34.2873166508997,
+   "rerun": 34.2873166508997,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "muscle_avg",
+   "stored": 7.175025896847049,
+   "rerun": 7.175025896847049,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "motor_peak",
+   "stored": 14.69081594316533,
+   "rerun": 14.69081594316533,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "trig_phase_median",
+   "stored": 89.35386542052753,
+   "rerun": 89.35386542052753,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "trig_phase_sd",
+   "stored": 0.31854337313052883,
+   "rerun": 0.31854337313052883,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "kicks",
+   "stored": 51,
+   "rerun": 51,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "triggers",
+   "stored": 52,
+   "rerun": 52,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "missed",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "doubles",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "energy_Wh_per_min",
+   "stored": 0.4031406776115607,
+   "rerun": 0.4031406776115607,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E2",
+   "case": "HX711 @ 10 SPS",
+   "seed": 1,
+   "key": "seed",
+   "stored": 1,
+   "rerun": 1,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "exo_peak",
+   "stored": 0.1961682334826163,
+   "rerun": 0.1961682334826163,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "exo_peak_phase",
+   "stored": 18.7,
+   "rerun": 18.7,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "cable_peak",
+   "stored": 158.50377415017977,
+   "rerun": 158.50377415017977,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "cable_peak_sd",
+   "stored": 32.048670461159254,
+   "rerun": 32.048670461159254,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "cable_err_rms",
+   "stored": 32.0835778884097,
+   "rerun": 32.0835778884097,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "muscle_peak",
+   "stored": 38.50612576384653,
+   "rerun": 38.50612576384653,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "muscle_avg",
+   "stored": 9.112845069398713,
+   "rerun": 9.112845069398713,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "motor_peak",
+   "stored": 11.1289164761865,
+   "rerun": 11.1289164761865,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "trig_phase_median",
+   "stored": 89.76321401056595,
+   "rerun": 89.76321401056595,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "trig_phase_sd",
+   "stored": 0.3006853586410964,
+   "rerun": 0.3006853586410964,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "kicks",
+   "stored": 51,
+   "rerun": 51,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "triggers",
+   "stored": 52,
+   "rerun": 52,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "missed",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "doubles",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "energy_Wh_per_min",
+   "stored": 0.26263891685543644,
+   "rerun": 0.26263891685543644,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "knee_err_rms",
+   "stored": 1.1001303522086627,
+   "rerun": 1.1001303522086627,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "knee_err_max",
+   "stored": 4.71408079057736,
+   "rerun": 4.71408079057736,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E3",
+   "case": "ICM-42688-P tau 0.5 s",
+   "seed": 2,
+   "key": "seed",
+   "stored": 2,
+   "rerun": 2,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "exo_peak",
+   "stored": 0.19642650849047655,
+   "rerun": 0.19642650849047655,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "exo_peak_phase",
+   "stored": 18.1,
+   "rerun": 18.1,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "cable_peak",
+   "stored": 158.71246014784487,
+   "rerun": 158.71246014784487,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "cable_peak_sd",
+   "stored": 32.17707422405329,
+   "rerun": 32.17707422405329,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "cable_err_rms",
+   "stored": 32.202823858958745,
+   "rerun": 32.202823858958745,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "muscle_peak",
+   "stored": 37.912674475153175,
+   "rerun": 37.912674475153175,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "muscle_avg",
+   "stored": 8.750602090288812,
+   "rerun": 8.750602090288812,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "motor_peak",
+   "stored": 10.663370261013238,
+   "rerun": 10.663370261013238,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "trig_phase_median",
+   "stored": 89.34657995323435,
+   "rerun": 89.34657995323435,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "trig_phase_sd",
+   "stored": 0.3642844282052616,
+   "rerun": 0.3642844282052616,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "kicks",
+   "stored": 51,
+   "rerun": 51,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "triggers",
+   "stored": 52,
+   "rerun": 52,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "missed",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "doubles",
+   "stored": 0,
+   "rerun": 0,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "energy_Wh_per_min",
+   "stored": 0.26824089225662123,
+   "rerun": 0.26824089225662123,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "torque_chatter_Nm",
+   "stored": 1.404670616969999,
+   "rerun": 1.404670616969999,
+   "abs_diff": 0.0,
+   "rel_diff": 0.0
+  },
+  {
+   "group": "E4",
+   "case": "12-bit",
+   "seed": 3,
+   "key": "seed",
+   "stored": 3,
+   "rerun": 3,
+   "abs_diff": 0,
+   "rel_diff": 0.0
+  }
+ ]
+}

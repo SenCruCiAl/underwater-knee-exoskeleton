@@ -1,0 +1,14 @@
+# Exact environment used for every result in this repository.
+# Python 3.11.16 (conda-forge), Windows 11; the paper build also needs Node.js 24 (research/paper/build: npm ci).
+# Simulation C (opensim_knee/) additionally needs OpenSim 4.5 from the opensim-org conda channel.
+mujoco==3.14.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+trimesh==5.1.0
+shapely==2.1.2
+manifold3d==3.5.4
+mapbox-earcut==2.1.0
+imageio==2.38.0
+imageio-ffmpeg==0.6.0
+pillow==12.3.0

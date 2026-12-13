@@ -1,0 +1,33 @@
+A2 knee power drag x1.0, added x1.0: 33.64 ± 3.72 W (n=3)
+A2 knee power drag x1.0, added x0.65: 34.47 ± 3.80 W (n=3)
+A4a Si @ 20 kHz: mech 6.42 + Cu 7.43 + ripple 1.07 + inverter 1.12 + electronics 3.00 = 19.04 W
+A4a GaN @ 20 kHz: mech 6.42 + Cu 7.43 + ripple 1.07 + inverter 0.37 + electronics 3.00 = 18.29 W
+A4a GaN @ 40 kHz: mech 6.42 + Cu 7.43 + ripple 0.27 + inverter 0.54 + electronics 3.00 = 17.66 W
+A4a braking power discarded (no regeneration): 3.08 W; gearbox/clutch loss not modeled
+A4b GaN 20 kHz: inverter 0.374 W (15 ns) -> 0.427 W (100 ns); battery 18.29 -> 18.34 W; saving vs Si 20 kHz 3.94 -> 3.66 %
+A4b GaN 40 kHz: inverter 0.544 W (15 ns) -> 0.650 W (100 ns); battery 17.66 -> 17.76 W; saving vs Si 20 kHz 7.25 -> 6.69 %
+A4c PI Ideal                                  cable peak   153.4 ± 0.2 N  rms err    6.8 N
+A4c PI HX711 @ 10 SPS                         cable peak   217.4 ± 1.2 N  rms err   57.5 N  diff +64.0 ± 1.1 N
+A4c PI HX711 @ 80 SPS                         cable peak   162.6 ± 0.1 N  rms err    3.8 N  diff +9.2 ± 0.2 N
+A4c PI NAU7802 @ 320 SPS                      cable peak   155.3 ± 0.3 N  rms err    5.1 N  diff +1.9 ± 0.5 N
+A4c PI ADS1220 @ 1000 SPS                     cable peak   153.4 ± 0.2 N  rms err    6.8 N  diff +0.0 ± 0.3 N
+A4c PI ADS1220 @ 2000 SPS (turbo)             cable peak   153.4 ± 0.2 N  rms err    6.8 N  diff +0.0 ± 0.2 N
+A4c PI ADS131M04 @ 4000 SPS                   cable peak   153.4 ± 0.2 N  rms err    6.8 N  diff +0.0 ± 0.2 N
+A4d threshold 35.5 deg/s (median peak 71.1)
+A4d Xsens MTi-3 (paper-class module)         nd 0.003   rms 0.030 ms (0.0013 % kick)  missed 0/42  extra 1
+A4d TDK ICM-42688-P                          nd 0.0028  rms 0.028 ms (0.0012 % kick)  missed 0/42  extra 1
+A4d ST LSM6DSV16X                            nd 0.0028  rms 0.028 ms (0.0012 % kick)  missed 0/42  extra 1
+A4d Bosch BMI270                             nd 0.007   rms 0.069 ms (0.0029 % kick)  missed 0/42  extra 1
+A4d TDK MPU-6050 (legacy hobby part)         nd 0.005   rms 0.049 ms (0.0021 % kick)  missed 0/42  extra 1
+A4d sweep 0.01 deg/s/rtHz                    nd 0.01    rms 0.099 ms (0.0042 % kick)  missed 0/42  extra 1
+A4d sweep 0.03 deg/s/rtHz                    nd 0.03    rms 0.292 ms (0.0125 % kick)  missed 0/42  extra 1
+A4d sweep 0.1 deg/s/rtHz                     nd 0.1     rms 0.932 ms (0.0397 % kick)  missed 0/42  extra 9
+A4d sweep 0.3 deg/s/rtHz                     nd 0.3     rms 2.787 ms (0.1187 % kick)  missed 0/42  extra 43
+A4d sweep 1 deg/s/rtHz                       nd 1       rms 8.924 ms (0.3802 % kick)  missed 0/42  extra 275
+A4d sweep 3 deg/s/rtHz                       nd 3       rms 20.662 ms (0.8804 % kick)  missed 0/42  extra 946
+A4d sweep 10 deg/s/rtHz                      nd 10      rms 42.756 ms (1.8217 % kick)  missed 0/42  extra 1981
+A4e p_batt_Si20                range 18.713-19.739  main effects: drag 0.319, Qrr 0.704, h 0.002
+A4e saving_equal_20k_pct       range 2.111-5.679  main effects: drag 0.044, Qrr 3.523, h 0.003
+A4e saving_GaN40_vs_Si20_pct   range 5.414-8.920  main effects: drag 0.101, Qrr 3.403, h 0.003
+A4e inv_ratio_40k              range 2.415-5.019  main effects: drag 0.027, Qrr 2.568, h 0.014
+A4e tj_max_Si40                range 30.671-36.196  main effects: drag 0.069, Qrr 3.223, h 2.193

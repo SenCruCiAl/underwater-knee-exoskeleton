@@ -1,0 +1,4 @@
+# Results are hashed in results/SHA256SUMS: store them byte-for-byte.
+research/experiments/results/** -text
+*.sh text eol=lf
+*.bat text eol=crlf

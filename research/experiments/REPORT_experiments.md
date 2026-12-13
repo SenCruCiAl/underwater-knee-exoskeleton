@@ -200,3 +200,14 @@ Double-click `run_experiments.bat` (about 12 minutes), or run `python e1_power_s
 - **Retune.** Net knee-servo power = knee hydrodynamic dissipation. With added mass ×0.65, power vs drag scale is 8.9 W (×0.1) to 34.5 W (×1.0) per knee. The power balance (0.88 kJ/m, efficiency 0.10 → 38 W for the whole diver) allows at most 19 W per knee → **drag ×0.442 = nominal**; an assumed half share (9.5 W) → drag ×0.121 = low.
 - **10 seeds at both loads.** Ideal 155.9 ± 2.0 N; HX711 10 SPS 266.1 ± 6.1 N (+110.2 ± 5.6 N paired); HX711 80 SPS +3.0 N; NAU7802 320 SPS +0.28 N; ADS1220 1 kSPS −0.22 N. Peak phase current 30.02 A; battery 18.2 W (GaN 40 kHz) vs 19.6 W (Si 20 kHz), 7.1 % saving. Peak-demand offload −23.6 % (nominal) / −20.0 % (low). The electronics conclusions do not depend on the water load.
 - **Eq. (3).** k = 1.342 fitted on seeds 1–5 at 8/10/12 bits. On new seeds 6–10: 8 bits +24 %, 9 bits +4.6 % (held-out resolution), 10 bits −9.3 %, 11 bits −4.5 % (held out), 12 bits −7.5 %, 14 bits +45 % (extrapolation). Mean |error| over 8–12 bits is 10 %.
+
+## E10: editor checks (A2, A4a–e)
+
+`e10_editor_tasks.py` → `results/e10_editor_tasks.json`, `results/e10_log.txt`; figures by `fig_e10.py` (~20 min on 4 workers).
+
+- **A2, default water load.** Net knee-servo power 33.64 ± 3.72 W (drag ×1, added mass ×1) and 34.47 ± 3.80 W (added mass ×0.65), 3 seeds, 10–70 s. The paper's "about 36 W" came from a single-seed probe; 34 W is the better figure.
+- **A4a, power flow.** Battery = mechanical 6.42 + copper 7.43 + ripple 1.07 + inverter 1.12 + electronics 3.00 = 19.04 W (Si, 20 kHz). There is no unexplained gap; the 3 W is the assumed control electronics. Not modeled: 3.08 W of mean braking power is discarded (no regeneration), and gearbox and clutch losses.
+- **A4b, GaN dead time 100 ns.** Inverter 0.544 → 0.650 W at 40 kHz; saving vs Si at 20 kHz 7.25 → 6.69 % (20 kHz: 3.94 → 3.66 %).
+- **A4c, continuous PI force loop** (Kp 0.5, Ki 10 /s, 3 seeds). Ideal 153.4 ± 0.2 N; HX711 10 SPS 217.4 ± 1.2 N (+64.0 ± 1.1 N); HX711 80 SPS +9.2 ± 0.2 N; NAU7802 320 SPS +1.9 ± 0.5 N; ≥1 kSPS +0.0 N. Latency still ranks the converters; the error size depends on the control law.
+- **A4d, fast-event gyro trigger** (50 % of peak extension rate, 20 Hz filter, 42 kicks). The five IMUs: 0.028–0.069 ms RMS timing error. Error 0.93 ms at 0.1 °/s/√Hz (spurious crossings start), above 5 ms between 0.3 and 1 °/s/√Hz. One double crossing in 42 kicks is in the noise-free signal itself.
+- **A4e, joint factorial** (Qrr 0/122/244 nC × h 100/500/1000 W/m²K × drag ×0.121/0.442/1.0). Equal-frequency GaN saving 2.11–5.68 %, 40 kHz vs Si 20 kHz 5.41–8.92 %, inverter ratio 2.42–5.02×; Qrr dominates every metric, drag ≤0.3 W of battery power, h only moves Tj (2.2 K). GaN wins in all 27 cases.

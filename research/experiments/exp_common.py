@@ -86,8 +86,9 @@ class ImuPair:
 
 
 class ProbeSim(ExoSim):
-    def __init__(self, imu=None, adc=None, enc_bits=None, log=False, seed=1, water=(1.0, 1.0)):
+    def __init__(self, imu=None, adc=None, enc_bits=None, log=False, seed=1, water=(1.0, 1.0), ctrl_factory=None):
         self.imu, self.adc, self.enc_bits, self.do_log = imu, adc, enc_bits, log
+        self.ctrl_factory = ctrl_factory                     # None = the paper's iterative controller
         self.log, self.enc, self.kick_count, self.trig_times, self.knee_err = [], {}, {}, {}, []
         super().__init__("diver", seed=seed)
         self.site = {(S, seg): self.m.sensor_objid[self.m.sensor(f"imu_{seg}_{S}").id] for S in self.sides
@@ -102,6 +103,8 @@ class ProbeSim(ExoSim):
     def reset(self, overrides=None):
         super().reset(overrides)
         for leg in self.legs.values():
+            if self.ctrl_factory:
+                leg.ctrl = self.ctrl_factory()
             self._wrap(leg)
         self.log, self.enc, self.knee_err = [], {}, []
         self.kick_count = {S: 0 for S in self.sides}
